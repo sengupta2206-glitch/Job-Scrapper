@@ -1,7 +1,7 @@
 {
   "profile": "Product Designer",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\"], [\"India\"], null, \"product-designer/Anindya_Sengupta_Resume_Telecom.pdf\"]",
-  "generated_at": "2026-12-14T08:48:22.234820+00:00",
+  "generated_at": "2026-12-14T09:25:21.527426+00:00",
   "query": {
     "keywords": "product designer, interaction designer, UX designer",
     "home_country": "United Arab Emirates",
@@ -13,19 +13,21 @@
     ],
     "remote": false,
     "job_type": null,
-    "freshness": "30d",
+    "freshness": "24h",
     "exclusions": []
   },
   "count": 50,
+  "resume": "Anindya_Sengupta_Resume_Telecom.pdf",
+  "resume_readable": true,
   "stats": {
     "eligible": 49,
     "unclear": 1,
     "pending": 0,
-    "filtered_out": 125,
+    "filtered_out": 162,
     "sources": {
-      "linkedin": 26,
-      "indeed": 16,
-      "weworkremotely": 2,
+      "linkedin": 27,
+      "indeed": 14,
+      "weworkremotely": 3,
       "bayt": 3,
       "jobicy": 3
     }
@@ -54,7 +56,23 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Head of Product Design & Experience",
+        "customer research",
+        "product design",
+        "wireframes",
+        "prototypes",
+        "user flows",
+        "design system",
+        "accessibility",
+        "AI-powered design",
+        "usability testing"
+      ],
+      "ats": 90,
+      "ats_missing": [
+        "AI-powered design"
+      ]
     },
     {
       "title": "Senior Product Designer",
@@ -79,7 +97,27 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer",
+        "product design process",
+        "wireframes",
+        "prototypes",
+        "high-fidelity UI",
+        "usability testing",
+        "user research",
+        "information architecture",
+        "design systems",
+        "Figma",
+        "product analytics"
+      ],
+      "ats": 64,
+      "ats_missing": [
+        "Senior Product Designer",
+        "product design process",
+        "high-fidelity UI",
+        "product analytics"
+      ]
     },
     {
       "title": "Senior Product Designer",
@@ -105,7 +143,24 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer",
+        "digital platforms",
+        "end-to-end user experiences",
+        "interaction design",
+        "UI design",
+        "user flows",
+        "wireframes",
+        "prototypes",
+        "high-fidelity UI designs",
+        "design systems"
+      ],
+      "ats": 80,
+      "ats_missing": [
+        "Senior Product Designer",
+        "high-fidelity UI designs"
+      ]
     },
     {
       "title": "Principal Product Designer, Platform",
@@ -130,7 +185,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior Product Designer, Visual and Design Systems",
@@ -155,7 +212,29 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer, Visual and Design Systems",
+        "visual design",
+        "design system",
+        "component library",
+        "typography",
+        "layout",
+        "iconography",
+        "interaction states",
+        "Claude Code",
+        "prototyping"
+      ],
+      "ats": 30,
+      "ats_missing": [
+        "Senior Product Designer, Visual and Design Systems",
+        "visual design",
+        "component library",
+        "typography",
+        "layout",
+        "iconography",
+        "interaction states"
+      ]
     },
     {
       "title": "Product Designer, Growth",
@@ -181,7 +260,25 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Product Designer, Growth",
+        "product design",
+        "prototypes",
+        "Claude Code",
+        "user research",
+        "data science",
+        "A/B testing",
+        "wireframes",
+        "interaction design",
+        "product strategy"
+      ],
+      "ats": 70,
+      "ats_missing": [
+        "Product Designer, Growth",
+        "data science",
+        "A/B testing"
+      ]
     },
     {
       "title": "Senior Product Designer",
@@ -207,7 +304,26 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer",
+        "global HR platform",
+        "business research",
+        "user experiences",
+        "wireframes",
+        "mockups",
+        "interactive prototypes",
+        "accessibility",
+        "UI design",
+        "usability standards"
+      ],
+      "ats": 60,
+      "ats_missing": [
+        "Senior Product Designer",
+        "global HR platform",
+        "mockups",
+        "interactive prototypes"
+      ]
     },
     {
       "title": "Design System Specialist – UI Focus",
@@ -233,7 +349,52 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
+    },
+    {
+      "title": "Product Designer, Terminal",
+      "company": "Stripe",
+      "location": "Anywhere in the World",
+      "job_type": null,
+      "date_posted": "2026-12-13",
+      "is_remote": true,
+      "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "email": null,
+      "source": "weworkremotely",
+      "salary": null,
+      "description": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team The Product Design team is made up of several groups that define, create, and deliver all user-facing aspects of Stripe’s brand and product. Product Designers are strategic partners to Engineering and Product Management within their product area. In close collaboration with product teams, they shape user experiences, then translate them into high-quality designs that can be tested, shipped, and refined. Designers are responsible for building elegant, functional products that users love—and want to tell others about. The Terminal design team crafts product experiences that empower users to configure and manage in person payments. This team transforms the intricate world of payments into intuitive solutions, letting users focus on growing their businesses. The team spans hardware and software, focusing on many types of users: end users who pay at the point of sale, cashiers and operations managers who set up and run the devices, and merchants who manage a fleet of devices and need to monitor performance. What you’ll do As a product designer, you’ll work closely with the product manager and engineering team to envision payments features in the Stripe Dashboard and our end-user-facing surfaces and partner with go-to-market teams to bring them to users. That includes new feature development, product quality improvements to our most frequently used workflows, and setting vision for our products to meet new user expectations in an increasingly data and AI-driven world. Responsibilities Understand user workflows and pain points, and produce, test, and iterate on high-quality designs to solve user needs Partner closely with product, engineering, marketing, and strategy partners to define a north star and product experience for new features Prototype user experiences for user research testing and internal communication Collaborate with teams across Stripe to craft a seamless dashboard user experience Conduct user research to test design decisions before shipping Collaborate with our design systems teams to leverage and improve page templates and components Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements Has 4+ years relevant design experience at a product-driven tech company Has strong craft demonstrated through ",
+      "region_note": "Anywhere in the World",
+      "skills": 90,
+      "level": 90,
+      "domain": 95,
+      "fit": 91,
+      "why": "Exceptional match in fintech/payments product design and senior seniority, for a globally open remote role.",
+      "work_mode": "remote",
+      "country": "",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Product Designer",
+        "payments",
+        "Stripe Dashboard",
+        "hardware and software",
+        "user research",
+        "prototyping",
+        "UI",
+        "UX",
+        "design systems",
+        "product management"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 80,
+      "ats_missing": [
+        "Stripe Dashboard",
+        "hardware and software"
+      ]
     },
     {
       "title": "Sr. Product Designer  - Leading Digital Agency - Dubai",
@@ -258,7 +419,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "User Experience Designer- Pay",
@@ -283,7 +446,25 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "User Experience Designer- Pay",
+        "Product Designer",
+        "user research",
+        "crypto",
+        "UX/UI solutions",
+        "trading experiences",
+        "front-end development",
+        "wireframes",
+        "prototypes",
+        "mobile platforms"
+      ],
+      "ats": 70,
+      "ats_missing": [
+        "crypto",
+        "trading experiences",
+        "front-end development"
+      ]
     },
     {
       "title": "User Experience Designer- Growth",
@@ -308,7 +489,28 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "User Experience Designer- Growth",
+        "UX/UI designer",
+        "user growth",
+        "user journey design",
+        "growth tools",
+        "retention optimization",
+        "conversion rates",
+        "user research",
+        "data-driven improvement",
+        "interaction design"
+      ],
+      "ats": 40,
+      "ats_missing": [
+        "User Experience Designer- Growth",
+        "user growth",
+        "growth tools",
+        "retention optimization",
+        "conversion rates",
+        "data-driven improvement"
+      ]
     },
     {
       "title": "Lead Product designer",
@@ -333,7 +535,25 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Lead Product Designer",
+        "online trading",
+        "investment solutions",
+        "digital platforms",
+        "experience transformation",
+        "design system",
+        "customer journeys",
+        "design reviews",
+        "prototyping",
+        "usability"
+      ],
+      "ats": 70,
+      "ats_missing": [
+        "online trading",
+        "investment solutions",
+        "experience transformation"
+      ]
     },
     {
       "title": "Staff Product Designer - AI Products",
@@ -358,7 +578,26 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Staff Product Designer - AI Products",
+        "Product Design",
+        "AI products",
+        "crypto platforms",
+        "spot trading",
+        "prototyping",
+        "user research",
+        "interaction design",
+        "financial infrastructure",
+        "mobile platforms"
+      ],
+      "ats": 60,
+      "ats_missing": [
+        "Staff Product Designer - AI Products",
+        "crypto platforms",
+        "spot trading",
+        "financial infrastructure"
+      ]
     },
     {
       "title": "Product Designer",
@@ -384,7 +623,24 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Product Designer",
+        "UX research",
+        "interaction design",
+        "visual design",
+        "prototyping",
+        "testing",
+        "AI design tools",
+        "Lovable",
+        "v0"
+      ],
+      "ats": 67,
+      "ats_missing": [
+        "visual design",
+        "Lovable",
+        "v0"
+      ]
     },
     {
       "title": "Product Designer",
@@ -410,7 +666,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior Product Designer",
@@ -436,7 +694,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior UX Designer – Digital Services",
@@ -462,7 +722,27 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior UX Designer – Digital Services",
+        "user research",
+        "usability testing",
+        "user journeys",
+        "user flows",
+        "wireframes",
+        "interactive prototypes",
+        "Figma",
+        "design systems",
+        "component libraries",
+        "WCAG standards",
+        "agile teams"
+      ],
+      "ats": 75,
+      "ats_missing": [
+        "Senior UX Designer – Digital Services",
+        "interactive prototypes",
+        "WCAG standards"
+      ]
     },
     {
       "title": "Staff Product Manager, Money Movement - 100% Remote - EMEA",
@@ -488,7 +768,26 @@
       "elig": "yes",
       "restriction": "please only apply if you are physically based within EMEA.",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Staff Product Manager",
+        "accounting product",
+        "money movement",
+        "product strategy",
+        "fintech",
+        "vacation rental management",
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "ats": 44,
+      "ats_missing": [
+        "Staff Product Manager",
+        "money movement",
+        "vacation rental management",
+        "ChatGPT",
+        "Gemini"
+      ]
     },
     {
       "title": "Sr Staff Product Designer - Krak",
@@ -513,7 +812,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "UI/UX Designer",
@@ -539,7 +840,28 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "UI/UX Designer",
+        "UX thinking",
+        "user flows",
+        "wireframes",
+        "high-fidelity UI",
+        "AI-assisted workflows",
+        "UX research",
+        "user personas",
+        "journey mapping",
+        "Figma",
+        "design systems",
+        "WCAG 2.1 AA"
+      ],
+      "ats": 67,
+      "ats_missing": [
+        "UX thinking",
+        "high-fidelity UI",
+        "user personas",
+        "WCAG 2.1 AA"
+      ]
     },
     {
       "title": "UX Designer - Design systems",
@@ -565,7 +887,74 @@
       "elig": "yes",
       "restriction": "EMEA",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "UX Designer - Design systems",
+        "design system",
+        "open source software",
+        "operating systems",
+        "Ubuntu",
+        "public cloud",
+        "data science",
+        "AI",
+        "IoT",
+        "distributed collaboration",
+        "reusable components",
+        "accessibility"
+      ],
+      "ats": 33,
+      "ats_missing": [
+        "open source software",
+        "operating systems",
+        "Ubuntu",
+        "public cloud",
+        "data science",
+        "IoT",
+        "distributed collaboration",
+        "reusable components"
+      ]
+    },
+    {
+      "title": "UI/UX Designer – Web & Mobile Applications",
+      "company": "HFRE Properties",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": null,
+      "date_posted": "2026-12-14",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=757122ca3adc38c7",
+      "email": "syedenal@hotmail.com",
+      "source": "indeed",
+      "salary": "AED 8000.0-18000.0",
+      "description": "**UI/UX Designer – Web & Mobile Applications**\n\n**Location:** Dubai, United Arab Emirates  \n**Department:** Design & Technology  \n**Employment Type:** Full-Time  \n**Experience Required:** 2–4 Years  \n**Salary Range:** AED 8,000 – 18,000 per month (depending on experience and suitability)\n\n**IMPORTANT – PLEASE READ BEFORE APPLYING**\n\nWe request all applicants to carefully review the complete job description before submitting their applications. Please apply only if you have the required 2–4 years of relevant professional experience and practical, hands-on expertise in UI/UX design for websites and mobile applications.\n\nWe are looking for a talented, creative, and detail-oriented **UI/UX Designer – Web & Mobile Applications** who can design modern, intuitive, and visually engaging digital experiences.\n\nThe ideal candidate should have a strong understanding of user-centred design principles, excellent creative abilities, and the technical knowledge required to translate business requirements into functional, user-friendly interfaces.\n\nKey Responsibilities\n\n* Design user-friendly interfaces for websites, web applications, and mobile applications.\n* Conduct user research and understand user requirements, customer behaviour, and business objectives.\n* Develop wireframes, user flows, prototypes, and high-fidelity designs.\n* Create intuitive user experiences with a strong focus on usability and accessibility.\n* Develop responsive designs for desktop, tablet, and mobile devices.\n* Collaborate closely with developers, project managers, and business teams throughout the design and development process.\n* Create design systems, UI components, and reusable design libraries.\n* Conduct usability testing and improve designs based on user feedback.\n* Ensure consistency in branding, typography, colours, layouts, and visual elements.\n* Prepare detailed design specifications and assets for development teams.\n* Work closely with developers to ensure accurate implementation of approved designs.\n* Stay updated with modern UI/UX trends, design technologies, and industry best practices.\n\nRequirements & Qualifications\n\n* Bachelor's degree or diploma in UI/UX Design, Graphic Design, Interaction Design, or a related field.\n* 2–4 years of relevant professional UI/UX design experience.\n* Strong portfolio showcasing website, web application, and mobile application designs.\n* Proficiency in Figma is essential.\n* Knowledge of Adobe XD, Photoshop, and Illustrator is an advantage.\n* Strong understanding of UX principles, wireframing, prototyping, and responsive design.\n* Practical knowledge of user research, user journeys, and usability testing.\n* Understanding of front-end development concepts such as HTML, CSS, and responsive layouts is an advantage.\n* Ability to collaborate with developers and translate business requirements into effective design solutions.\n* Strong creative, analytical, and problem-solving skills.\n* Excellent attention to detail and ability to manage multiple p",
+      "region_note": "",
+      "skills": 90,
+      "level": 85,
+      "domain": 85,
+      "fit": 88,
+      "why": "Strong skill and experience match for UI/UX product design in Dubai, though candidate is vastly overqualified with 15+ years for a 2-4 year role.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Designer",
+        "Web & Mobile Applications",
+        "user research",
+        "wireframes",
+        "user flows",
+        "prototypes",
+        "high-fidelity designs",
+        "usability testing",
+        "design systems",
+        "UI components"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 90,
+      "ats_missing": [
+        "high-fidelity designs"
+      ]
     },
     {
       "title": "Lead UX Designer",
@@ -590,7 +979,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Lead UX Designer",
@@ -615,7 +1006,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior Product Designer",
@@ -640,7 +1033,31 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer",
+        "operator dashboards",
+        "dense data tables",
+        "workflow builders",
+        "operational tooling",
+        "Android products",
+        "component and pattern system",
+        "Figma",
+        "research",
+        "validation",
+        "enterprise software"
+      ],
+      "ats": 27,
+      "ats_missing": [
+        "Senior Product Designer",
+        "operator dashboards",
+        "dense data tables",
+        "workflow builders",
+        "operational tooling",
+        "Android products",
+        "component and pattern system",
+        "enterprise software"
+      ]
     },
     {
       "title": "Sr. Product Designer",
@@ -666,7 +1083,26 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Sr. Product Designer",
+        "product design",
+        "user experience",
+        "wireframing",
+        "prototyping",
+        "UI delivery",
+        "design systems",
+        "UI components",
+        "design guidelines",
+        "user-centric design principles",
+        "design research"
+      ],
+      "ats": 73,
+      "ats_missing": [
+        "Sr. Product Designer",
+        "design guidelines",
+        "user-centric design principles"
+      ]
     },
     {
       "title": "UI UX Designer",
@@ -692,7 +1128,30 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "UI UX Designer",
+        "UI and UX for Websites and Apps",
+        "sitemaps",
+        "wireframes",
+        "responsive design",
+        "Figma",
+        "Adobe After Effects",
+        "Principle",
+        "Adobe package",
+        "photography",
+        "web design",
+        "app design"
+      ],
+      "ats": 50,
+      "ats_missing": [
+        "UI and UX for Websites and Apps",
+        "sitemaps",
+        "Adobe After Effects",
+        "Principle",
+        "Adobe package",
+        "photography"
+      ]
     },
     {
       "title": "Principal Product Designer, Sports",
@@ -718,7 +1177,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior Product Designer - Invoicing",
@@ -744,7 +1205,26 @@
       "elig": "yes",
       "restriction": "Anywhere in the World",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer - Invoicing",
+        "product strategy",
+        "dashboard",
+        "builder",
+        "payer experience",
+        "fintech",
+        "Books",
+        "accounting integrations"
+      ],
+      "ats": 25,
+      "ats_missing": [
+        "Senior Product Designer - Invoicing",
+        "dashboard",
+        "builder",
+        "payer experience",
+        "Books",
+        "accounting integrations"
+      ]
     },
     {
       "title": "Creative UI/UX Designer",
@@ -770,7 +1250,34 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Creative UI/UX Designer",
+        "interactive interfaces",
+        "motion",
+        "depth",
+        "storytelling",
+        "micro-interactions",
+        "transitions",
+        "animations",
+        "visual hierarchy",
+        "typography",
+        "Figma",
+        "After Effects"
+      ],
+      "ats": 17,
+      "ats_missing": [
+        "Creative UI/UX Designer",
+        "interactive interfaces",
+        "motion",
+        "depth",
+        "storytelling",
+        "transitions",
+        "animations",
+        "visual hierarchy",
+        "typography",
+        "After Effects"
+      ]
     },
     {
       "title": "Product Designer",
@@ -796,7 +1303,25 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Product Designer",
+        "systems thinking",
+        "user flows",
+        "prototyping",
+        "visuals",
+        "interactions",
+        "research",
+        "design systems",
+        "animations",
+        "micro-interactions"
+      ],
+      "ats": 70,
+      "ats_missing": [
+        "systems thinking",
+        "visuals",
+        "animations"
+      ]
     },
     {
       "title": "UX Designer - Infrastructure",
@@ -822,7 +1347,34 @@
       "elig": "yes",
       "restriction": "EMEA",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "UX Designer - Infrastructure",
+        "open source software",
+        "Ubuntu",
+        "public cloud",
+        "data science",
+        "AI",
+        "IoT",
+        "MAAS",
+        "LXD",
+        "MicroCloud",
+        "Canonical k8s",
+        "UX heuristics"
+      ],
+      "ats": 17,
+      "ats_missing": [
+        "UX Designer - Infrastructure",
+        "open source software",
+        "Ubuntu",
+        "public cloud",
+        "data science",
+        "IoT",
+        "MAAS",
+        "LXD",
+        "MicroCloud",
+        "Canonical k8s"
+      ]
     },
     {
       "title": "UX Designer - Developer experience",
@@ -848,7 +1400,27 @@
       "elig": "yes",
       "restriction": "EMEA",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "UX Designer - Developer experience",
+        "open source software",
+        "Ubuntu",
+        "public cloud",
+        "data science",
+        "AI",
+        "IoT",
+        "design systems",
+        "UX heuristics",
+        "developer experience"
+      ],
+      "ats": 50,
+      "ats_missing": [
+        "open source software",
+        "Ubuntu",
+        "public cloud",
+        "data science",
+        "IoT"
+      ]
     },
     {
       "title": "Senior UI/UX Designer",
@@ -874,7 +1446,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Product Designer – UI/UX",
@@ -900,7 +1474,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "UI/UX Designer – Interactive Experiences",
@@ -926,7 +1502,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior Visual Designer, Interactive Design",
@@ -952,7 +1530,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Product Designer",
@@ -977,7 +1557,55 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
+    },
+    {
+      "title": "Interactive UI / UX Designer",
+      "company": "Joy Studios",
+      "location": "Hong Kong, Hong Kong SAR",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-14",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4500956731",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "Joy Studios is an agile game innovation studio building a proprietary ecosystem of games and platform tools. We manage a suite of titles processing tens of millions in high-volume digital asset transactions. Based in Hong Kong with a multicultural remote team, we sit at the intersection of next-generation gaming, provably fair systems, social gaming, and operator tooling — building scalable, transparent, and engaging experiences for a global audience.\n\nROLE OVERVIEW\n\nWe are looking for a UI/UX Designer to shape how players experience our games and the platform around them. You will support both our Games team and our Live Operations division, designing everything from the game play experience and interactive features to onboarding, tournaments, and live event experiences. You will also contribute to game design and help create compelling content that brings our products and events to life.\n\nThis is a hands-on role for someone who combines strong visual craft with thoughtful UX and interaction design. You can take a brief forward independently, care about the details, and work closely with colleagues across game design, art, engineering, product, marketing, and live operations.\n\nWe embrace AI to accelerate design exploration, prototyping, and production. Human judgment, taste, and empathy guide the work: you set the creative direction, decide what serves the player, and refine the details that give each experience its character and human touch.\n\nKEY RESPONSIBILITIES\n\nGame UI/UX & Interaction Design\n\n• Game Interfaces: Design clear, polished game interfaces, including layouts, controls, game play pacing, menus, and player feedback across mobile and desktop experiences.\n\n• Interactive Elements: Develop user flows, wireframes, and interactive prototypes that communicate how features behave, including transitions, timing, feedback, and key interaction states.\n\n• Game Design Contribution: Work with game designers to explore concepts, prototype mechanics, and refine how players understand and interact with a game. Bring a player-focused UX perspective to the wider game design practice.\n\nPlayer Platform & Live Operations\n\n• Platform Experience: Design the user experience of connected player journeys across onboarding, game discovery, navigation, and the wider player platform, keeping interactions clear and consistent.\n\n• Events & Tournaments: Design interfaces for live events, tournaments, and promotions, from discovery and participation through progress, results, and rewards.\n\n• Promotional & Sales Materials: Create supporting visual assets for live operations campaigns and game launches, including event graphics, promotional banners, and materials for sales presentations and product showcases.\n\nDesign Delivery & Collaboration\n\n• AI in the Design Process: Use AI tools to explore ideas, test variations, and streamline repetitive production work. Critically evaluate and refine the output, taking ownership of its usability, visual quality, and fit with the",
+      "region_note": "",
+      "skills": 90,
+      "level": 80,
+      "domain": 60,
+      "fit": 81,
+      "why": "Strong match in UI/UX and AI-assisted design; remote role open to a global team.",
+      "work_mode": "remote",
+      "country": "Hong Kong",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "multicultural remote team",
+      "ats_keywords": [
+        "UI/UX Designer",
+        "game UI/UX",
+        "interaction design",
+        "user flows",
+        "wireframes",
+        "interactive prototypes",
+        "mobile and desktop",
+        "live operations",
+        "game design",
+        "AI"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 50,
+      "ats_missing": [
+        "game UI/UX",
+        "interactive prototypes",
+        "mobile and desktop",
+        "live operations",
+        "game design"
+      ]
     },
     {
       "title": "UI Designer: Design to Code",
@@ -1003,7 +1631,29 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "UI Designer: Design to Code",
+        "Figma",
+        "Locofy",
+        "Auto Layout",
+        "typography scale",
+        "spacing system",
+        "components",
+        "variants",
+        "constraints",
+        "handoff QA"
+      ],
+      "ats": 30,
+      "ats_missing": [
+        "Locofy",
+        "Auto Layout",
+        "typography scale",
+        "spacing system",
+        "variants",
+        "constraints",
+        "handoff QA"
+      ]
     },
     {
       "title": "Senior UX Designer - Remote Work | REF#297045",
@@ -1029,7 +1679,9 @@
       "elig": "unclear",
       "restriction": "",
       "status": "unclear",
-      "note": "Remote, but the posting does not say who may apply"
+      "note": "Remote, but the posting does not say who may apply",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Product Development Specialist",
@@ -1055,7 +1707,32 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Product Development Specialist",
+        "Technical Product Manager",
+        "IT Product Owner",
+        "MVP specifications",
+        "wireframes",
+        "DevOps",
+        "cybersecurity",
+        "product roadmaps",
+        "user stories",
+        "API integrations",
+        "CRM systems"
+      ],
+      "ats": 18,
+      "ats_missing": [
+        "Product Development Specialist",
+        "Technical Product Manager",
+        "IT Product Owner",
+        "DevOps",
+        "cybersecurity",
+        "product roadmaps",
+        "user stories",
+        "API integrations",
+        "CRM systems"
+      ]
     },
     {
       "title": "Website Designer & Digital Marketing Specialist",
@@ -1081,7 +1758,33 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Website Designer & Digital Marketing Specialist",
+        "Odoo ERP",
+        "web design",
+        "digital marketing",
+        "cloud services",
+        "cybersecurity",
+        "UI/UX designs",
+        "WordPress CMS",
+        "SEO",
+        "Google Ads",
+        "Meta Ads",
+        "Google Analytics"
+      ],
+      "ats": 25,
+      "ats_missing": [
+        "Website Designer & Digital Marketing Specialist",
+        "Odoo ERP",
+        "cloud services",
+        "cybersecurity",
+        "WordPress CMS",
+        "SEO",
+        "Google Ads",
+        "Meta Ads",
+        "Google Analytics"
+      ]
     },
     {
       "title": "Senior Product Owner - Digital Product",
@@ -1107,7 +1810,28 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Owner - Digital Product",
+        "product lifecycle",
+        "user stories",
+        "acceptance criteria",
+        "backlogs",
+        "epics",
+        "sprint planning",
+        "roadmap",
+        "wireframes"
+      ],
+      "ats": 22,
+      "ats_missing": [
+        "Senior Product Owner - Digital Product",
+        "product lifecycle",
+        "user stories",
+        "acceptance criteria",
+        "backlogs",
+        "epics",
+        "roadmap"
+      ]
     },
     {
       "title": "Senior UI Designer",
@@ -1133,7 +1857,9 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats": null,
+      "ats_missing": []
     },
     {
       "title": "Senior Product Designer – Motion (M/F)",
@@ -1158,7 +1884,29 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Senior Product Designer – Motion",
+        "motion design",
+        "micro-interactions",
+        "animations",
+        "motion system",
+        "animated prototypes",
+        "design system",
+        "iOS",
+        "Android",
+        "web"
+      ],
+      "ats": 30,
+      "ats_missing": [
+        "Senior Product Designer – Motion",
+        "motion design",
+        "animations",
+        "motion system",
+        "animated prototypes",
+        "iOS",
+        "Android"
+      ]
     },
     {
       "title": "Product Designer Senior – Motion H/F",
@@ -1183,7 +1931,83 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Product Designer Senior – Motion",
+        "motion design",
+        "micro-interactions",
+        "animations",
+        "motion system",
+        "prototypes",
+        "design system",
+        "iOS",
+        "Android",
+        "web"
+      ],
+      "ats": 40,
+      "ats_missing": [
+        "Product Designer Senior – Motion",
+        "motion design",
+        "animations",
+        "motion system",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "title": "Graphic Designer",
+      "company": "Legend Holding Group",
+      "location": "Dubai, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-13",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4499916352",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "**Job Summary**\n\nLegend Holding Group is seeking a creative, detail-oriented, and talented Senior Graphic designer to join its Communications team.\n\nThe ideal candidate should have a strong creative mindset, advanced technical design capabilities, and experience in developing sophisticated corporate branding materials, digital content, and AI-generated visuals.\n\nThe role requires someone who can translate business concepts into visually compelling designs, with a particular focus on corporate profiles, premium visual aesthetics, photorealistic AI generation, and subtle brand integration and tight deadlines.\n\n**Key Responsibilities**\n\n**1. Corporate Branding & Graphic Design**\n\n* Design professional company profiles, corporate brochures, business proposals, presentations, and other corporate communication materials.\n* Develop high-quality creative concepts that reflect the Group's brand identity and corporate positioning.\n* Maintain consistent branding across the Group's subsidiaries and business sectors.\n* Create sophisticated, modern, and visually engaging designs with strong attention to typography, layout, composition, and color.\n* Apply subtle and elegant branding techniques, ensuring brand recognition without excessive use of logos or corporate elements.\n* Develop creative materials for both digital and print applications.\n\n**2. AI-Generated Visuals & Creative Development**\n\n* Utilize AI-powered creative tools to generate realistic, high-quality visuals for marketing and corporate communications.\n* Develop photorealistic images and creative compositions that can be seamlessly integrated into corporate profiles, campaigns, and presentations.\n* Combine AI-generated visuals with advanced Photoshop editing to produce polished, professional results.\n* Explore innovative creative angles and visual storytelling approaches that elevate the Group's overall brand image.\n* Ensure AI-generated visuals maintain realistic lighting, proportions, perspectives, and professional quality.\n* Develop mood boards, creative concepts, and visual directions for marketing campaigns and corporate projects.\n* Ensure all generated content is consistent with the Group's brand guidelines.\n\n**3. Digital & Social Media Design**\n\n* Create engaging visual content for LinkedIn, Instagram, Facebook, and other digital platforms.\n* Design social media posts, digital advertisements, promotional banners, and marketing campaigns, brochures, VIP gifts\n* Develop creative infographics, illustrations, and other visual communication materials.\n* Adapt designs across various digital formats while maintaining consistency and visual quality.\n* Collaborate with the communications team to execute social media content plans and campaigns.\n\n**4. Video Editing & Motion Graphics**\n\n* Edit corporate videos, promotional content, interviews, and event highlights.\n* Develop motion graphics, animations, and visual effects for corporate and digital content.\n* Create engaging short-form video content fo",
+      "region_note": "",
+      "skills": 70,
+      "level": 80,
+      "domain": 70,
+      "fit": 73,
+      "why": "Strong match for UAE location, visual design aesthetics, corporate branding, and AI visual tools; gap is that this is a graphic/communication design role rather than UX/product design.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Graphic Designer",
+        "Senior Graphic designer",
+        "corporate branding materials",
+        "digital content",
+        "AI-generated visuals",
+        "corporate profiles",
+        "visual aesthetics",
+        "photorealistic AI generation",
+        "brand identity",
+        "typography",
+        "layout",
+        "Photoshop"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 0,
+      "ats_missing": [
+        "Graphic Designer",
+        "Senior Graphic designer",
+        "corporate branding materials",
+        "digital content",
+        "AI-generated visuals",
+        "corporate profiles",
+        "visual aesthetics",
+        "photorealistic AI generation",
+        "brand identity",
+        "typography",
+        "layout",
+        "Photoshop"
+      ]
     },
     {
       "title": "Lead Designer",
@@ -1209,110 +2033,27 @@
       "elig": "yes",
       "restriction": "",
       "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Product Owner – Mobile Super App",
-      "company": "Tentwenty",
-      "location": "Abu Dhabi, AZ, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-11-26",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=c21ac0a31a28322e",
-      "email": null,
-      "source": "indeed",
-      "salary": null,
-      "description": "We are looking for a Product Owner to oversee the development and evolution of a mobile super app at a client location in Abu Dhabi. This role requires a strategic and hands-on professional who can bridge the gap between client stakeholders and internal design & development teams to ensure seamless execution and delivery. The ideal candidate will have expert knowledge in project management, stakeholder management, and task prioritization while maintaining a strong focus on user experience, business objectives, and technical feasibility.\n\n### **requirements**\n\n* **Stakeholder Management**: Act as the primary point of contact for client stakeholders, ensuring alignment between business goals and digital execution.\n* **Product Ownership**: Define and prioritize the product roadmap, features, and backlog in collaboration with both the client and internal teams.\n* **Project & Task Management**: Oversee sprint planning, backlog grooming, and team deliverables to ensure timelines and quality standards are met.\n* **Internal Team Collaboration**: Work closely with UX/UI designers, developers, and QA teams to translate requirements into actionable development tasks.\n* **Technical Awareness**: Have a foundational understanding of React Native capabilities, mobile development constraints, and UI/UX best practices to facilitate informed decision-making.\n* **User-Centric Approach**: Define and refine user personas, user flows, and customer journeys to ensure an optimal digital experience.\n* **Status Reporting & Presentations**: Deliver clear and structured updates to internal and external stakeholders on progress, challenges, and next steps.\n* **Risk Management**: Identify project risks early and implement proactive mitigation strategies.\n* **Quality Assurance**: Ensure features meet business requirements, user needs, and technical feasibility before launch.\n* **Process Optimization**: Continuously refine workflows and collaboration practices to improve efficiency.\n\n### **skills*",
-      "region_note": "",
-      "skills": 60,
-      "level": 75,
-      "domain": 85,
-      "fit": 70,
-      "why": "Local to UAE and experienced in mobile apps, but the role is Product Owner rather than hands-on Product Designer.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "UI/UX & Graphic Designer",
-      "company": "Rayqube",
-      "location": "Remote, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-11",
-      "is_remote": true,
-      "url": "https://ae.indeed.com/viewjob?jk=cf5c77ac2747123f",
-      "email": null,
-      "source": "indeed",
-      "salary": "AED ?-2938.0",
-      "description": "**Shortlisted candidates must complete a design assessment to proceed.**\n\n**Company Overview**\n\nRayqube is a leading experiential technology company creating immersive, digitally led spatial experiences for brands, government entities, and cultural institutions. We specialize in storytelling through design, leveraging interactive technologies and high-impact installations at major events and exhibitions across the region.\n\n**About the Role**\n\nWe are looking for a creative, detail-oriented UI/UX & Graphic Designer to create intuitive digital experiences and compelling visuals for events, interactive installations, and brand experiences.\n\nThe ideal candidate combines interface design skills with graphic design and branding expertise, delivering consistent, engaging designs across touchscreen applications, web and mobile platforms, event screens, and print materials.\n\n**Responsibilities**\n\n* Design user-friendly interfaces for large-format touchscreens, interactive kiosks, web, and mobile applications.\n* Create user flows, wireframes, storyboards, and interactive prototypes to communicate design concepts.\n* Develop and maintain design systems, reusable components, and interface guidelines.\n* Develop visual concepts and layouts that follow client brand guidelines.\n* Adapt designs for different screen sizes, resolutions, aspect ratios, and production formats.\n* Collaborate with project managers, developers, and production teams; prepare organized files and clear design handoffs.\n* Conduct user research and usability testing where relevant, and review implemented designs for quality and usability.\n* Apply accessibility, readability, responsiveness, and usability best practices.\n* Manage multiple projects, incorporate client feedback, and meet agreed event and production deadlines.\n\n**Requirements**\n\n* Proven 2-3 years of experience as a UI/UX & Graphic Designer with a strong design portfolio.\n* Proficiency in Figma with a solid understanding of design systems.\n* Hands-on ",
-      "region_note": "",
-      "skills": 70,
-      "level": 60,
-      "domain": 70,
-      "fit": 67,
-      "why": "Matches UI/UX skillset and UAE location, though leans heavier on graphic design/installations than core product design.",
-      "work_mode": "remote",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Creative & Digital Content Designer (Mandatory UI, UX & Multimedia experience)",
-      "company": "Almadallah Healthcare Management",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-11-30",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=dd1928d6bab8c846",
-      "email": null,
-      "source": "indeed",
-      "salary": null,
-      "description": "**ALMADALLAH HEALTHCARE MANAGEMENT | DUBAI, UAE**\n\nAlmadallah Healthcare Management is looking for a versatile Creative & Digital Content Designer to turn briefs into clear, engaging, on-brand digital and multimedia experiences. In this role, you will create content across social, video, campaigns, print and digital interfaces, working closely with marketing, customer experience and product teams.\n\nWhat you will do\n\n· Create and edit short- and long-form videos, social posts, carousels, stories, motion graphics, explainers and animations for digital channels.\n\n· Develop campaign concepts and visual directions, then produce artwork for ATL, TTL and BTL campaigns, print, outdoor, events and exhibitions.\n\n· Design landing pages, microsites, email templates and app screens, including wireframes and prototypes, using relevant AI tools\n\n· Prepare bilingual and multi-format assets, applying accessible and responsive design principles across Arabic and English audiences.\n\n· Work from marketing and customer experience briefs, manage multiple deadlines and hand off production-ready files to web and product teams.\n\n· Maintain organised source files, brand templates and version control; use performance insights to refine creative work.\n\n· Use approved AI tools responsibly, reviewing outputs for quality, accuracy, brand fit, artefacts and licensing before use.\n\nWhat you will bring\n\n· A degree in graphic design, visual communication, multimedia, digital media, interaction design or a related field, with a proven UAE portfolio\n\n· Typically 5-6 years of experience in a creative, digital content or multimedia design role, with portfolio examples across social, video, motion and campaigns.\n\n· Expertise with graphic design tools such as Adobe Photoshop, Illustrator and InDesign, or Figma and Canva; video and motion tools such as Premiere Pro, After Effects, DaVinci Resolve or CapCut.\n\n· Knowledge of print production and the ability to prepare files to specification.\n\n· An understandin",
-      "region_note": "",
-      "skills": 65,
-      "level": 80,
-      "domain": 50,
-      "fit": 66,
-      "why": "Matches UI/UX requirement and located in Dubai, but role also demands video editing and graphic design execution.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Staff Product Designer, Global Public Sector",
-      "company": "Scale",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-10",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4468202383",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "",
-      "skills": 50,
-      "level": 80,
-      "domain": 80,
-      "fit": 65,
-      "why": "Seniority and location match, but the role is Product Design rather than Product Marketing.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": ""
+      "note": "",
+      "ats_keywords": [
+        "Lead Designer",
+        "brand design",
+        "layout",
+        "typography",
+        "digital/UX design",
+        "Adobe Creative Cloud",
+        "Figma",
+        "Sketch",
+        "prototyping",
+        "art direction"
+      ],
+      "ats": 50,
+      "ats_missing": [
+        "layout",
+        "typography",
+        "Adobe Creative Cloud",
+        "Sketch",
+        "art direction"
+      ]
     }
   ],
   "rejected": [
@@ -2315,6 +3056,302 @@
       "url": "https://ae.indeed.com/viewjob?jk=fbf91d4cfbf20d74",
       "source": "indeed",
       "reason": "Weak match for this resume (26% fit)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "TalentXO",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4501918551",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "UX Designer I / II",
+      "company": "MakeMyTrip",
+      "location": "Gurgaon, Haryana, India",
+      "url": "https://www.linkedin.com/jobs/view/4501916838",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Junior UI/UX Designer",
+      "company": "Floydee Infotech Private Limited",
+      "location": "Greater Kolkata Area",
+      "url": "https://www.linkedin.com/jobs/view/4499952534",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Product Interface Designer - UI/UX",
+      "company": "Real Time Applications Center - RTAC",
+      "location": "Kolhapur, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4499963185",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "Benchmark Construction Technology Corp",
+      "location": "India",
+      "url": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/ui-ux-designer?utm_source=api",
+      "source": "himalayas",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Marketing Manager (Online & Offline)",
+      "company": "dubai library distributors",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=5ec378597d8196c8",
+      "source": "indeed",
+      "reason": "Weak match for this resume (26% fit)"
+    },
+    {
+      "title": "Graphic Designer - Creative Designer & 3D Visualizer",
+      "company": "BABYGROW FZC",
+      "location": "Sharjah, SH, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=7611c539ba317657",
+      "source": "indeed",
+      "reason": "Weak match for this resume (33% fit)"
+    },
+    {
+      "title": "Videographer / Video Editor",
+      "company": "KAMDHENU REAL ESTATE LLC",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=f21a7ad2a2482383",
+      "source": "indeed",
+      "reason": "Weak match for this resume (16% fit)"
+    },
+    {
+      "title": "Expert Cake Decorator / Cake Designer",
+      "company": "Cafe Forty Four",
+      "location": "Ajman, AJ, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=9fb9d2ae6c5f64ff",
+      "source": "indeed",
+      "reason": "Weak match for this resume (3% fit)"
+    },
+    {
+      "title": "Digital Marketing Executive",
+      "company": "Double You Textile Trading",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=6fb5a59c6d52f1c3",
+      "source": "indeed",
+      "reason": "Weak match for this resume (28% fit)"
+    },
+    {
+      "title": "Fashion Model",
+      "company": "NOUR SABI",
+      "location": "Sharjah, SH, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=bb8179dc3489fcd1",
+      "source": "indeed",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Field Marketing Specialist - YubiMENA",
+      "company": "YUBI",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=a1e5306640183cc1",
+      "source": "indeed",
+      "reason": "Weak match for this resume (45% fit)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Ambition",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4499952021",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Procore Technologies",
+      "location": "Austin, TX, USA",
+      "url": "https://www.linkedin.com/jobs/view/4493294875",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "YouTrip",
+      "location": "Pasig, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4438476351",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer, AI",
+      "company": "MaintainX",
+      "location": "Miami, FL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4468038202",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer, Payments",
+      "company": "Clio",
+      "location": "Calgary, Alberta, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4476226824",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Toss Place(토스플레이스)",
+      "location": "Seoul, Seoul, South Korea",
+      "url": "https://www.linkedin.com/jobs/view/4429352053",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Staff Product Designer",
+      "company": "Stepful",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4460114928",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Graphic Designer",
+      "company": "ADIV Human Resources Consultancies, L.L.C",
+      "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4499950156",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Multimedia Developer",
+      "company": "JOLAHA - THE WEAVER",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4499955419",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (28% fit)"
+    },
+    {
+      "title": "CRM Manager (Igaming)",
+      "company": "LC Tech LL",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4499934828",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (32% fit)"
+    },
+    {
+      "title": "CRM Specialist (Igaming)",
+      "company": "LC Tech LL",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4499934800",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Areed.ai",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4499589868",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (38% fit)"
+    },
+    {
+      "title": "Service Excellence Expert",
+      "company": "Zayed University",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501935368",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Product Manager",
+      "company": "ISA",
+      "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4427557758",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Ux designer H/F",
+      "company": "Kicklox",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4501927245",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX/UI Designer (Remote)",
+      "company": "Navokaar",
+      "location": "USA",
+      "url": "https://www.linkedin.com/jobs/view/4501931511",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "【UI・UXデザイナー／自社SaaSプロダクト】本気で世界一を目指す東大松尾研発AIスタートアップ",
+      "company": "doda (デューダ)",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4501930087",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer confirmé(e) UX/UI H/F Paris - Bordeaux - Lyon",
+      "company": "Capgemini",
+      "location": "Lyon, Auvergne-Rhône-Alpes, France",
+      "url": "https://www.linkedin.com/jobs/view/4501777187",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Sr. Product Designer - Map Viewer",
+      "company": "Esri",
+      "location": "Redlands, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4450606995",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Rillet",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4468833858",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Digital Experience Designer",
+      "company": "Wounded Warrior Project",
+      "location": "Jacksonville, FL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4477873902",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Codex Solutions",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4499914292",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer (f/m/d)",
+      "company": "ZEAL Network SE",
+      "location": "Besthorpe, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4484891741",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UI/UX Designer",
+      "company": "2K",
+      "location": "Burnaby, British Columbia, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4469228983",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "Octopus Energy",
+      "location": "Ancarano, Abruzzi, Italy",
+      "url": "https://www.linkedin.com/jobs/view/4477427200",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
     }
   ]
 }
