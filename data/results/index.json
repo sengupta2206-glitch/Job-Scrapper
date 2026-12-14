@@ -1,0 +1,17 @@
+{
+  "profiles": [
+    {
+      "slug": "design-intern",
+      "profile": "Design Intern",
+      "count": 0,
+      "generated_at": "2026-12-14T07:52:57.972628+00:00"
+    },
+    {
+      "slug": "product-designer",
+      "profile": "Product Designer",
+      "count": 15,
+      "generated_at": "2026-12-14T07:53:06.265364+00:00"
+    }
+  ],
+  "generated_at": "2026-12-14T07:53:11.346516+00:00"
+}
