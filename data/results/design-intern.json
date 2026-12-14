@@ -1,7 +1,7 @@
 {
   "profile": "Design Intern",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\", \"India\"], [], \"internship\", \"design-intern/Sananda_Sengupta_Resume_.pdf\"]",
-  "generated_at": "2026-12-14T08:38:00.732820+00:00",
+  "generated_at": "2026-12-14T08:46:59.244502+00:00",
   "query": {
     "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
     "home_country": "United Arab Emirates",
@@ -24,7 +24,7 @@
     "eligible": 28,
     "unclear": 7,
     "pending": 0,
-    "filtered_out": 98,
+    "filtered_out": 102,
     "sources": {
       "indeed": 20,
       "linkedin": 15
@@ -1715,6 +1715,38 @@
       "company": "Siemens",
       "location": "Changzhou-Wuxi-Suzhou Metropolitan Area",
       "url": "https://www.linkedin.com/jobs/view/4494022733",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "User Experience Design Intern",
+      "company": "Epic",
+      "location": "Minneapolis, MN, USA",
+      "url": "https://www.linkedin.com/jobs/view/4466657093",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Stage UX/UI",
+      "company": "Dedalus",
+      "location": "Artigues-près-Bordeaux, Nouvelle-Aquitaine, France",
+      "url": "https://www.linkedin.com/jobs/view/4498307168",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer Intern",
+      "company": "Cboe Global Markets",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4462573802",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "User Experience Designer Intern",
+      "company": "HDR",
+      "location": "Omaha, NE, USA",
+      "url": "https://www.linkedin.com/jobs/view/4471536217",
       "source": "linkedin",
       "reason": "Onsite role outside United Arab Emirates"
     }
