@@ -46,21 +46,17 @@ def run_profile(path: str) -> dict:
     if resume_file and not resume_text:
         print(f"  [warn] resume '{resume_file}' not found/empty in resumes/")
 
-    jobs = rank(jobs, resume_text, model=profile.get("model", os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")))
-
-    # A fit-sorted view for the dashboard, alongside the newest-first list.
-    scored = [j for j in jobs if isinstance(j.get("fit"), (int, float))]
-    top = sorted(scored, key=lambda j: j["fit"], reverse=True)[:10]
-
-    return {
+    # Ranking happens after the merge (in main), so carried-over jobs get scored
+    # against the current resume too.
+    result = {
         "profile": name,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "query": {k: profile.get(k) for k in
                   ("keywords", "locations", "remote", "job_type", "freshness", "exclusions")},
         "count": len(jobs),
         "jobs_newest_first": jobs,
-        "top_matches": top,
     }
+    return result, resume_text
 
 
 def main():
@@ -72,7 +68,7 @@ def main():
     index = []
     for p in profiles:
         try:
-            result = run_profile(p)
+            result, resume_text = run_profile(p)
         except Exception as e:
             print(f"[error] profile {p} failed: {e}")
             continue
@@ -94,10 +90,17 @@ def main():
             except Exception:
                 pass
         jobs = sorted(merged.values(), key=lambda j: j.get("date_posted", ""), reverse=True)[:limit]
+        # Score any job that doesn't yet have a fit, against the current resume
+        # (covers new jobs and carried-over ones). Cheap: only the unscored ones.
+        model = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
+        if resume_text:
+            unscored = [j for j in jobs if not isinstance(j.get("fit"), (int, float))]
+            if unscored:
+                print(f"  scoring {len(unscored)} unscored jobs against resume")
+                rank(unscored, resume_text, model=model)   # mutates in place
         scored = [j for j in jobs if isinstance(j.get("fit"), (int, float))]
         result["jobs_newest_first"] = jobs
         result["count"] = len(jobs)
-        result["new_this_run"] = len(result.get("jobs_newest_first", []))  # informational
         result["top_matches"] = sorted(scored, key=lambda j: j["fit"], reverse=True)[:10]
         json.dump(sanitize(result), open(out, "w", encoding="utf-8"),
                   ensure_ascii=False, indent=2, allow_nan=False)
