@@ -1,13 +1,7 @@
 {
   "name": "Product Designer",
   "keywords": "interaction designer product designer UX designer",
-  "exclusions": [
-    "senior",
-    "lead",
-    "principal",
-    "head of",
-    "director"
-  ],
+  "exclusions": [],
   "locations": [
     "United Arab Emirates",
     "Remote"
