@@ -70,8 +70,13 @@ export default function Settings() {
     setMsg("Uploading…");
     const r = await fetch("/api/resumes", { method: "POST", body: fd });
     const j = await r.json();
-    if (r.ok) { setMsg("Resume added ✓"); loadResumes(editing.slug); }
-    else setMsg(j.error || "Upload failed");
+    if (r.ok) {
+      setMsg("Resume added ✓");
+      // Reflect the auto-activated resume in the form so a later Save keeps it.
+      const path = `${editing.slug}/${j.name}`;
+      setEditing(prev => (prev && !prev.resume) ? { ...prev, resume: path } : prev);
+      loadResumes(editing.slug);
+    } else setMsg(j.error || "Upload failed");
     e.target.value = "";
   }
 
