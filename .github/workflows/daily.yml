@@ -32,5 +32,11 @@ jobs:
           git config user.name  "job-scrapper-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/results
-          git commit -m "Update job results ($(date -u +%Y-%m-%d))" || echo "no changes"
-          git push
+          git commit -m "Update job results ($(date -u +%Y-%m-%d))" || { echo "no changes"; exit 0; }
+          # The repo can move while the search runs (app saves, other runs),
+          # so rebase onto latest main and retry before giving up.
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            echo "push race, retry $i"; sleep 4
+          done
+          echo "could not push after retries"; exit 1
