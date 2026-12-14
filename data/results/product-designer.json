@@ -1,6 +1,6 @@
 {
   "profile": "Product Designer",
-  "generated_at": "2026-12-14T06:01:07.996978+00:00",
+  "generated_at": "2026-12-14T06:09:38.995729+00:00",
   "query": {
     "keywords": "interaction designer product designer UX designer",
     "locations": [
@@ -18,8 +18,68 @@
       "director"
     ]
   },
-  "count": 9,
+  "count": 14,
   "jobs_newest_first": [
+    {
+      "title": "Product Designer",
+      "company": "Cebu Pacific Air",
+      "location": "Pasay, National Capital Region, Philippines",
+      "job_type": NaN,
+      "date_posted": "2026-12-13",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4450248216",
+      "email": NaN,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Sr UX Designer",
+      "company": "Clean Harbors",
+      "location": "Hyderabad, Telangana, India",
+      "job_type": NaN,
+      "date_posted": "2026-12-11",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4485237319",
+      "email": NaN,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Choice Hotels International",
+      "location": "Scottsdale, AZ, USA",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-09",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4475866965",
+      "email": NaN,
+      "source": "linkedin",
+      "salary": null,
+      "description": "* This role is not eligible for sponsorship AND is four days onsite hybrid at our N. Scottsdale office \\*\\*\n\n**Who are we looking for?**\nChoice Hotels, one of the world’s largest lodging franchisors, has an exciting new opportunity as our Product Designer on the Digital Commerce team. Digital Commerce builds and improves the digital experiences our guests use to book and manage their stays, as well as the internal tools our Customer Care team relies on to support them. As a key member of this team, you will design intuitive, accessible experiences that make booking easier for guests and make it easier for our Customer Care agents to help them.\n  \n  \nAre you a curious, collaborative designer who enjoys turning complex problems into simple, usable experiences for both guests and the people who support them? We invite you to apply today for our Product Designer IC2 role and #MakeItYourChoice.\n  \n  \n**Your Responsibilities**\n\n* Design user journeys, task flows, wireframes, prototypes, and high-fidelity designs for guest-facing web and mobile products, as well as internal tools used by our Customer Care team.\n* Partner with Customer Care to understand agent needs, call workflows, and service recovery moments, and translate those insights into clearer, more efficient internal tools.\n* Support the integration of AI-powered chat features, guided response tools, and knowledge-support experiences that help agents work faster and more consistently.\n* Apply human-centered design methods to simplify complex workflows, balancing guest needs, business goals, and technical feasibility.\n* Plan and support user research, including stakeholder interviews, usability testing, and journey mapping, and turn findings into clear design recommendations.\n* Design, prototype, and hand off work in Figma using Choice’s established design systems, component libraries, and accessibility standards.\n* Collaborate with Product Managers, Engineers, Researchers, Analysts, and other designers throughout",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "UX/UI Designer",
+      "company": "EyeSee",
+      "location": "Belgrade, Serbia",
+      "job_type": NaN,
+      "date_posted": "2026-12-08",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4499896210",
+      "email": NaN,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
     {
       "title": "User Experience Designer- Pay",
       "company": "Bybit",
@@ -59,6 +119,21 @@
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4498887808",
       "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "UX Designer (Figma & Mobile Apps) - Remote Work | REF#309155",
+      "company": "BairesDev",
+      "location": "Recife, Pernambuco, Brazil",
+      "job_type": NaN,
+      "date_posted": "2026-12-01",
+      "is_remote": true,
+      "url": "https://www.linkedin.com/jobs/view/4487018468",
+      "email": NaN,
       "source": "linkedin",
       "salary": null,
       "description": "",
@@ -156,5 +231,6 @@
       "why": "no resume provided"
     }
   ],
-  "top_matches": []
+  "top_matches": [],
+  "new_this_run": 14
 }
