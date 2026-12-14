@@ -1,6 +1,6 @@
 {
   "profile": "Product Designer",
-  "generated_at": "2026-12-14T08:08:43.969317+00:00",
+  "generated_at": "2026-12-14T08:11:40.140496+00:00",
   "query": {
     "keywords": "interaction designer product designer UX designer",
     "locations": [
@@ -84,25 +84,25 @@
       "url": "https://www.linkedin.com/jobs/view/4469806141",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "",
       "fit": 65,
-      "why": "Matching strengths include enterprise platform design experience, while the biggest gap is a lack of specific sports and fan engagement focus in recent roles."
+      "why": "Strong match in enterprise product design and systems experience, but the job lacks specific location context and domain alignment."
     },
     {
       "title": "Senior Product Designer, Visual and Design Systems",
       "company": "Easygenerator",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "job_type": null,
+      "job_type": "fulltime",
       "date_posted": "2026-12-11",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4484940907",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
+      "salary": null,
+      "description": "We are looking for a senior product designer to lead the visual direction of our product suite and own the visual layer of our design system.\n  \n  \nThis role shapes a unified visual identity across our product suite. You'll build on a token-based design system with an established component library, and on a new visual direction we've developed with an AI agent trained on our brand. You will take that direction further, apply it consistently across every product, and build it into the system so that every squad uses it by default.\n  \n  \nYou will be part of the platform team. Around 70 percent of your time goes into visual design and the design system, and the rest into product design work on the platform.\n  \n  \nThis is a long-term role. Once the foundation is in place, you continue to develop it.\n  \n  \n**What You'll Do**\n\n* Review our current products and decide which visual inconsistencies to address first.\n* Define the visual language: typography, colour, layout and density, iconography, illustration and motion.\n* Build it into the design system as components, including interaction states, transitions and micro-interactions.\n* Develop our early visual direction into a documented standard for all squads.\n* Work with the other designers and with engineering to get the system adopted across products.\n* Design and ship product work for the platform team.\n* Work in code. Our designers use Claude Code to build and open pull requests, following clear guidelines on when to involve a developer.\n\n**What You Bring**\n\n* Senior or lead level product design experience, with visual design as your strongest skill.\n* A portfolio showing visual systems you created and the thinking behind them. We are specifically looking for work with a clear visual identity, beyond well-designed user flows.\n* Experience building and maintaining a design system that other designers and engineers used.\n* Experience with motion and interaction design.\n* Experience customising and extending an existing",
       "fit": 70,
-      "why": "Matching strengths include deep design systems expertise, while the biggest gap is the shift from heavy fintech/telecom self-service to documentation and visual tools."
+      "why": "Matching strengths in design systems and AI-assisted workflows, with the biggest gap being a shift toward a heavy focus on visual design rather than end-to-end product architecture."
     },
     {
       "title": "Head of Product Design & Experience",
@@ -114,10 +114,10 @@
       "url": "https://www.linkedin.com/jobs/view/4499148473",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "We are seeking a\n**Head of Product Design & Experience**\nto lead the creation of intuitive, customer-centric digital financial products that drive financial inclusion and seamless payment experiences across emerging African markets. This role will own the end-to-end user experience strategy, combining customer research, product design, and innovation to ensure products are deeply aligned with user needs and business objectives. The successful candidate will establish and scale design excellence, leverage AI-powered design methodologies, and collaborate closely with cross-functional teams to deliver impactful, scalable solutions while shaping the organization's design vision, standards, and experience principles.\n\n**Key Responsibilities:**\n\n* Lead customer research and user journey mapping to identify customer needs, pain points, and opportunities across digital and physical service touchpoints.\n* Translate customer insights into product requirements, features, and user experiences that align with business objectives.\n* Design and test wireframes, prototypes, and end-to-end user flows to validate concepts before development.\n* Establish and maintain a scalable design system, ensuring consistency, accessibility, and high-quality user experiences across all products.\n* Deliver detailed, development-ready designs and specifications, collaborating closely with engineering teams throughout the product lifecycle.\n* Utilize AI-powered design and research tools to accelerate discovery, prototyping, testing, and design delivery processes.\n* Monitor product performance post-launch, analyze user feedback and behavioural data, and drive continuous experience improvements.\n* Define and champion the organization's design vision, standards, and best practices while building and mentoring a high-performing design function.\n\n**Requirements:**\n\n* University Degree. MBA or a master’s degree in a business field is desirable.\n* Product Design, Experience Design, and UX Research certifica",
-      "fit": 75,
-      "why": "Matching strengths include extensive fintech and emerging market digital experience, while the biggest gap is leadership scope moving from principal IC back to an executive Head role."
+      "fit": 60,
+      "why": "Strong fintech and AI design background, with the biggest gap being the target region mismatch (emerging African markets vs UAE)."
     },
     {
       "title": "Sr UX Designer",
@@ -183,16 +183,16 @@
       "title": "Sr Staff Product Designer - Krak",
       "company": "Kraken",
       "location": "United Arab Emirates",
-      "job_type": "fulltime",
+      "job_type": null,
       "date_posted": "2026-12-10",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4492109021",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "**Building the Future of Open Finance**\nPayward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n  \n  \n**The team**\nFounded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.\n  \n  \nWe’re looking for a Senior Staff Product Designer to lead design for Krak and help us build a neobank people trust with their everyday money.\n  \n  \nThis is a high-impact individual contributor role with responsibility for design across the product. You’ll set the direction for the Krak experience, influence product strategy, and stay close to the details through execution.\n  \n  \nWe’re a hardworking team that moves fast and ships with purpose. We’re straight-talking, no-nonsense, and deeply invested in the quality of what we build. We care about craft, we care about our customers, and we care about getting things right.\n  \n  \nBuilding a neobank means earning people’s trust in the moments that matter: getting started, moving money, making a payment, or understanding what’s happened when something goes wrong. You’ll help make those experiences clear and reliable, bringing the same care to everyday interactions as you do to the overall product vision.\n  \n  \n**The Opportunity**\n\n* Own the design direction for Krak, connecting onboarding, accounts, payments, and spending into one coherent experience.\n* Make everyday banking clear and intuitive, from understanding balances and fees to tracking payments and resolving problems.\n* Shape product strategy and roadmap decisions with product, engineering, and leadership.\n* Lead",
-      "fit": 78,
-      "why": "Matching strengths include robust fintech, banking, and mobile product design, while the biggest gap is the lack of explicit crypto/Web3 domain experience."
+      "salary": null,
+      "description": "",
+      "fit": 65,
+      "why": "Matching strengths in complex, scalable product design, with the biggest gap being lack of explicit crypto/Web3 experience."
     },
     {
       "title": "Staff Product Designer, Global Public Sector",
@@ -204,10 +204,10 @@
       "url": "https://www.linkedin.com/jobs/view/4468202383",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "",
-      "fit": 60,
-      "why": "Matching strengths include public sector and government client work, while the biggest gap is the lack of specialized AI-driven public sector platform design."
+      "fit": 85,
+      "why": "Strong match in senior agency/consultancy experience and local Dubai presence, with the biggest gap being leadership scale for a purely agency role."
     },
     {
       "title": "Senior Product Designer, PaidIt",
@@ -369,25 +369,25 @@
       "url": "https://www.linkedin.com/jobs/view/4499885849",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "",
-      "fit": 90,
-      "why": "Matching strengths include extensive Dubai market presence and agency/consultancy background, while the biggest gap is agency-specific client rotation demands."
+      "fit": 80,
+      "why": "Matching strengths in travel/aviation industry background and Dubai location, with the biggest gap being transition to an aviation-specific UX lead role."
     },
     {
       "title": "Lead UX Designer",
       "company": "Air Arabia",
       "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
-      "job_type": "fulltime",
+      "job_type": null,
       "date_posted": "2026-12-08",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4499015658",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "**Job Purpose**\nDesign and deliver high-quality, intuitive, and visually engaging front-end interfaces and visual artifacts in accordance with ISA standards, quality requirements, and established design practices. Ensure the efficient and timely delivery of user-focused design solutions that effectively address client requirements and business needs, while enhancing usability, functionality, navigation, and overall user experience. Provide design guidance and support to ensure consistent, effective, and engaging experiences across new and existing airline application software.\n  \n  \nKey Result Responsibilities\n  \n  \n\n* Understands, Modals, Prototypes, Designs and Iterates the visual aspect of existing and new, complex and high-performance airline application software following end user feedback and ISA standards using recommended methodology and tools.\n* Works with technical staff and clients in different locations to understand problems with software and resolve them.\n* Plan, organize and manage tasks while providing feedback to junior design team members to best suite the demands of the projects.\n* Resolves customer complaints related to design and responds with suggestions for improvements and enhancements.\n* Participates with the development team to demonstrate software to stakeholders.\n* Coordinates with team lead on workload and assignments and work in agile environments.\n\nKey Result Responsibilities-Continued\n  \n  \n\n* Provides regular status of each assigned tasks and escalate as necessary.\n* Provides assistance and educating to other team members in area(s) of design, design techniques, design tools and methodology.\n* Collaborate with the other members in identifying and improving both professional and personal skills to suit the demands of the company goals.\n* Learns and be acquainted to the latest technologies in the market that serves ISA’s development purposes on continuous basis.\n\n**People Management**\n\n* Provides direction, coaching and guidance to tea",
-      "fit": 85,
-      "why": "Matching strengths include regional UAE experience and airline/travel domain background, while the biggest gap is shifting from massive telco scale to regional aviation apps."
+      "salary": null,
+      "description": "",
+      "fit": 50,
+      "why": "Generic job title with insufficient details, but candidate's senior background might be overqualified or misaligned."
     },
     {
       "title": "Lead UX Designer",
@@ -399,10 +399,10 @@
       "url": "https://www.linkedin.com/jobs/view/4500024433",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "",
-      "fit": 70,
-      "why": "Matching strengths include complex product UX design, while the biggest gap is the specific adherence to ISA standards."
+      "fit": 85,
+      "why": "Matching strengths in AI-first product design and end-to-end UX, with the biggest gap being the specific focus on B2B communication software."
     },
     {
       "title": "UX/UI Designer",
@@ -429,25 +429,25 @@
       "url": "https://www.linkedin.com/jobs/view/4498060884",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "About Superchat\n  \nSuperchat is building AI-powered products that transform how businesses communicate, automate workflows, and engage with customers. We combine cutting-edge AI with exceptional user experiences to create products that feel intuitive, intelligent, and genuinely useful.\n  \nWe're looking for a Senior Product Designer who thrives at the intersection of strategy, design, and technology. You'll play a key role in shaping our product vision, designing world-class AI experiences, and collaborating closely with Product, Engineering, and AI teams.\n  \n  \nWhat You'll Do\n  \nOwn the end-to-end product design process, from discovery and research through wireframes, prototypes, high-fidelity UI, testing, and delivery.\n  \nDesign intuitive, scalable, and elegant user experiences across web and mobile platforms.\n  \nPartner closely with Product Managers, Engineers, AI/ML teams, and stakeholders to define product strategy and translate complex requirements into simple user experiences.\n  \nLead user research, usability testing, customer interviews, and data-driven design improvements.\n  \nDesign AI-first experiences including conversational interfaces, copilots, intelligent workflows, automation, and human-in-the-loop interactions.\n  \nCreate user journeys, information architecture, interaction flows, wireframes, prototypes, and polished visual designs.\n  \nBuild and maintain scalable design systems, UI libraries, and component standards in Figma.\n  \nAdvocate for user-centered design while balancing business goals, technical feasibility, and speed of execution.\n  \nUse product analytics, customer insights, and experimentation to continuously improve product usability and adoption.\n  \nMentor junior designers and contribute to establishing a strong design culture.\n  \n  \nWhat We're Looking For\n  \n5-8+ years of experience in Product Design, UX/UI Design, or Digital Product Design.\n  \nStrong portfolio demonstrating end-to-end product thinking, problem solving, and high-quality v",
-      "fit": 88,
-      "why": "Matching strengths include AI-native design workflows and end-to-end product design, while the biggest gap is enterprise AI startup tooling focus."
+      "fit": 10,
+      "why": "Hard blocker due to seniority mismatch, as the candidate has 15+ years of experience while this is explicitly a Graduate Programme for entry-level candidates."
     },
     {
       "title": "Graduate Programme 2027: Product Designer",
       "company": "Revolut",
       "location": "United Arab Emirates",
-      "job_type": null,
+      "job_type": "fulltime",
       "date_posted": "2026-12-07",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4418831598",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 15,
-      "why": "Matching strengths include foundational design skills, while the biggest gap is seniority mismatch as the candidate has 15+ years of experience versus a graduate programme."
+      "salary": null,
+      "description": "**About Revolut**\nPeople deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day.\n  \n  \nAs we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution.\n  \n  \n**About The Graduate Programme**\nOur Graduate Programme is built for ambitious graduates who want to launch their careers in fintech. Over this 12-month programme, you’ll work on real projects, solve complex challenges, and make an impact from day one. With structured training and hands-on experience, you’ll grow your skills while exploring different areas of the business.\n  \n  \nTop performers can be promoted during or after the programme, giving you the chance to continue your journey at Revolut.\n  \n  \n**About The Role**\nDesign at Revolut is all about balancing that sense of creativity with a deep attention to detail. Our customers have come to expect a certain level of look and feel from our products, and it's up to us to keep pushing their expectations higher.\n  \n  \nWe’re looking for Graduate Product Designers who want to shape end-to-end experiences, solve problems with creativity, and design products that customers love.\n  \n  \nUp to shape what's next in finance? Let’s get in touch.\n  \n  \n**Join us from anywhere**\nThe Graduate Programme is open to international applicants ready to relocate to one ",
+      "fit": null,
+      "why": ""
     },
     {
       "title": "Senior Product Designer (UX & UI)",
@@ -504,10 +504,10 @@
       "url": "https://www.linkedin.com/jobs/view/4497799183",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "**About Us**\n\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 80 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n\nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n\nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n\n**Role Summary**\n\nWe’re looking for a Product Designer to create intuitive, user-centered trading experiences across web and mobile. You’ll lead user research to uncover crypto users’ needs and pain points, translate insights into effective UX/UI solutions, and partner with Product Managers to shape product direction. Working closely with Front-End Engineers, you’ll ensure high-quality design implementation while balancing business objectives with a seamless user experience.\n\n**Requirements**\n\n* Bachelor’s degree or above in a design-related field; overseas study experience is a plus.\n* 1–3+ years of UI/UX design experience; experience designing for user growth or AI-related products is preferred.\n* Proficiency in Figma, Adobe Creative Suite, and other design tools. Strong product and interaction design thin",
-      "fit": 46,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "fit": 65,
+      "why": "Strong background in fintech and payment self-service design, but lacks specific cryptocurrency exchange and Web3 domain experience."
     },
     {
       "title": "User Experience Designer- Growth",
@@ -519,10 +519,10 @@
       "url": "https://www.linkedin.com/jobs/view/4498002049",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "**About Us**\n\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 80 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n\nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n\nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n\n**Role Overview**\n\nA UX/UI designer focused on user growth, working closely with the Growth team to design and optimize user journeys and growth tools. Bridges user experience objectives with business growth goals to drive sustainable improvements in retention and conversion rates.\n\n**Key Responsibilities**\n\n* **User Journey Design**\n  : Collaborate with the Growth team to complete user journey and growth tool design and iteration requirements\n* **Design Execution & Tracking**\n  : Ensure design fidelity in implementation; track post-launch performance and propose data-driven improvement plans\n* **User Research & Insights**\n  : Conduct market research, user interviews, and feedback management for owned projects to drive experience improvements\n* **Cross-Team Support**\n  : Quickly understand business context w",
-      "fit": 49,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "fit": 65,
+      "why": "Extensive mobile growth and retention product design experience, but missing direct crypto and Web3 ecosystem background."
     },
     {
       "title": "Senior UI/UX Designer",
@@ -564,10 +564,10 @@
       "url": "https://www.linkedin.com/jobs/view/4498887808",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "",
-      "fit": 99,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "fit": 75,
+      "why": "Solid AI product design and consulting background, but lacks explicit details on enterprise AI platform scope."
     },
     {
       "title": "Senior UX Designer - Remote USA",
@@ -588,16 +588,16 @@
       "title": "Lead Product designer",
       "company": "FinTop Consulting",
       "location": "Dubai, United Arab Emirates",
-      "job_type": null,
+      "job_type": "fulltime",
       "date_posted": "2026-12-04",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4496133024",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 99,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "salary": null,
+      "description": "**Lead Product Designer**\n\n**About the Company**\n\nWe are a global financial services organisation providing online trading and investment solutions to retail customers across international markets. The company offers access to multiple financial markets, including Forex, equities and commodities, through its consumer-facing digital platforms.\n\n**Role Overview**\n\nWe are looking for an experienced Lead Product Designer to lead the design vision and experience transformation across our digital products.\n\nThis role will be responsible for elevating the overall product experience, establishing a new visual language, building and implementing a scalable design system, and ensuring that product experiences are intuitive, consistent and commercially effective.\n\nThe successful candidate will lead the design team while remaining hands-on, working closely with Product, Engineering and Business leadership to shape the product experience and drive measurable improvements in customer engagement, retention and acquisition.\n\n**Key Responsibilities**\n\n* Lead the overall product design vision, driving a comprehensive visual and experiential transformation across digital products.\n* Build and establish a scalable design system, ensuring consistency, usability and adoption across design and engineering teams.\n* Redesign end-to-end customer journeys, making complex financial and trading experiences intuitive and accessible.\n* Define the experience strategy across product platforms, brand and marketing touchpoints.\n* Establish and maintain design quality standards, including design reviews, critique processes and validation before product releases.\n* Lead, mentor and develop the design team, including hiring, performance management and career development.\n* Establish design processes, governance, research practices, tooling and resource allocation.\n* Prioritise design initiatives based on customer needs, business impact and product strategy.\n* Own continuous user research, engaging direc",
+      "fit": 85,
+      "why": "Excellent match in fintech, trading/financial solutions, and design systems leadership, but senior leadership scope is slightly broad relative to a pure individual contributor path."
     },
     {
       "title": "UX Designer",
@@ -624,10 +624,10 @@
       "url": "https://ae.indeed.com/viewjob?jk=7eaf0195598709a1",
       "email": null,
       "source": "indeed",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "**Company Description**\n\nJoining NEXTON means becoming part of a company where the mindset of a consulting firm, the creativity of a digital factory, and the momentum of a tech consultancy come together! Thanks to our expertise, we support major enterprise clients and pure players such as SNCF, Orange, and BNP Paribas in their digital evolution and innovation strategies.\n\nFounded in 2011, NEXTON now brings together a team of over 450 experts specializing in digital, design, agility, product, and software engineering. Together, they foster an ecosystem rich in diverse knowledge and skills.\n\n **Job Description**\n\n**NEXTON** is hiring a **Senior Product Designer – Motion (M/F)**, on a **permanent contract (CDI)**, in **Dubai**!\n\n**Your future work environment:**\n\nWe are recruiting for one of our major banking clients, within an Experience & Product Design department of nearly 90 people organized into agile tribes and squads of 8 to 12 members. Following the recent redesign of the bank's flagship mobile application, your role will be to bring a strategic motion design dimension to elevate the perceived quality, craft, and fluidity of existing user journeys.\n\n**Your missions:**\n\n* Refine and elevate the user experience of the existing mobile application without creating new user journeys or new features.\n* Design and integrate relevant micro-interactions and animations into core product flows.\n* Structure and roll out a systemic approach by actively contributing to the definition and governance of the motion system.\n* Deliver production-ready screens, animated prototypes, and components in close alignment with the multi-platform design system (iOS, Android, web).\n* Present, articulate, and justify your pattern and animation choices to design, product, business, and engineering teams.\n* Collaborate closely with developers to ensure faithful, smooth, and high-performing implementation of animations in production.\n\n **Qualifications**\n\n* Extensive experience as a Senior Pro",
-      "fit": 46,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "fit": 45,
+      "why": "Strong Dubai banking experience and enterprise scale, but the role explicitly requires a specialized Motion Design focus which is absent from the resume."
     },
     {
       "title": "Product Designer Senior – Motion H/F",
@@ -639,40 +639,40 @@
       "url": "https://ae.indeed.com/viewjob?jk=34b1e9abe72d6954",
       "email": null,
       "source": "indeed",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "**Description de l'entreprise**\n\n**Qui sommes-nous ?**\n\nRejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une agence et la dynamique d'une ESN ! Grâce à notre expertise, nous accompagnons des clients grands comptes et des pure players tels que SNCF, Orange, et BNP Paribas dans leurs stratégies d'évolution et d'innovation digitale.\n\nFondée en 2011, NEXTON réunit aujourd'hui une équipe de plus de 450 experts spécialisés dans le digital, le design, l'agilité, le produit et le développement. Ensemble, ils créent un écosystème riche en connaissances et en compétences diversifiées.\n\n **Description du poste**\n\n**NEXTON** recrute un **Product Designer Senior – Motion H/F**, en **CDI**, à **Dubaï** !\n\n**Ton futur environnement de travail :**\n\nNous recrutons pour l'un de nos grands comptes clients du secteur bancaire, au sein d'une direction Experience & Product Design regroupant près de 90 collaborateurs organisés en tribes et squads agiles de 8 à 12 personnes. Suite à la refonte récente de l'application mobile phare de la banque, ton rôle consistera à apporter une dimension motion design stratégique afin d'élever la qualité perçue et la fluidité des parcours existants.\n\n**Tes missions :**\n\n* Affiner et sublimer l'expérience utilisateur de l'application mobile existante sans créer de nouveaux parcours ni de nouvelles fonctionnalités.\n* Concevoir et intégrer des micro-interactions et des animations pertinentes au cœur des parcours produit classiques.\n* Structurer et déployer une approche systémique en contribuant activement à la définition du motion system.\n* Livrer des écrans, prototypes animés et composants prêts pour la production en étroite cohérence avec le design system multi-plateformes (iOS, Android, web).\n* Présenter, argumenter et justifier tes choix de patterns et d'animations auprès des équipes design, produit, métier et engineering.\n* Collaborer étroitement avec les développeurs pour garantir une intég",
-      "fit": 12,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "fit": 45,
+      "why": "Strong Dubai banking background and agile setup, but the position requires specialized motion design expertise not highlighted in the candidate's profile."
     },
     {
       "title": "Senior Product Designer – Motion (M/F)",
       "company": "NEXTON",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "job_type": "fulltime",
+      "job_type": null,
       "date_posted": "2026-12-03",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4497184764",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "Joining NEXTON means becoming part of a company where the mindset of a consulting firm, the creativity of a digital factory, and the momentum of a tech consultancy come together! Thanks to our expertise, we support major enterprise clients and pure players such as SNCF, Orange, and BNP Paribas in their digital evolution and innovation strategies.\n\nFounded in 2011, NEXTON now brings together a team of over 450 experts specializing in digital, design, agility, product, and software engineering. Together, they foster an ecosystem rich in diverse knowledge and skills.\n\n**Job Description**\n\n**NEXTON**\nis hiring a\n**Senior Product Designer – Motion (M/F)**\n, on a\n**permanent contract (CDI)**\n, in\n**Dubai**\n!\n\n**Your future work environment:**\n\nWe are recruiting for one of our major banking clients, within an Experience & Product Design department of nearly 90 people organized into agile tribes and squads of 8 to 12 members. Following the recent redesign of the bank's flagship mobile application, your role will be to bring a strategic motion design dimension to elevate the perceived quality, craft, and fluidity of existing user journeys.\n\n**Your missions:**\n\n* Refine and elevate the user experience of the existing mobile application without creating new user journeys or new features.\n* Design and integrate relevant micro-interactions and animations into core product flows.\n* Structure and roll out a systemic approach by actively contributing to the definition and governance of the motion system.\n* Deliver production-ready screens, animated prototypes, and components in close alignment with the multi-platform design system (iOS, Android, web).\n* Present, articulate, and justify your pattern and animation choices to design, product, business, and engineering teams.\n* Collaborate closely with developers to ensure faithful, smooth, and high-performing implementation of animations in production.\n\n**Qualifications**\n\n* Extensive experience as a Senior Product Designer, with a st",
-      "fit": 46,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "salary": null,
+      "description": "",
+      "fit": 45,
+      "why": "Matches the Dubai banking context and enterprise scale, but lacks the core motion design specialization requested for the role."
     },
     {
       "title": "Product Designer Senior – Motion H/F",
       "company": "NEXTON",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "job_type": "fulltime",
+      "job_type": null,
       "date_posted": "2026-12-03",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4497136546",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "**Qui sommes-nous ?**\n\nRejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une agence et la dynamique d'une ESN ! Grâce à notre expertise, nous accompagnons des clients grands comptes et des pure players tels que SNCF, Orange, et BNP Paribas dans leurs stratégies d'évolution et d'innovation digitale.\n\nFondée en 2011, NEXTON réunit aujourd'hui une équipe de plus de 450 experts spécialisés dans le digital, le design, l'agilité, le produit et le développement. Ensemble, ils créent un écosystème riche en connaissances et en compétences diversifiées.\n\n**Description du poste**\n\n**NEXTON**\nrecrute un\n**Product Designer Senior – Motion H/F**\n, en\n**CDI**\n, à\n**Dubaï**\n!\n\n**Ton futur environnement de travail :**\n\nNous recrutons pour l'un de nos grands comptes clients du secteur bancaire, au sein d'une direction Experience & Product Design regroupant près de 90 collaborateurs organisés en tribes et squads agiles de 8 à 12 personnes. Suite à la refonte récente de l'application mobile phare de la banque, ton rôle consistera à apporter une dimension motion design stratégique afin d'élever la qualité perçue et la fluidité des parcours existants.\n\n**Tes missions :**\n\n* Affiner et sublimer l'expérience utilisateur de l'application mobile existante sans créer de nouveaux parcours ni de nouvelles fonctionnalités.\n* Concevoir et intégrer des micro-interactions et des animations pertinentes au cœur des parcours produit classiques.\n* Structurer et déployer une approche systémique en contribuant activement à la définition du motion system.\n* Livrer des écrans, prototypes animés et composants prêts pour la production en étroite cohérence avec le design system multi-plateformes (iOS, Android, web).\n* Présenter, argumenter et justifier tes choix de patterns et d'animations auprès des équipes design, produit, métier et engineering.\n* Collaborer étroitement avec les développeurs pour garantir une intégration fidèle et performante des",
-      "fit": 12,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "salary": null,
+      "description": "",
+      "fit": 45,
+      "why": "Fits the regional and enterprise banking profile, but the job demands dedicated motion design skills not prominent in the resume."
     },
     {
       "title": "Product Designer - UX/UI Designer | Norfolk | Prize Draw & E-Commerce",
@@ -708,16 +708,16 @@
       "title": "Staff Product Designer - AI Products",
       "company": "Payward",
       "location": "United Arab Emirates",
-      "job_type": null,
+      "job_type": "fulltime",
       "date_posted": "2026-12-02",
       "is_remote": false,
       "url": "https://www.linkedin.com/jobs/view/4496922563",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 99,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "salary": null,
+      "description": "**Building the Future of Open Finance**\nPayward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n  \n  \n**The team**\nFounded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.\n  \n  \nForget crypto. Fintech/crypto are now one of the same. Come join us to lead Product Design for the building of elite AI products, end-to-end. A personal finance agent that shapes how people spend, save invest and live.\n  \n  \nYou’ll have real ownership of the design work: the experiences you shape, and how they look, feel and behave. You’ll work directly with product, engineering and leadership, with no layers of process between you and the work.\n  \n  \nThis is a rare 0→1 opportunity. The choices you make will shape the products and the people who use them.\n  \n  \nWe’re a small, hardworking team that moves fast and ships with purpose. We’re straight-talking, no-nonsense, and deeply invested in the quality of what we build. We care about craft, we care about our customers, and we care about getting things right.\n  \n  \nIf you’re excited by hard problems, high standards, no egos and the chance to build something genuinely new, climb aboard.\n  \n  \n**The opportunity**\n\n* Own design end to end: discovery, concept, prototyping, delivery and launch. You are the designer, with real ownership of the outcome.\n* Take products from zero to one, turning an early idea or a rough problem space into something real that people use.\n* Build new AI products for external B2C customers, and internal AI products that shape and redefine the",
+      "fit": 60,
+      "why": "Brings strong AI product integration experience and financial self-service design, but lacks deep crypto industry experience."
     },
     {
       "title": "Senior Product Designer",
@@ -759,102 +759,57 @@
       "url": "https://www.linkedin.com/jobs/view/4496762036",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
+      "salary": null,
       "description": "**Senior Product Designer**\n\nCenorion · Dubai, DIFC · Enterprise platform and Android · First design hire\n\nA billion people are creditworthy and invisible to the system. We are building the infrastructure that sees them.\n\nCenorion is an early-stage company building a device-financing and device-management platform for emerging markets. Financial partners, operators, distributors and retailers use it to finance, deploy and manage devices at portfolio scale. For many of the people at the end of that chain, a financed handset is how they get online and how they reach financial services for the first time.\n\nBehind it sits a complex operational machine: device state across several services, enforcement, fulfilment, repayments and collections. Making that feel simple is the design problem, and it is the whole role. We are hiring our first in-house product designer.\n\n**What you will do**\n\n* Design the platform itself: operator dashboards, dense data tables, configuration and workflow builders, reporting views and operational tooling used by teams managing very large device portfolios.\n* Design the services end to end, across the chain from distributor to consumer, with blueprints and journeys that expose the handoffs.\n* Design the Android products, including a component and pattern system for a server-driven holder application composed at runtime.\n* Stand up the design system in Figma, covering web and Android.\n* Establish research, validation and design review, none of which exist yet.\n* Take ownership of the design work already in flight and say what to keep, fix or rebuild.\n\n**What we are looking for**\n\n* Six or more years in product design, with substantial time on complex business-to-business or enterprise software.\n* Data-dense, rules-heavy interface work you can talk about in terms of how it held up in use, not only how it looked.\n* Real service design capability: journey mapping and service blueprinting.\n* Figma at design system level: components, variables, librar",
-      "fit": 46,
-      "why": "keyword-overlap estimate (no LLM key set)"
+      "fit": 90,
+      "why": "Exceptional fit due to direct Dubai location, enterprise platform expertise, and extensive hands-on experience in device financing and management workflows."
     }
   ],
   "top_matches": [
     {
-      "title": "Product Designer",
-      "company": "CNTXT AI",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-05",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4498887808",
-      "email": null,
-      "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 99,
-      "why": "keyword-overlap estimate (no LLM key set)"
-    },
-    {
-      "title": "Lead Product designer",
-      "company": "FinTop Consulting",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-04",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4496133024",
-      "email": null,
-      "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 99,
-      "why": "keyword-overlap estimate (no LLM key set)"
-    },
-    {
-      "title": "Staff Product Designer - AI Products",
-      "company": "Payward",
-      "location": "United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-02",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4496922563",
-      "email": null,
-      "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 99,
-      "why": "keyword-overlap estimate (no LLM key set)"
-    },
-    {
-      "title": "Sr. Product Designer  - Leading Digital Agency - Dubai",
-      "company": "Right Calibre Consulting",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-08",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4499885849",
-      "email": null,
-      "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "",
-      "fit": 90,
-      "why": "Matching strengths include extensive Dubai market presence and agency/consultancy background, while the biggest gap is agency-specific client rotation demands."
-    },
-    {
       "title": "Senior Product Designer",
-      "company": "CNTXT AI",
+      "company": "CENORION",
       "location": "Dubai, Dubai, United Arab Emirates",
       "job_type": "fulltime",
-      "date_posted": "2026-12-07",
+      "date_posted": "2026-12-01",
       "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4498060884",
+      "url": "https://www.linkedin.com/jobs/view/4496762036",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "About Superchat\n  \nSuperchat is building AI-powered products that transform how businesses communicate, automate workflows, and engage with customers. We combine cutting-edge AI with exceptional user experiences to create products that feel intuitive, intelligent, and genuinely useful.\n  \nWe're looking for a Senior Product Designer who thrives at the intersection of strategy, design, and technology. You'll play a key role in shaping our product vision, designing world-class AI experiences, and collaborating closely with Product, Engineering, and AI teams.\n  \n  \nWhat You'll Do\n  \nOwn the end-to-end product design process, from discovery and research through wireframes, prototypes, high-fidelity UI, testing, and delivery.\n  \nDesign intuitive, scalable, and elegant user experiences across web and mobile platforms.\n  \nPartner closely with Product Managers, Engineers, AI/ML teams, and stakeholders to define product strategy and translate complex requirements into simple user experiences.\n  \nLead user research, usability testing, customer interviews, and data-driven design improvements.\n  \nDesign AI-first experiences including conversational interfaces, copilots, intelligent workflows, automation, and human-in-the-loop interactions.\n  \nCreate user journeys, information architecture, interaction flows, wireframes, prototypes, and polished visual designs.\n  \nBuild and maintain scalable design systems, UI libraries, and component standards in Figma.\n  \nAdvocate for user-centered design while balancing business goals, technical feasibility, and speed of execution.\n  \nUse product analytics, customer insights, and experimentation to continuously improve product usability and adoption.\n  \nMentor junior designers and contribute to establishing a strong design culture.\n  \n  \nWhat We're Looking For\n  \n5-8+ years of experience in Product Design, UX/UI Design, or Digital Product Design.\n  \nStrong portfolio demonstrating end-to-end product thinking, problem solving, and high-quality v",
-      "fit": 88,
-      "why": "Matching strengths include AI-native design workflows and end-to-end product design, while the biggest gap is enterprise AI startup tooling focus."
+      "salary": null,
+      "description": "**Senior Product Designer**\n\nCenorion · Dubai, DIFC · Enterprise platform and Android · First design hire\n\nA billion people are creditworthy and invisible to the system. We are building the infrastructure that sees them.\n\nCenorion is an early-stage company building a device-financing and device-management platform for emerging markets. Financial partners, operators, distributors and retailers use it to finance, deploy and manage devices at portfolio scale. For many of the people at the end of that chain, a financed handset is how they get online and how they reach financial services for the first time.\n\nBehind it sits a complex operational machine: device state across several services, enforcement, fulfilment, repayments and collections. Making that feel simple is the design problem, and it is the whole role. We are hiring our first in-house product designer.\n\n**What you will do**\n\n* Design the platform itself: operator dashboards, dense data tables, configuration and workflow builders, reporting views and operational tooling used by teams managing very large device portfolios.\n* Design the services end to end, across the chain from distributor to consumer, with blueprints and journeys that expose the handoffs.\n* Design the Android products, including a component and pattern system for a server-driven holder application composed at runtime.\n* Stand up the design system in Figma, covering web and Android.\n* Establish research, validation and design review, none of which exist yet.\n* Take ownership of the design work already in flight and say what to keep, fix or rebuild.\n\n**What we are looking for**\n\n* Six or more years in product design, with substantial time on complex business-to-business or enterprise software.\n* Data-dense, rules-heavy interface work you can talk about in terms of how it held up in use, not only how it looked.\n* Real service design capability: journey mapping and service blueprinting.\n* Figma at design system level: components, variables, librar",
+      "fit": 90,
+      "why": "Exceptional fit due to direct Dubai location, enterprise platform expertise, and extensive hands-on experience in device financing and management workflows."
+    },
+    {
+      "title": "Staff Product Designer, Global Public Sector",
+      "company": "Scale",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "job_type": null,
+      "date_posted": "2026-12-10",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4468202383",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": 85,
+      "why": "Strong match in senior agency/consultancy experience and local Dubai presence, with the biggest gap being leadership scale for a purely agency role."
     },
     {
       "title": "Lead UX Designer",
-      "company": "Air Arabia",
+      "company": "ISA",
       "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
-      "job_type": "fulltime",
+      "job_type": null,
       "date_posted": "2026-12-08",
       "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4499015658",
+      "url": "https://www.linkedin.com/jobs/view/4500024433",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "**Job Purpose**\nDesign and deliver high-quality, intuitive, and visually engaging front-end interfaces and visual artifacts in accordance with ISA standards, quality requirements, and established design practices. Ensure the efficient and timely delivery of user-focused design solutions that effectively address client requirements and business needs, while enhancing usability, functionality, navigation, and overall user experience. Provide design guidance and support to ensure consistent, effective, and engaging experiences across new and existing airline application software.\n  \n  \nKey Result Responsibilities\n  \n  \n\n* Understands, Modals, Prototypes, Designs and Iterates the visual aspect of existing and new, complex and high-performance airline application software following end user feedback and ISA standards using recommended methodology and tools.\n* Works with technical staff and clients in different locations to understand problems with software and resolve them.\n* Plan, organize and manage tasks while providing feedback to junior design team members to best suite the demands of the projects.\n* Resolves customer complaints related to design and responds with suggestions for improvements and enhancements.\n* Participates with the development team to demonstrate software to stakeholders.\n* Coordinates with team lead on workload and assignments and work in agile environments.\n\nKey Result Responsibilities-Continued\n  \n  \n\n* Provides regular status of each assigned tasks and escalate as necessary.\n* Provides assistance and educating to other team members in area(s) of design, design techniques, design tools and methodology.\n* Collaborate with the other members in identifying and improving both professional and personal skills to suit the demands of the company goals.\n* Learns and be acquainted to the latest technologies in the market that serves ISA’s development purposes on continuous basis.\n\n**People Management**\n\n* Provides direction, coaching and guidance to tea",
+      "salary": null,
+      "description": "",
       "fit": 85,
-      "why": "Matching strengths include regional UAE experience and airline/travel domain background, while the biggest gap is shifting from massive telco scale to regional aviation apps."
+      "why": "Matching strengths in AI-first product design and end-to-end UX, with the biggest gap being the specific focus on B2B communication software."
     },
     {
       "title": "User Experience Designer- Growth",
@@ -872,19 +827,34 @@
       "why": "Matching strengths include fintech/banking app background and user retention expertise; biggest gap is direct cryptocurrency exchange domain experience."
     },
     {
-      "title": "Sr Staff Product Designer - Krak",
-      "company": "Kraken",
-      "location": "United Arab Emirates",
+      "title": "Lead Product designer",
+      "company": "FinTop Consulting",
+      "location": "Dubai, United Arab Emirates",
       "job_type": "fulltime",
-      "date_posted": "2026-12-10",
+      "date_posted": "2026-12-04",
       "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4492109021",
+      "url": "https://www.linkedin.com/jobs/view/4496133024",
       "email": null,
       "source": "linkedin",
-      "salary": "nan nan–nan",
-      "description": "**Building the Future of Open Finance**\nPayward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n  \n  \n**The team**\nFounded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.\n  \n  \nWe’re looking for a Senior Staff Product Designer to lead design for Krak and help us build a neobank people trust with their everyday money.\n  \n  \nThis is a high-impact individual contributor role with responsibility for design across the product. You’ll set the direction for the Krak experience, influence product strategy, and stay close to the details through execution.\n  \n  \nWe’re a hardworking team that moves fast and ships with purpose. We’re straight-talking, no-nonsense, and deeply invested in the quality of what we build. We care about craft, we care about our customers, and we care about getting things right.\n  \n  \nBuilding a neobank means earning people’s trust in the moments that matter: getting started, moving money, making a payment, or understanding what’s happened when something goes wrong. You’ll help make those experiences clear and reliable, bringing the same care to everyday interactions as you do to the overall product vision.\n  \n  \n**The Opportunity**\n\n* Own the design direction for Krak, connecting onboarding, accounts, payments, and spending into one coherent experience.\n* Make everyday banking clear and intuitive, from understanding balances and fees to tracking payments and resolving problems.\n* Shape product strategy and roadmap decisions with product, engineering, and leadership.\n* Lead",
-      "fit": 78,
-      "why": "Matching strengths include robust fintech, banking, and mobile product design, while the biggest gap is the lack of explicit crypto/Web3 domain experience."
+      "salary": null,
+      "description": "**Lead Product Designer**\n\n**About the Company**\n\nWe are a global financial services organisation providing online trading and investment solutions to retail customers across international markets. The company offers access to multiple financial markets, including Forex, equities and commodities, through its consumer-facing digital platforms.\n\n**Role Overview**\n\nWe are looking for an experienced Lead Product Designer to lead the design vision and experience transformation across our digital products.\n\nThis role will be responsible for elevating the overall product experience, establishing a new visual language, building and implementing a scalable design system, and ensuring that product experiences are intuitive, consistent and commercially effective.\n\nThe successful candidate will lead the design team while remaining hands-on, working closely with Product, Engineering and Business leadership to shape the product experience and drive measurable improvements in customer engagement, retention and acquisition.\n\n**Key Responsibilities**\n\n* Lead the overall product design vision, driving a comprehensive visual and experiential transformation across digital products.\n* Build and establish a scalable design system, ensuring consistency, usability and adoption across design and engineering teams.\n* Redesign end-to-end customer journeys, making complex financial and trading experiences intuitive and accessible.\n* Define the experience strategy across product platforms, brand and marketing touchpoints.\n* Establish and maintain design quality standards, including design reviews, critique processes and validation before product releases.\n* Lead, mentor and develop the design team, including hiring, performance management and career development.\n* Establish design processes, governance, research practices, tooling and resource allocation.\n* Prioritise design initiatives based on customer needs, business impact and product strategy.\n* Own continuous user research, engaging direc",
+      "fit": 85,
+      "why": "Excellent match in fintech, trading/financial solutions, and design systems leadership, but senior leadership scope is slightly broad relative to a pure individual contributor path."
+    },
+    {
+      "title": "Sr. Product Designer  - Leading Digital Agency - Dubai",
+      "company": "Right Calibre Consulting",
+      "location": "Dubai, United Arab Emirates",
+      "job_type": null,
+      "date_posted": "2026-12-08",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4499885849",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": 80,
+      "why": "Matching strengths in travel/aviation industry background and Dubai location, with the biggest gap being transition to an aviation-specific UX lead role."
     },
     {
       "title": "Senior Product Designer",
@@ -915,6 +885,36 @@
       "description": "**Department**\nDigital Experience\n  \n  \n**Employee Type**\nProbationary\n  \n  \nAt Cebu Pacific , we embrace challenges head-on, staying at the forefront of innovation through agile technology, data-driven insights, and a relentless focus on customer and operational excellence. A career with our Dig ita l Team offers you the opportunity to shape the future of air travel—whether by developing cutting-edge dig ita l products, harnessing the power of analytics, or driving impactful projects that enhance passenger experiences and streamline operations.\n  \n  \nWe don’t just build technology—we create experiences and innovations that inspire and redefine the future of travel. Be part of this exciting journey and let your expertise take flight as a moment maker in the ever-evolving field of Dig ita l as a Product Designer . Visit our careers site to learn more about how your moment matters at Cebu Pacific: Cebu Pacific Careers Site\n  \n  \nPrimary Responsibilities:\n  \n  \n\n* Understands product/feature specifications to enhance user experience for the product on the digital channels\n* Gathers user feedback to improve design decision and solve user roadblocks.\n* Collaborates in agile manner with Product Owners, Product Managers, Design Lead and Developers to create concepts through research, design explorations, ideation, and user feedback validation.\n* A ctively engages in ensuring, creating and maintaining consistency in interface/screen designs, wireframes, wire flows, task flow, storyboards, mockups, prototypes at every platform (desktop, mobile, kiosk, chatbots, etc.) through the use of design tools such as Figma, Sketch and Adobe creative suites\n* Maintains style guides and design specifications of the product.\n* Engages in conducting usability testing to validate designs and product ideas with data.\n* Provides design specifications, interaction concepts, and prototypes to developers\n* Provides inputs on improving user stories/acceptance criteria with emphasis on usability a",
       "fit": 75,
       "why": "Strong match in travel and digital product design experience; biggest gap is geographic relocation to the Philippines."
+    },
+    {
+      "title": "Senior Product Designer, PaidIt",
+      "company": "Commonwealth Bank",
+      "location": "Sydney, New South Wales, Australia",
+      "job_type": null,
+      "date_posted": "2026-12-10",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4500623108",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": 75,
+      "why": "Exceptional banking and fintech design experience; biggest gap is geographic relocation to Australia."
+    },
+    {
+      "title": "Product Designer, AWS Field Experience",
+      "company": "Amazon Web Services (AWS)",
+      "location": "Arlington, VA, USA",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-09",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4482141410",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "**Description**\nAWS Field Experience (AFX) is looking for an innovative UX Designer who wants to help set direction for a strategic AWS initiative supporting a rapidly growing world-wide AWS Sales organization. We are looking for someone who will obsess over delivering the best experience for customers and thrives on the challenge of designing something new that will operate at worldwide scale.\n  \n  \nAs a successful candidate, you will have a deep understanding of design thinking methodology, and interaction design, designing for and with AI, along with top-notch communications skills. You will take a nimble, creative and pragmatic approach and will possess endless curiosity and passion for delivering customer-focused experiences. As a storyteller, you will influence the business strategy by depicting experiences that demonstrate empathy for users and an innate understanding of their ‘day-to-day’. You will design at pace, balance multiple priorities, and show good judgment when weighing trade-offs. You will be able to distill customer needs from many diverse inputs and provide the clarity needed to solve complex business problems. You will work autonomously, build relationships outside of your immediate team, and demonstrate excellent stakeholder management skills. You will be seen as an expert in your discipline and play a significant role in leading the creative process and advocating for design excellence.\n  \n  \nKey job responsibilities\n  \n  \nProvide designs for new and existing solutions in consideration of the end-to-end experience from big picture conception to execution. You will be responsible, alongside design leadership, negotiating priorities, achieving alignment on customer problems and product vision. You should be comfortable with designing complex workflows and balancing divergent user perspectives, across a variety of technologies.\n  \n  \nBe a self starter and be able to work independently, while actively collaborating and communicating with cross-fun",
+      "fit": 75,
+      "why": "Strong enterprise scale and AI design experience, though lacks internal sales enablement tool focus."
     }
   ]
 }
