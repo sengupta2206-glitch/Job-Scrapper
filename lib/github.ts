@@ -5,12 +5,15 @@ const REPO = process.env.GITHUB_REPO || "sengupta2206-glitch/Job-Scrapper";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const API = "https://api.github.com";
 
-function headers() {
-  return {
-    Authorization: `Bearer ${TOKEN}`,
+function headers(): Record<string, string> {
+  // Auth only when a token is set. Reads work token-free on a public repo;
+  // writes (profiles, resumes, workflow dispatch) still require the token.
+  const h: Record<string, string> = {
     Accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28",
   };
+  if (TOKEN) h.Authorization = `Bearer ${TOKEN}`;
+  return h;
 }
 
 export type GhFile = { name: string; path: string; sha: string; size: number };
