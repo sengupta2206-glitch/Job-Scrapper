@@ -1,13 +1,12 @@
 {
   "name": "Product Designer",
-  "keywords": "interaction designer product designer",
+  "keywords": "interaction designer product designer UX designer",
   "exclusions": [
     "senior",
     "lead",
     "principal",
     "head of",
-    "director",
-    "manager"
+    "director"
   ],
   "locations": [
     "United Arab Emirates",
@@ -15,7 +14,7 @@
   ],
   "remote": false,
   "job_type": null,
-  "freshness": "1w",
+  "freshness": "30d",
   "limit": 50,
   "country": "United Arab Emirates",
   "resume": "product-designer.pdf"

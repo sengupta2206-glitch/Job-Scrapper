@@ -12,7 +12,8 @@ from jobspy import scrape_jobs
 # Worldwide/remote-friendly boards vs the full set (Indeed needs a country).
 WORLDWIDE_SITES = ["linkedin", "google", "zip_recruiter"]
 ALL_SITES = ["linkedin", "indeed", "google", "glassdoor", "zip_recruiter"]
-FRESHNESS = {"1h": 1, "6h": 6, "24h": 24, "72h": 72, "1w": 168}
+FRESHNESS = {"1h": 1, "6h": 6, "24h": 24, "72h": 72, "1w": 168,
+             "2w": 336, "30d": 720}
 
 
 def _iso(v):
