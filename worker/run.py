@@ -37,6 +37,7 @@ KEEP_PENDING = 60           # unscored jobs carried to the next run
 REJECT_MEMORY = 500         # rejected jobs remembered so they are not re-checked
 MAX_AGE_DAYS = 45
 UNCLEAR_PENALTY = 8         # ranking penalty when eligibility is not stated
+MIN_FIT = 50                # below this a job is a weak match and is dropped
 
 ALIASES = {
     "united arab emirates": ["united arab emirates", "uae", "u.a.e", "dubai", "abu dhabi",
@@ -100,9 +101,7 @@ def decide(job: dict, home: str, excluded: list[str]) -> tuple[str, str]:
     if mode == "unknown" and job.get("is_remote"):
         mode = "remote"
     if in_country(where, home):
-        if job.get("elig") == "no":
-            return "no", "Not open to this candidate" + quote
-        return "ok", ""
+        return "ok", ""          # home country: only nationals-only wording disqualifies
     if mode != "remote":
         return "no", f"{mode.capitalize()} role outside {home}"
     if job.get("elig") == "no":
@@ -191,6 +190,9 @@ def run_profile(path: str) -> dict:
             pending.append(j)
             continue
         status, reason = decide(j, home, excluded)
+        floor = int(profile.get("min_fit") or MIN_FIT)
+        if status != "no" and (j.get("fit") or 0) < floor:
+            status, reason = "no", f"Weak match for this resume ({j.get('fit')}% fit)"
         if status == "no":
             reject(j, reason)
             continue
