@@ -6,7 +6,7 @@
     "United Arab Emirates",
     "Remote"
   ],
-  "remote": true,
+  "remote": false,
   "job_type": null,
   "freshness": "30d",
   "limit": 50,
