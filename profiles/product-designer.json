@@ -11,7 +11,7 @@
   ],
   "remote": false,
   "job_type": null,
-  "freshness": "30d",
+  "freshness": "24h",
   "limit": 50,
   "resume": "product-designer/Anindya_Sengupta_Resume_Telecom.pdf"
 }
