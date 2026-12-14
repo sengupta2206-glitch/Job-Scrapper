@@ -1,6 +1,6 @@
 {
   "profile": "Design Intern",
-  "generated_at": "2026-12-14T05:57:59.036100+00:00",
+  "generated_at": "2026-12-14T06:00:58.954230+00:00",
   "query": {
     "keywords": "product design intern interaction design internship UX design intern",
     "locations": [
@@ -18,7 +18,113 @@
       "5+ years"
     ]
   },
-  "count": 0,
-  "jobs_newest_first": [],
+  "count": 7,
+  "jobs_newest_first": [
+    {
+      "title": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)",
+      "company": "Mastercard",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "job_type": NaN,
+      "date_posted": "2026-12-12",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4473663675",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Global Markets Summer Internship 2027 - Product Management intern & Sales Analyst Intern - Dubai, UAE (UAE Nationals Preferred)",
+      "company": "Mastercard",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "job_type": NaN,
+      "date_posted": "2026-12-12",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4474047684",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Internship Programme 2027: Product Designer",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "job_type": NaN,
+      "date_posted": "2026-12-09",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4418828634",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Internship Programme 2027: Product Owner (UX)",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "job_type": NaN,
+      "date_posted": "2026-12-08",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4418825734",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Internship Programme 2027: Software Engineer (iOS)",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "job_type": NaN,
+      "date_posted": "2026-12-08",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4419092695",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Internship Programme 2027: Product Owner (Technical)",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-07",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4418835490",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "**About Revolut**\nPeople deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day.\n  \n  \nAs we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution.\n  \n  \n**About The Internship Programme**\nOur Internship Programme is designed for ambitious students who want to make their summer count. Over 8–10 paid weeks, you’ll work on real projects, tackle meaningful challenges, and develop your skills alongside industry experts. It’s an opportunity to learn, innovate, and build a solid foundation for your career.\n  \n  \nTop performers may be offered a place on our Graduate Programme the following year, giving you the opportunity to return and continue your journey at Revolut.\n  \n  \n**About The Role**\nThe Product team shapes the experiences that power Revolut. They turn complex problems into simple, scalable solutions — collaborating across design, engineering, and data to build features our customers love.\n  \n  \nWe’re looking for Product Owner Interns (Technical) who are curious, analytical, and passionate about user experience. You'll learn how to guide collaboration and create products used worldwide.\n  \n  \nUp to shape what's next in finance? Let’s get in touch.\n  \n  \n**Join us from anywhere**\nThe Internship Programme is open to international applicants ready to r",
+      "fit": null,
+      "why": "no resume provided"
+    },
+    {
+      "title": "Graduate Programme 2027: Product Designer",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "job_type": NaN,
+      "date_posted": "2026-12-07",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4418831598",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "",
+      "fit": null,
+      "why": "no resume provided"
+    }
+  ],
   "top_matches": []
 }
