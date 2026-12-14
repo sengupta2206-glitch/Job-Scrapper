@@ -65,6 +65,22 @@ def main():
             continue
         slug = os.path.splitext(os.path.basename(p))[0]
         out = os.path.join(RESULTS_DIR, f"{slug}.json")
+        # Resilience: if this run got 0 (usually a board block, not a real
+        # absence), keep the last non-empty results instead of wiping them.
+        if result["count"] == 0 and os.path.exists(out):
+            try:
+                prev = json.load(open(out, encoding="utf-8"))
+                if prev.get("count", 0) > 0:
+                    prev["stale"] = True
+                    prev["last_attempt"] = result["generated_at"]
+                    json.dump(prev, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+                    print(f"  run returned 0 (boards likely blocked) — kept previous {prev['count']} results")
+                    index.append({"slug": slug, "profile": result["profile"],
+                                  "count": prev["count"], "stale": True,
+                                  "generated_at": prev.get("generated_at")})
+                    continue
+            except Exception:
+                pass
         json.dump(result, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         print(f"  wrote {out}")
         index.append({"slug": slug, "profile": result["profile"],
