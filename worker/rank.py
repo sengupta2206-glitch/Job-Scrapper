@@ -23,17 +23,51 @@ def read_resume(path: str) -> str:
     if not path or not os.path.exists(path):
         return ""
     low = path.lower()
+    text = ""
     try:
         if low.endswith(".pdf"):
             from pypdf import PdfReader
-            return "\n".join((p.extract_text() or "") for p in PdfReader(path).pages)
-        if low.endswith(".docx"):
+            text = "\n".join((p.extract_text() or "") for p in PdfReader(path).pages)
+        elif low.endswith(".docx"):
             import docx
-            return "\n".join(p.text for p in docx.Document(path).paragraphs)
-        with open(path, encoding="utf-8", errors="ignore") as f:
-            return f.read()
+            text = "\n".join(p.text for p in docx.Document(path).paragraphs)
+        else:
+            with open(path, encoding="utf-8", errors="ignore") as f:
+                text = f.read()
     except Exception as e:
         print(f"[warn] could not read resume {path}: {e}")
+
+    # Design/vector PDFs often yield no extractable text. Fall back to Gemini,
+    # which reads the PDF visually (no OCR dependencies needed).
+    if low.endswith(".pdf") and len(text.strip()) < 100:
+        key = os.environ.get("GEMINI_API_KEY", "").strip()
+        if key:
+            print("  resume text not extractable — reading PDF with Gemini")
+            g = _gemini_extract_pdf(path, key, DEFAULT_MODEL)
+            if len(g.strip()) >= 100:
+                return g
+            print("  Gemini PDF read also returned little text")
+    return text
+
+
+def _gemini_extract_pdf(path: str, api_key: str, model: str) -> str:
+    import base64
+    try:
+        data = base64.b64encode(open(path, "rb").read()).decode()
+        body = {
+            "contents": [{"parts": [
+                {"inline_data": {"mime_type": "application/pdf", "data": data}},
+                {"text": "Return the full plain text contents of this resume, "
+                         "including all skills, experience and education. Text only."},
+            ]}],
+            "generationConfig": {"temperature": 0},
+        }
+        r = requests.post(GEMINI_URL.format(model=model), params={"key": api_key},
+                          json=body, timeout=90)
+        r.raise_for_status()
+        return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+    except Exception as e:
+        print(f"  [warn] Gemini PDF extraction failed: {e}")
         return ""
 
 
