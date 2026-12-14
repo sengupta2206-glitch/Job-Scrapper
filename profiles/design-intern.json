@@ -12,10 +12,10 @@
     "United Arab Emirates",
     "Remote"
   ],
-  "remote": false,
+  "remote": true,
   "job_type": "internship",
-  "freshness": "1w",
+  "freshness": "30d",
   "limit": 50,
   "country": "United Arab Emirates",
-  "resume": "design-intern/Sananda_Sengupta_Resume_.pdf"
+  "resume": ""
 }
