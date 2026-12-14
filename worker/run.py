@@ -65,24 +65,29 @@ def main():
             continue
         slug = os.path.splitext(os.path.basename(p))[0]
         out = os.path.join(RESULTS_DIR, f"{slug}.json")
-        # Resilience: if this run got 0 (usually a board block, not a real
-        # absence), keep the last non-empty results instead of wiping them.
-        if result["count"] == 0 and os.path.exists(out):
+        # Accumulate: boards block CI IPs and each run grabs only a partial
+        # slice, so merge this run's jobs with what we already have (union by
+        # URL, newest-first, capped). Running a few times a day builds up to
+        # full coverage instead of each run overwriting the last.
+        limit = int(json.load(open(p, encoding="utf-8")).get("limit", 50))
+        merged = {j["url"]: j for j in result["jobs_newest_first"] if j.get("url")}
+        if os.path.exists(out):
             try:
                 prev = json.load(open(out, encoding="utf-8"))
-                if prev.get("count", 0) > 0:
-                    prev["stale"] = True
-                    prev["last_attempt"] = result["generated_at"]
-                    json.dump(prev, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-                    print(f"  run returned 0 (boards likely blocked) — kept previous {prev['count']} results")
-                    index.append({"slug": slug, "profile": result["profile"],
-                                  "count": prev["count"], "stale": True,
-                                  "generated_at": prev.get("generated_at")})
-                    continue
+                for j in prev.get("jobs_newest_first", []):
+                    u = j.get("url")
+                    if u and u not in merged:        # keep old ones this run missed
+                        merged[u] = j
             except Exception:
                 pass
+        jobs = sorted(merged.values(), key=lambda j: j.get("date_posted", ""), reverse=True)[:limit]
+        scored = [j for j in jobs if isinstance(j.get("fit"), (int, float))]
+        result["jobs_newest_first"] = jobs
+        result["count"] = len(jobs)
+        result["new_this_run"] = len(result.get("jobs_newest_first", []))  # informational
+        result["top_matches"] = sorted(scored, key=lambda j: j["fit"], reverse=True)[:10]
         json.dump(result, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-        print(f"  wrote {out}")
+        print(f"  wrote {out} ({result['count']} jobs after merge)")
         index.append({"slug": slug, "profile": result["profile"],
                       "count": result["count"], "generated_at": result["generated_at"]})
     json.dump({"profiles": index, "generated_at": datetime.now(timezone.utc).isoformat()},
