@@ -1,0 +1,22 @@
+{
+  "name": "Product Designer",
+  "keywords": "interaction designer product designer",
+  "exclusions": [
+    "senior",
+    "lead",
+    "principal",
+    "head of",
+    "director",
+    "manager"
+  ],
+  "locations": [
+    "United Arab Emirates",
+    "Remote"
+  ],
+  "remote": false,
+  "job_type": null,
+  "freshness": "1w",
+  "limit": 50,
+  "country": "United Arab Emirates",
+  "resume": "product-designer.pdf"
+}
