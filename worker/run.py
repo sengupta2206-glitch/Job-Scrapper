@@ -8,11 +8,24 @@ In CI:         invoked by .github/workflows/daily.yml
 from __future__ import annotations
 import glob
 import json
+import math
 import os
 from datetime import datetime, timezone
 
 from search_jobs import search
 from rank import read_resume, rank
+
+
+def sanitize(obj):
+    """Convert NaN/Inf (valid in Python, illegal in JSON) to None, recursively,
+    so the browser can parse the results files."""
+    if isinstance(obj, float):
+        return None if (math.isnan(obj) or math.isinf(obj)) else obj
+    if isinstance(obj, dict):
+        return {k: sanitize(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [sanitize(v) for v in obj]
+    return obj
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROFILES_DIR = os.path.join(ROOT, "profiles")
@@ -86,7 +99,8 @@ def main():
         result["count"] = len(jobs)
         result["new_this_run"] = len(result.get("jobs_newest_first", []))  # informational
         result["top_matches"] = sorted(scored, key=lambda j: j["fit"], reverse=True)[:10]
-        json.dump(result, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        json.dump(sanitize(result), open(out, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=2, allow_nan=False)
         print(f"  wrote {out} ({result['count']} jobs after merge)")
         index.append({"slug": slug, "profile": result["profile"],
                       "count": result["count"], "generated_at": result["generated_at"]})
