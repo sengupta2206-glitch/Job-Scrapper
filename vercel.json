@@ -1,5 +1,0 @@
-{
-  "buildCommand": "echo no build needed",
-  "outputDirectory": ".",
-  "cleanUrls": true
-}

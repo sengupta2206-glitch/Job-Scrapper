@@ -1,0 +1,64 @@
+// Minimal GitHub Contents API client. The app reads and writes the repo so the
+// Python worker (which reads the same repo files) picks up changes on its next
+// run. GITHUB_TOKEN is a fine-grained PAT with Contents read/write on the repo.
+const REPO = process.env.GITHUB_REPO || "sengupta2206-glitch/Job-Scrapper";
+const TOKEN = process.env.GITHUB_TOKEN || "";
+const API = "https://api.github.com";
+
+function headers() {
+  return {
+    Authorization: `Bearer ${TOKEN}`,
+    Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+}
+
+export type GhFile = { name: string; path: string; sha: string; size: number };
+
+export async function listDir(path: string): Promise<GhFile[]> {
+  const r = await fetch(`${API}/repos/${REPO}/contents/${path}`, {
+    headers: headers(), cache: "no-store",
+  });
+  if (r.status === 404) return [];
+  if (!r.ok) throw new Error(`listDir ${path}: ${r.status}`);
+  const j = await r.json();
+  return Array.isArray(j) ? j : [];
+}
+
+export async function getFile(path: string): Promise<{ text: string; sha: string } | null> {
+  const r = await fetch(`${API}/repos/${REPO}/contents/${path}`, {
+    headers: headers(), cache: "no-store",
+  });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`getFile ${path}: ${r.status}`);
+  const j = await r.json();
+  return { text: Buffer.from(j.content, "base64").toString("utf-8"), sha: j.sha };
+}
+
+export async function putFile(path: string, contentB64: string, message: string, sha?: string) {
+  const body: any = { message, content: contentB64, branch: "main" };
+  if (sha) body.sha = sha;
+  const r = await fetch(`${API}/repos/${REPO}/contents/${path}`, {
+    method: "PUT", headers: headers(), body: JSON.stringify(body),
+  });
+  if (!r.ok) throw new Error(`putFile ${path}: ${r.status} ${await r.text()}`);
+  return r.json();
+}
+
+export async function deleteFile(path: string, sha: string, message: string) {
+  const r = await fetch(`${API}/repos/${REPO}/contents/${path}`, {
+    method: "DELETE", headers: headers(),
+    body: JSON.stringify({ message, sha, branch: "main" }),
+  });
+  if (!r.ok) throw new Error(`deleteFile ${path}: ${r.status}`);
+  return r.json();
+}
+
+// Fire the daily workflow on demand (needs the PAT to allow Actions).
+export async function dispatchWorkflow(): Promise<boolean> {
+  const r = await fetch(`${API}/repos/${REPO}/actions/workflows/daily.yml/dispatches`, {
+    method: "POST", headers: headers(),
+    body: JSON.stringify({ ref: "main" }),
+  });
+  return r.ok;
+}
