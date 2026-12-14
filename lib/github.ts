@@ -4,6 +4,8 @@
 const REPO = process.env.GITHUB_REPO || "sengupta2206-glitch/Job-Scrapper";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const API = "https://api.github.com";
+// Testing aid: when LOCAL_DATA_DIR is set, read repo files from disk instead of GitHub.
+const LOCAL = process.env.LOCAL_DATA_DIR || "";
 
 function headers(): Record<string, string> {
   // Auth only when a token is set. Reads work token-free on a public repo;
@@ -19,6 +21,12 @@ function headers(): Record<string, string> {
 export type GhFile = { name: string; path: string; sha: string; size: number };
 
 export async function listDir(path: string): Promise<GhFile[]> {
+  if (LOCAL) {
+    const fs = await import("fs");
+    const dir = `${LOCAL}/${path}`;
+    if (!fs.existsSync(dir)) return [];
+    return fs.readdirSync(dir).map(name => ({ name, path: `${path}/${name}`, sha: "local", size: 0 }));
+  }
   const r = await fetch(`${API}/repos/${REPO}/contents/${path}`, {
     headers: headers(), cache: "no-store",
   });
@@ -29,6 +37,11 @@ export async function listDir(path: string): Promise<GhFile[]> {
 }
 
 export async function getFile(path: string): Promise<{ text: string; sha: string } | null> {
+  if (LOCAL) {
+    const fs = await import("fs");
+    const f = `${LOCAL}/${path}`;
+    return fs.existsSync(f) ? { text: fs.readFileSync(f, "utf-8"), sha: "local" } : null;
+  }
   const r = await fetch(`${API}/repos/${REPO}/contents/${path}`, {
     headers: headers(), cache: "no-store",
   });
