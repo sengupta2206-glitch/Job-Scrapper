@@ -17,6 +17,9 @@ export function checkPassword(input: string): boolean {
 }
 
 export function isAuthed(): boolean {
+  // Password gate can be switched off for now via AUTH_DISABLED=true in env.
+  // All the login code stays in place — flip the flag off to re-enable it.
+  if (process.env.AUTH_DISABLED === "true") return true;
   const c = cookies().get("auth")?.value;
   return !!c && c === expectedToken();
 }
