@@ -1,12 +1,21 @@
 {
   "name": "Design Intern",
   "keywords": "product design intern interaction design internship UX design intern",
-  "exclusions": ["senior", "lead", "principal", "3+ years", "5+ years"],
-  "locations": ["United Arab Emirates", "Remote"],
+  "exclusions": [
+    "senior",
+    "lead",
+    "principal",
+    "3+ years",
+    "5+ years"
+  ],
+  "locations": [
+    "United Arab Emirates",
+    "Remote"
+  ],
   "remote": false,
   "job_type": "internship",
   "freshness": "1w",
   "limit": 50,
   "country": "United Arab Emirates",
-  "resume": "design-intern.pdf"
+  "resume": ""
 }
