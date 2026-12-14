@@ -25,7 +25,8 @@ import re
 from datetime import datetime, timezone, date, timedelta
 
 from search_jobs import search, home_of, rights_of, _key
-from rank import read_resume, assess, nationals_phrase
+import rank
+from rank import read_resume, assess, nationals_phrase, ats_score, extract_keywords
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROFILES_DIR = os.path.join(ROOT, "profiles")
@@ -173,8 +174,11 @@ def run_profile(path: str) -> dict:
     # 4. assess the ones not yet scored (home-country jobs first, then newest)
     resume_file = profile.get("resume")
     resume_text = read_resume(os.path.join(RESUMES_DIR, resume_file)) if resume_file else ""
+    resume_readable = bool(resume_text) and rank.LAST_RESUME_READABLE
     if resume_file and not resume_text:
         print(f"  [warn] resume '{resume_file}' could not be read")
+    elif resume_file and not resume_readable:
+        print("  [warn] resume has no machine-readable text - a real ATS would likely see it as blank")
     todo = [j for j in survivors if "elig" not in j]
     todo.sort(key=lambda j: str(j.get("date_posted") or ""), reverse=True)
     todo.sort(key=lambda j: not in_country(j.get("location") or "", home))   # stable
@@ -202,6 +206,12 @@ def run_profile(path: str) -> dict:
     kept.sort(key=lambda j: (j.get("fit") or 0) - (UNCLEAR_PENALTY if j.get("status") == "unclear" else 0),
               reverse=True)
     kept = kept[:limit]
+    # ATS keyword match for everything kept (back-fill keywords where missing)
+    need = [j for j in kept if "ats_keywords" not in j and j.get("description")]
+    if need and resume_text:
+        print(f"  extracting ATS keywords for {extract_keywords(need)} of {len(need)} jobs")
+    for j in kept:
+        ats_score(j, resume_text)
     pending.sort(key=lambda j: str(j.get("date_posted") or ""), reverse=True)
     pending = pending[:KEEP_PENDING]
     rejected = rejected[-REJECT_MEMORY:]
@@ -217,6 +227,8 @@ def run_profile(path: str) -> dict:
                                               "exclude_countries", "remote", "job_type",
                                               "freshness", "exclusions")},
         "count": len(kept),
+        "resume": os.path.basename(resume_file) if resume_file else "",
+        "resume_readable": resume_readable if resume_file else None,
         "stats": {"eligible": sum(1 for j in kept if j.get("status") == "ok"),
                   "unclear": sum(1 for j in kept if j.get("status") == "unclear"),
                   "pending": len(pending), "filtered_out": len(rejected),

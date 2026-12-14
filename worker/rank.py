@@ -32,6 +32,9 @@ NATIONALS_RE = re.compile(
     re.I)
 
 
+LAST_RESUME_READABLE = True   # set by read_resume: could a plain text parser (like an ATS) read it?
+
+
 def nationals_phrase(job: dict) -> str:
     m = NATIONALS_RE.search(f"{job.get('title') or ''} {job.get('description') or ''}")
     return m.group(0) if m else ""
@@ -56,6 +59,9 @@ def read_resume(path: str) -> str:
                 text = f.read()
     except Exception as e:
         print(f"  [warn] could not read resume {path}: {e}")
+
+    global LAST_RESUME_READABLE
+    LAST_RESUME_READABLE = len(text.strip()) >= 100
 
     # Design/vector PDFs often yield no extractable text. Fall back to Gemini,
     # which reads the PDF visually (no OCR dependencies needed).
@@ -111,7 +117,7 @@ def _prompt(resume: str, batch: list[dict], situation: str) -> str:
             f"LISTED LOCATION: {j.get('location') or 'not stated'}\n"
             f"BOARD SAYS REMOTE: {j.get('is_remote')}\n"
             f"BOARD SAYS OPEN TO: {j.get('region_note') or 'not stated'}\n"
-            f"DESCRIPTION: {(j.get('description') or 'not available')[:1300]}")
+            f"DESCRIPTION: {(j.get('description') or 'not available')[:1800]}")
     return (
         "You are a meticulous recruiter screening job postings for ONE candidate. "
         "Be strict and honest; never inflate.\n\n"
@@ -139,7 +145,10 @@ def _prompt(resume: str, batch: list[dict], situation: str) -> str:
         "the UK\", \"EU residents\", \"LATAM only\"), or if it is on-site/hybrid elsewhere\n"
         "   - \"unclear\" if it is remote but the posting does not say who may apply\n"
         '"restriction": the exact phrase from the posting that decided eligibility, or ""\n'
-        '"reason": one line - strongest matches and the single biggest gap\n\n'
+        '"reason": one line - strongest matches and the single biggest gap\n'
+        '"keywords": up to 12 distinct terms an applicant tracking system would scan this posting '
+        "for - hard skills, tools, methods, qualifications and the job title, as short phrases "
+        "copied from the posting. No soft skills. [] if there is no description\n\n"
         "Return ONLY a JSON array, one object per job."
     )
 
@@ -181,6 +190,7 @@ def _apply(job: dict, a: dict) -> None:
     elig = str(a.get("eligible") or "unclear").lower()
     job["elig"] = elig if elig in ("yes", "no", "unclear") else "unclear"
     job["restriction"] = str(a.get("restriction") or "")[:200]
+    job["ats_keywords"] = _keywords(a.get("keywords"))
 
 
 def assess(jobs: list[dict], resume_text: str, profile: dict, home: str,
@@ -207,6 +217,86 @@ def assess(jobs: list[dict], resume_text: str, profile: dict, home: str,
                     done += 1
         except Exception as e:
             print(f"  [warn] scoring stopped early: {str(e)[:120]} - the rest retry next run")
+            break
+        time.sleep(PACE)
+    return done
+
+
+# ---------------------------------------------------------------- ATS keyword match
+
+SYNONYMS = {"ux": "user experience", "ui": "user interface", "user experience": "ux",
+            "user interface": "ui", "hci": "human computer interaction"}
+
+
+def _keywords(raw) -> list[str]:
+    out, seen = [], set()
+    for k in raw if isinstance(raw, list) else []:
+        k = re.sub(r"\s+", " ", str(k)).strip()
+        if 1 < len(k) <= 50 and k.lower() not in seen:
+            seen.add(k.lower())
+            out.append(k)
+    return out[:12]
+
+
+def _norm(text: str) -> str:
+    return " " + " ".join(re.sub(r"[^a-z0-9+#]+", " ", (text or "").lower()).split()) + " "
+
+
+def _stem(word: str) -> str:
+    for suffix in ("ing", "es", "s"):
+        if len(word) > len(suffix) + 3 and word.endswith(suffix):
+            return word[: -len(suffix)]
+    return word
+
+
+def _in_resume(keyword: str, resume_norm: str, resume_stems: set) -> bool:
+    k = _norm(keyword).strip()
+    if not k:
+        return False
+    for form in (k, SYNONYMS.get(k, "")):
+        if form and f" {form} " in resume_norm:
+            return True
+    # every word of the phrase appears somewhere in the resume (how most ATS keyword filters behave)
+    return all(_stem(w) in resume_stems for w in k.split())
+
+
+def ats_score(job: dict, resume_text: str) -> None:
+    """Literal keyword coverage, the way a resume scanner measures it:
+    what share of the posting's scan terms appear in the resume text."""
+    kws = job.get("ats_keywords") or []
+    if not kws or not resume_text:
+        job["ats"], job["ats_missing"] = None, []
+        return
+    rn = _norm(resume_text)
+    stems = {_stem(w) for w in rn.split()}
+    missing = [k for k in kws if not _in_resume(k, rn, stems)]
+    job["ats"] = int(round(100 * (len(kws) - len(missing)) / len(kws)))
+    job["ats_missing"] = missing
+
+
+def extract_keywords(jobs: list[dict], model: str = DEFAULT_MODEL) -> int:
+    """Back-fill ATS keywords for jobs scored before this feature existed."""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or not jobs:
+        return 0
+    done = 0
+    for start in range(0, len(jobs), 10):
+        batch = jobs[start:start + 10]
+        blocks = "\n\n".join(f"[{i}] TITLE: {j.get('title')}\nDESCRIPTION: {(j.get('description') or '')[:1800]}"
+                               for i, j in enumerate(batch))
+        prompt = ("For each job posting below, list up to 12 distinct terms an applicant tracking "
+                  "system would scan for: hard skills, tools, methods, qualifications and the job "
+                  "title, as short phrases copied from the posting. No soft skills.\n\n"
+                  f"{blocks}\n\nReturn ONLY a JSON array like "
+                  '[{"i":0,"keywords":["Figma","user research"]}], one object per job.')
+        try:
+            for a in _call_gemini(api_key, model, prompt):
+                i = int(a.get("i", -1))
+                if 0 <= i < len(batch):
+                    batch[i]["ats_keywords"] = _keywords(a.get("keywords"))
+                    done += 1
+        except Exception as e:
+            print(f"  [warn] keyword extraction stopped early: {str(e)[:100]}")
             break
         time.sleep(PACE)
     return done

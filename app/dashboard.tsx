@@ -8,11 +8,13 @@ type Job = {
   is_remote?: boolean; url: string; email?: string; source?: string; salary?: string;
   fit?: number | null; why?: string; skills?: number; level?: number; domain?: number;
   work_mode?: string; country?: string; status?: string; note?: string;
+  ats?: number | null; ats_missing?: string[];
 };
 type Rejected = { title: string; company: string; location?: string; url: string; reason: string };
 type Profile = {
   profile: string; count: number; jobs_newest_first: Job[]; rejected?: Rejected[];
   stats?: { eligible: number; unclear: number; pending: number; filtered_out: number };
+  resume?: string; resume_readable?: boolean | null;
 };
 type Region = "uae" | "remote" | "india" | "global" | "others";
 
@@ -167,8 +169,8 @@ export default function Dashboard() {
   const shown = inWindow
     .filter(x => x.tags.some(t => regions.includes(t)))
     .filter(x => (x.j.fit as number) >= minFit && !(confirmedOnly && x.j.status === "unclear"))
-    .sort((a, b) => sort === "fit"
-      ? (b.j.fit as number) - (a.j.fit as number)
+    .sort((a, b) => sort === "fit" ? (b.j.fit as number) - (a.j.fit as number)
+      : sort === "ats" ? (b.j.ats ?? -1) - (a.j.ats ?? -1)
       : String(b.j.date_posted || "").localeCompare(String(a.j.date_posted || "")));
   const s = p?.stats;
 
@@ -263,6 +265,7 @@ export default function Dashboard() {
                   <label className="field"><span>Sort by</span>
                     <select value={sort} onChange={e => { setSort(e.target.value); write("js.sort", e.target.value); }}>
                       <option value="fit">Best fit</option>
+                      <option value="ats">Best ATS match</option>
                       <option value="date">Newest</option>
                     </select>
                   </label>
@@ -281,6 +284,15 @@ export default function Dashboard() {
                   </label>
                 </div>
               </section>
+
+              {p.resume_readable === false && (
+                <div className="notice error" role="alert"><Icon name="alert" />
+                  <span><b>This resume cannot be read by a standard parser.</b> Its text is saved as shapes, so most
+                  applicant tracking systems will see it as blank. Export a text-based PDF and upload it in Manage.</span></div>
+              )}
+              {p.resume_readable == null && (
+                <div className="notice"><Icon name="alert" /><span>No resume on this profile yet, so jobs are not scored. Add one in Manage.</span></div>
+              )}
 
               <section className="kpis" aria-label="Summary">
                 <div className="kpi"><b>{shown.length}</b><span>shown of {scored.length} matches</span></div>
@@ -322,6 +334,19 @@ export default function Dashboard() {
                     <Bar label="Skills" value={j.skills} />
                     <Bar label="Level" value={j.level} />
                     <Bar label="Domain" value={j.domain} />
+                  </div>
+                  <div className="ats">
+                    {typeof j.ats === "number" ? (
+                      <>
+                        <div className="bar">
+                          <span><span>ATS keyword match</span><span>{j.ats}%</span></span>
+                          <i><b style={{ width: `${j.ats}%`, background: j.ats >= 70 ? "var(--good)" : j.ats >= 45 ? "var(--mid)" : "var(--low)" }} /></i>
+                        </div>
+                        {j.ats_missing && j.ats_missing.length > 0
+                          ? <p className="hint">Not found in the resume: {j.ats_missing.join(", ")}</p>
+                          : <p className="hint">Every keyword the posting scans for appears in the resume.</p>}
+                      </>
+                    ) : <p className="hint">ATS keyword match: not available, the board gave no job description.</p>}
                   </div>
                   {j.status === "unclear" && (
                     <div className="notice"><Icon name="alert" /><span>{j.note}. Confirm on the posting before applying.</span></div>

@@ -60,7 +60,7 @@ def _job(title, company, region, url, date, source, desc, job_type=None, salary=
         "location": _clean(region) or "Remote", "job_type": job_type,
         "date_posted": _iso(date), "is_remote": True, "url": url, "email": None,
         "source": source, "salary": salary,
-        "description": _clean(desc)[:2000],
+        "description": _clean(desc)[:3000],
         "region_note": _clean(region),
     }
 

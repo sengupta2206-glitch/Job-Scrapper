@@ -115,7 +115,7 @@ def _jobspy(term, location, sites, hours, remote, country=None) -> list[dict]:
             "is_remote": bool(remote_flag) if remote_flag is not None else None,
             "url": url, "email": _nn(r.get("emails")), "source": _nn(r.get("site")),
             "salary": _salary(r),
-            "description": desc[:2000] if isinstance(desc, str) else "",
+            "description": desc[:3000] if isinstance(desc, str) else "",
             "region_note": "",
         })
     return out
