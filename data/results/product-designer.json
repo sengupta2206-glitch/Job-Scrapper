@@ -1,7 +1,7 @@
 {
   "profile": "Product Designer",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\"], [\"India\"], null, \"product-designer/Anindya_Sengupta_Resume_Telecom.pdf\"]",
-  "generated_at": "2026-12-14T09:25:21.527426+00:00",
+  "generated_at": "2026-12-14T09:34:27.808995+00:00",
   "query": {
     "keywords": "product designer, interaction designer, UX designer",
     "home_country": "United Arab Emirates",
@@ -23,7 +23,7 @@
     "eligible": 49,
     "unclear": 1,
     "pending": 0,
-    "filtered_out": 162,
+    "filtered_out": 167,
     "sources": {
       "linkedin": 27,
       "indeed": 14,
@@ -3352,6 +3352,46 @@
       "url": "https://www.linkedin.com/jobs/view/4477427200",
       "source": "linkedin",
       "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer (SC Cleared)",
+      "company": "Accenture",
+      "location": "England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4499954052",
+      "source": "linkedin",
+      "reason": "Restricted to nationals/citizens (\"SC Cleared\")"
+    },
+    {
+      "title": "User Interface Designer",
+      "company": "PRIME FUTURE EDUTECH PTE. LTD.",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4501916186",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Designer, TradeNet",
+      "company": "GovTech Singapore",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4500956970",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Jack",
+      "location": "USA",
+      "url": "https://www.linkedin.com/jobs/view/4500935872",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Designer, Monetization",
+      "company": "Twitch",
+      "location": "Seattle, WA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4440270665",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
     }
   ]
 }
