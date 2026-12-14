@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { isAuthed } from "@/lib/auth";
-import { getFile } from "@/lib/github";
+import { isAuthed } from "../../../lib/auth";
+import { getFile } from "../../../lib/github";
 
 // Reads the worker's committed results from the repo.
 export async function GET() {

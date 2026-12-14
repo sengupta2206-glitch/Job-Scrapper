@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { isAuthed } from "@/lib/auth";
+import { isAuthed } from "../lib/auth";
 import Dashboard from "./dashboard";
 
 export const dynamic = "force-dynamic";

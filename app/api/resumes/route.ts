@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { isAuthed } from "@/lib/auth";
-import { listDir, putFile, deleteFile, getFile } from "@/lib/github";
+import { isAuthed } from "../../../lib/auth";
+import { listDir, putFile, deleteFile, getFile } from "../../../lib/github";
 
 const MAX = 3;
 
