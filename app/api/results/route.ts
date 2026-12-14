@@ -14,7 +14,12 @@ export async function GET() {
   const data: Record<string, any> = {};
   for (const p of idx.profiles || []) {
     const f = await getFile(`data/results/${p.slug}.json`);
-    if (f) data[p.slug] = safe(f.text);
+    if (f) {
+      const d = safe(f.text);
+      // descriptions are only needed by the worker; keep the page light
+      for (const j of d.jobs_newest_first || []) delete j.description;
+      data[p.slug] = d;
+    }
   }
   return NextResponse.json({ generated_at: idx.generated_at, profiles: idx.profiles, data });
 }

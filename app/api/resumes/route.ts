@@ -56,5 +56,18 @@ export async function DELETE(req: Request) {
   const path = `resumes/${slug}/${name}`;
   const f = await getFile(path);
   if (f) await deleteFile(path, f.sha, `Delete resume ${path}`);
+  try {
+    const pf = await getFile(`profiles/${slug}.json`);
+    if (pf) {
+      const prof = JSON.parse(pf.text);
+      if (prof.resume === `${slug}/${name}`) {
+        const left = (await listDir(`resumes/${slug}`)).filter(x => x.name !== name);
+        prof.resume = left.length ? `${slug}/${left[0].name}` : "";
+        await putFile(`profiles/${slug}.json`,
+          Buffer.from(JSON.stringify(prof, null, 2)).toString("base64"),
+          `Update active resume for ${slug}`, pf.sha);
+      }
+    }
+  } catch { /* non-fatal */ }
   return NextResponse.json({ ok: true });
 }

@@ -1,21 +1,20 @@
 {
   "name": "Design Intern",
-  "keywords": "product design intern interaction design internship UX design intern",
+  "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
   "exclusions": [
     "senior",
     "lead",
-    "principal",
-    "3+ years",
-    "5+ years"
+    "principal"
   ],
-  "locations": [
+  "home_country": "United Arab Emirates",
+  "work_rights": [
     "United Arab Emirates",
-    "Remote"
+    "India"
   ],
-  "remote": true,
+  "exclude_countries": [],
+  "remote": false,
   "job_type": "internship",
   "freshness": "30d",
   "limit": 50,
-  "country": "United Arab Emirates",
   "resume": "design-intern/Sananda_Sengupta_Resume_.pdf"
 }

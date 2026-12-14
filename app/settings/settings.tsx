@@ -3,14 +3,18 @@ import { useEffect, useState } from "react";
 
 type Profile = {
   slug: string; name: string; keywords: string; exclusions: string[];
-  locations: string[]; remote: boolean; job_type: string | null;
-  freshness: string; limit: number; country: string; resume: string;
+  home_country: string; work_rights: string[]; exclude_countries: string[];
+  remote: boolean; job_type: string | null; freshness: string; limit: number; resume: string;
 };
 
 const BLANK: Profile = {
-  slug: "", name: "", keywords: "", exclusions: [], locations: [],
-  remote: false, job_type: null, freshness: "30d", limit: 50, country: "", resume: "",
+  slug: "", name: "", keywords: "", exclusions: [],
+  home_country: "United Arab Emirates", work_rights: ["United Arab Emirates"],
+  exclude_countries: [], remote: false, job_type: null, freshness: "30d", limit: 50, resume: "",
 };
+
+const csv = (v: string[] | string | undefined) => Array.isArray(v) ? v.join(", ") : (v || "");
+const list = (v: string) => v.split(",").map(s => s.trim()).filter(Boolean);
 
 export default function Settings() {
   const [profiles, setProfiles] = useState<Profile[]>([]);
@@ -33,7 +37,7 @@ export default function Settings() {
   }
 
   function edit(p: Profile | null) {
-    const prof = p ? { ...p } : { ...BLANK };
+    const prof = p ? { ...BLANK, ...p } : { ...BLANK };
     setEditing(prof);
     loadResumes(prof.slug);
     setMsg("");
@@ -44,15 +48,11 @@ export default function Settings() {
     setMsg("Saving…");
     const r = await fetch("/api/profiles", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        ...editing,
-        exclusions: Array.isArray(editing.exclusions) ? editing.exclusions.join(", ") : editing.exclusions,
-        locations: Array.isArray(editing.locations) ? editing.locations.join(", ") : editing.locations,
-      }),
+      body: JSON.stringify(editing),
     });
     const j = await r.json();
-    if (r.ok) { setMsg("Saved ✓"); await load(); edit({ ...editing, slug: j.slug }); }
-    else setMsg(j.error || "Error");
+    if (r.ok) { setMsg("Saved ✓ — changes apply on the next search"); await load(); setEditing({ ...editing, slug: j.slug }); loadResumes(j.slug); }
+    else setMsg(j.error || "Error — could not save");
   }
 
   async function remove(slug: string) {
@@ -72,7 +72,6 @@ export default function Settings() {
     const j = await r.json();
     if (r.ok) {
       setMsg("Resume added ✓");
-      // Reflect the auto-activated resume in the form so a later Save keeps it.
       const path = `${editing.slug}/${j.name}`;
       setEditing(prev => (prev && !prev.resume) ? { ...prev, resume: path } : prev);
       loadResumes(editing.slug);
@@ -83,6 +82,7 @@ export default function Settings() {
   async function deleteResume(name: string) {
     if (!editing) return;
     await fetch(`/api/resumes?slug=${editing.slug}&name=${encodeURIComponent(name)}`, { method: "DELETE" });
+    if (editing.resume === `${editing.slug}/${name}`) setEditing({ ...editing, resume: "" });
     loadResumes(editing.slug);
   }
 
@@ -107,6 +107,10 @@ export default function Settings() {
                     <div>
                       <p className="title">{p.name}</p>
                       <div className="co">{p.keywords}</div>
+                      <div className="meta">
+                        <span>{p.resume ? "📄 resume set" : "⚠ no resume"}</span>
+                        <span>🏠 {p.home_country || "United Arab Emirates"}</span>
+                      </div>
                     </div>
                     <button className="btn ghost" onClick={() => edit(p)}>Edit</button>
                   </div>
@@ -119,28 +123,35 @@ export default function Settings() {
 
         {E && (
           <div className="card">
-            <label>Profile name</label>
+            <label>Profile name (one per candidate / job hunt)</label>
             <input value={E.name} onChange={e => set("name", e.target.value)} placeholder="e.g. Product Designer" />
 
-            <label>Keywords (what to search for)</label>
+            <label>Job titles to search — separate with commas, each is searched on its own</label>
             <input value={E.keywords} onChange={e => set("keywords", e.target.value)}
-              placeholder="interaction designer product designer UX designer" />
+              placeholder="product designer, interaction designer, UX designer" />
 
-            <label>Exclude titles containing (comma-separated)</label>
-            <input value={Array.isArray(E.exclusions) ? E.exclusions.join(", ") : E.exclusions}
-              onChange={e => set("exclusions", e.target.value.split(",").map(s => s.trim()).filter(Boolean))}
+            <label>Skip titles containing (commas)</label>
+            <input value={csv(E.exclusions)} onChange={e => set("exclusions", list(e.target.value))}
               placeholder="senior, lead, director" />
 
-            <label>Locations (comma-separated; blank = worldwide/remote)</label>
-            <input value={Array.isArray(E.locations) ? E.locations.join(", ") : E.locations}
-              onChange={e => set("locations", e.target.value.split(",").map(s => s.trim()).filter(Boolean))}
-              placeholder="United Arab Emirates, Remote" />
+            <hr style={{ border: "none", borderTop: "1px solid var(--line)", margin: "16px 0 4px" }} />
+            <label>Country the candidate lives in — on-site and hybrid jobs are only shown here</label>
+            <input value={E.home_country} onChange={e => set("home_country", e.target.value)}
+              placeholder="United Arab Emirates" />
+
+            <label>Countries where the candidate can legally work (commas) — elsewhere, only remote jobs open to anyone are shown</label>
+            <input value={csv(E.work_rights)} onChange={e => set("work_rights", list(e.target.value))}
+              placeholder="United Arab Emirates, India" />
+
+            <label>Never show jobs based in (commas)</label>
+            <input value={csv(E.exclude_countries)} onChange={e => set("exclude_countries", list(e.target.value))}
+              placeholder="India" />
 
             <div className="row">
               <div style={{ flex: 1 }}>
-                <label>Job type</label>
+                <label>Looking for</label>
                 <select value={E.job_type || ""} onChange={e => set("job_type", e.target.value || null)}>
-                  <option value="">Any</option>
+                  <option value="">Any type</option>
                   <option value="internship">Internship</option>
                   <option value="fulltime">Full-time</option>
                   <option value="parttime">Part-time</option>
@@ -148,7 +159,7 @@ export default function Settings() {
                 </select>
               </div>
               <div style={{ flex: 1 }}>
-                <label>Freshness</label>
+                <label>Posted within</label>
                 <select value={E.freshness} onChange={e => set("freshness", e.target.value)}>
                   <option value="24h">Last 24h</option>
                   <option value="72h">Last 3 days</option>
@@ -161,11 +172,11 @@ export default function Settings() {
 
             <label style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 12 }}>
               <input type="checkbox" style={{ width: "auto" }} checked={E.remote}
-                onChange={e => set("remote", e.target.checked)} /> Remote only
+                onChange={e => set("remote", e.target.checked)} /> Remote jobs only (even in the home country)
             </label>
 
             <hr style={{ border: "none", borderTop: "1px solid var(--line)", margin: "16px 0" }} />
-            <label>Resumes for this profile (max 3)</label>
+            <label>Resumes for this profile (max 3) — jobs are scored against the active one</label>
             {!E.slug && <div className="sub">Save the profile first, then you can add resumes.</div>}
             {resumes.map(name => (
               <div className="row" key={name} style={{ justifyContent: "space-between" }}>
