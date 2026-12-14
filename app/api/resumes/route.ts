@@ -27,6 +27,24 @@ export async function POST(req: Request) {
   const name = file.name.replace(/[^A-Za-z0-9._-]/g, "_");
   const buf = Buffer.from(await file.arrayBuffer());
   await putFile(`resumes/${slug}/${name}`, buf.toString("base64"), `Add resume ${slug}/${name}`);
+
+  // Auto-activate: if the profile has no valid resume set, point it at this one
+  // so fit scoring works without the user having to tap the "active" radio.
+  try {
+    const pf = await getFile(`profiles/${slug}.json`);
+    if (pf) {
+      const prof = JSON.parse(pf.text);
+      const current = prof.resume || "";
+      const validActive = current.startsWith(`${slug}/`) &&
+        existing.some(f => `${slug}/${f.name}` === current);
+      if (!validActive) {
+        prof.resume = `${slug}/${name}`;
+        await putFile(`profiles/${slug}.json`,
+          Buffer.from(JSON.stringify(prof, null, 2)).toString("base64"),
+          `Set active resume for ${slug}`, pf.sha);
+      }
+    }
+  } catch { /* non-fatal */ }
   return NextResponse.json({ ok: true, name });
 }
 
