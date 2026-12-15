@@ -329,9 +329,17 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
                 f'"{(job.get("description") or "")[:400]}"\n\nFor each numbered search result below decide '
                 "whether it is about THIS organisation as an employer or business (its reviews, interviews, pay, "
                 "jobs, news or own website). A result about a different company, a product, a place or anything "
-                'else that merely shares the name is not. Return ONLY JSON: {"keep": [numbers to keep]}\n\n' + listing))
+                "else that merely shares the name is not. Then mark which kept results are FIRST-HAND: reviews, "
+                "ratings, interview reports or forum posts written by people who worked or interviewed there "
+                "(for example Glassdoor, Indeed company reviews, AmbitionBox, Blind, Reddit, Comparably). The "
+                "employer's own website, job adverts, recruiter pages, news and interview-guide articles written "
+                'by a website are NOT first-hand. Return ONLY JSON: {"keep": [numbers], "firsthand": [numbers]}'
+                "\n\n" + listing))
             keep = {int(n) for n in verdict.get("keep") or [] if str(n).isdigit()}
-            print(f"relevance check: kept {len(keep)} of {len(found)}")
+            first = {int(n) for n in verdict.get("firsthand") or [] if str(n).isdigit()}
+            print(f"relevance check: kept {len(keep)} of {len(found)}, first-hand {len(first & keep)}")
+            for i, r in enumerate(found, 1):
+                r["firsthand"] = i in first and core not in re.sub(r"^https?://([^/]+).*$", r"\1", r["uri"]).lower()
             found = [r for i, r in enumerate(found, 1) if i in keep]
             time.sleep(4)
         except Exception as e:
@@ -354,19 +362,37 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
               f'"{company}" ({loc}).\n'
               f'- If the excerpts do not cover a section, write exactly "{NOT_FOUND}" under its heading. '
               "Never substitute generic advice, typical interview questions or industry averages.\n"
+              "- EMPLOYEE VOICES, ISSUES, INTERVIEW QUESTIONS, WHAT GETS CANDIDATES SELECTED and WHAT GETS "
+              "CANDIDATES REJECTED may use only what employees or candidates themselves reported. The "
+              "employer's own job advert or website, and interview guides written by a website, do not count.\n"
+              "- Copy every figure exactly as the excerpt gives it: same number, same currency, same period, "
+              "and say which role and country it refers to. Never convert, round, average or annualise. "
+              "One line per figure.\n"
               "- Give the year of a report where the excerpt shows it. Do not name individual employees.\n"
               "- Plain text. Bullets start with '- '. No tables. Maximum 450 words.\n\n"
               f"EXCERPTS:\n{listing}")
     sections = split_sections(gemini_text(api_key, prompt))
 
+    def digits(t: str) -> str:
+        return re.sub(r"(?<=\d)[,\s](?=\d{3})", "", t)
+
+    VOICE_SECTIONS = {"voices", "issues", "questions", "selected", "rejected"}
     used = set()
     for key, body in sections.items():
         kept = []
         for line in body.splitlines():
             nums = [int(n) for n in re.findall(r"\[(\d{1,2})\]", line) if 1 <= int(n) <= len(found)]
-            if nums:                                         # code-enforced: uncited lines are dropped
-                kept.append(line)
-                used.update(nums)
+            if not nums:
+                continue                                     # rule 1: no source, no line
+            cited = [found[n - 1] for n in nums]
+            if key in VOICE_SECTIONS and not any(c.get("firsthand") for c in cited):
+                continue                                     # rule 2: must rest on employee/candidate reports
+            evidence = digits(" ".join(f"{c['title']} {c['text']}" for c in cited))
+            figures = re.findall(r"\d[\d.]*\d|\d", digits(re.sub(r"\[\d{1,2}\]", "", line)))
+            if any(f.rstrip(".") not in evidence for f in figures):
+                continue                                     # rule 3: every figure must be in the excerpt
+            kept.append(line)
+            used.update(nums)
         sections[key] = "\n".join(kept).strip() or NOT_FOUND
     order = sorted(used)
     renum = {old: new for new, old in enumerate(order, 1)}
@@ -383,7 +409,8 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
                 "note": "The search results did not contain usable reports about this company."}
     return {"grounded": True, "mode": "excerpts", "sections": sections, "sources": sources, "queries": queries,
             "note": f"Built from search-result excerpts of {len(sources)} pages (the numbers in brackets match "
-                    "the sources below). Excerpts are short, so open a source before relying on a point."}
+                    "the sources below). Statements without a source, figures not present in the source, and interview or "
+                    "culture points not taken from employee or candidate reports were removed automatically."}
 
 
 def split_sections(text: str) -> dict:
