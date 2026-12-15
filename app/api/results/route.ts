@@ -36,7 +36,11 @@ export async function GET() {
     const removed = all.length - jobs.length;
     const scored = jobs.filter(j => typeof j.fit === "number");
     d.jobs_newest_first = jobs;
+    // an excluded job must not appear anywhere, including the "filtered out" list
+    if (Array.isArray(d.rejected)) d.rejected = d.rejected.filter((j: any) => !hit(j));
+    d.exclusions_applied = exclusions;
     d.count = scored.length;
+    p.count = scored.length;                  // the profile badge must match the list
     if (d.stats) {
       d.stats.eligible = scored.filter(j => j.status === "ok").length;
       d.stats.unclear = scored.filter(j => j.status === "unclear").length;
@@ -47,5 +51,6 @@ export async function GET() {
     for (const j of jobs) delete j.description;
     data[p.slug] = d;
   }
-  return NextResponse.json({ generated_at: idx.generated_at, profiles: idx.profiles, data }, { headers: NO_STORE });
+  const profiles = (idx.profiles || []).filter((p: any) => data[p.slug]);
+  return NextResponse.json({ generated_at: idx.generated_at, profiles, data }, { headers: NO_STORE });
 }

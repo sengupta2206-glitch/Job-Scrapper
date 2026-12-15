@@ -57,7 +57,11 @@ export default function Settings() {
       const r = await fetch("/api/profiles", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
       const j = await r.json();
       if (!r.ok) throw new Error(j.error);
-      setMsg({ kind: "info", text: "Saved. Changes apply on the next search." });
+      // A changed profile means the list is out of date: rebuild it now rather than at the next daily run.
+      const started = await fetch("/api/run", { method: "POST" }).then(x => x.json()).then(x => !!x.ok).catch(() => false);
+      setMsg(started
+        ? { kind: "info", text: "Saved. Excluded words are removed from the list immediately, and a fresh search has started to find new jobs under the new rules (about 5 to 8 minutes). The results page updates by itself." }
+        : { kind: "error", text: "Saved, but the fresh search could not be started. Open the results page and press Search now." });
       await load(); setEditing({ ...body, slug: j.slug }); loadResumes(j.slug);
     } catch { setMsg({ kind: "error", text: "The profile could not be saved. Check the GitHub token in Vercel and try again." }); }
     setBusy(false);

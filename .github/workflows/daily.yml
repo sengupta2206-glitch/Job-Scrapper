@@ -5,6 +5,12 @@ on:
     - cron: "0 4 * * *"      # 08:00 Asia/Dubai (04:00 UTC) daily
   workflow_dispatch: {}        # lets you run it manually from the Actions tab
 
+# A newer search (for example after a profile change) replaces one still running,
+# so results are never built from an older version of a profile.
+concurrency:
+  group: job-search
+  cancel-in-progress: true
+
 permissions:
   contents: write              # needed to commit results back to the repo
 

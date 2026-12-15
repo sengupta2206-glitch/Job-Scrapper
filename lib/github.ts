@@ -87,3 +87,15 @@ export async function dispatchBriefing(slug: string, url: string): Promise<boole
   });
   return r.ok;
 }
+
+// Is a job search running right now? Used so the page can say so and refresh itself when it ends.
+export async function searchStatus(): Promise<{ running: boolean; startedAt: string | null }> {
+  if (LOCAL) return { running: false, startedAt: null };
+  const r = await fetch(`${API}/repos/${REPO}/actions/workflows/daily.yml/runs?per_page=5`, {
+    headers: headers(), cache: "no-store",
+  });
+  if (!r.ok) return { running: false, startedAt: null };
+  const runs: any[] = (await r.json()).workflow_runs || [];
+  const live = runs.find(x => x.status !== "completed");
+  return { running: !!live, startedAt: live ? live.run_started_at || live.created_at : null };
+}

@@ -13,7 +13,7 @@ type Job = {
 };
 type Rejected = { title: string; company: string; location?: string; url: string; reason: string };
 type Profile = {
-  profile: string; count: number; jobs_newest_first: Job[]; rejected?: Rejected[];
+  profile: string; count: number; jobs_newest_first: Job[]; rejected?: Rejected[]; exclusions_applied?: string[];
   stats?: { eligible: number; unclear: number; pending: number; filtered_out: number };
   resume?: string; resume_readable?: boolean | null;
 };
@@ -109,6 +109,7 @@ export default function Dashboard() {
   const [minFit, setMinFit] = useState(0);
   const [confirmedOnly, setConfirmedOnly] = useState(false);
   const [searching, setSearching] = useState(false);
+  const [running, setRunning] = useState(false);
   const [note, setNote] = useState<{ kind: "info" | "error"; text: string } | null>(null);
   const router = useRouter();
 
@@ -138,10 +139,31 @@ export default function Dashboard() {
       if (document.visibilityState === "visible" && Date.now() - last > 15000) { last = Date.now(); load(); }
     };
     const onShow = (e: PageTransitionEvent) => { if (e.persisted) { last = Date.now(); load(); } };
+    // While a search is running, say so; when it finishes, load the new list without being asked.
+    let wasRunning = false, expectUntil = 0;
+    const poll = async () => {
+      if (document.visibilityState !== "visible") return;
+      try {
+        const r = await fetch("/api/run", { cache: "no-store" });
+        if (!r.ok) return;
+        const j = await r.json();
+        if (j.running) { wasRunning = true; setRunning(true); }
+        else {
+          if (wasRunning) { wasRunning = false; last = Date.now(); await load(); setNote(null); }
+          if (Date.now() > expectUntil) setRunning(false);
+        }
+      } catch { /* try again on the next tick */ }
+    };
+    const onStarted = () => { expectUntil = Date.now() + 90000; setRunning(true); };
+    window.addEventListener("js:search-started", onStarted);
+    poll();
+    const timer = window.setInterval(poll, 20000);
     document.addEventListener("visibilitychange", refresh);
     window.addEventListener("focus", refresh);
     window.addEventListener("pageshow", onShow);
     return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("js:search-started", onStarted);
       document.removeEventListener("visibilitychange", refresh);
       window.removeEventListener("focus", refresh);
       window.removeEventListener("pageshow", onShow);
@@ -161,9 +183,8 @@ export default function Dashboard() {
     try {
       const r = await fetch("/api/run", { method: "POST" });
       const j = await r.json().catch(() => ({ ok: false }));
-      setNote(j.ok
-        ? { kind: "info", text: "Search started. It checks every board and scores each job, which takes about 7 minutes. Tap Reload after that." }
-        : { kind: "error", text: "The search could not be started. Check the GitHub token in Vercel, then try again." });
+      if (j.ok) { window.dispatchEvent(new Event("js:search-started")); setNote(null); }
+      else setNote({ kind: "error", text: "The search could not be started. Check the GitHub token in Vercel, then try again." });
     } catch {
       setNote({ kind: "error", text: "The search could not be started. Check your connection and try again." });
     }
@@ -229,6 +250,13 @@ export default function Dashboard() {
 
         <main className="list" style={{ alignContent: "start" }}>
           <div aria-live="polite">
+            {running && (
+              <div className="notice info" role="status"><Icon name="search" className="spin" />
+                <span><b>A fresh search is running.</b> It checks every board and scores each job against the resume, which takes about 5 to 8 minutes. This list updates by itself when it finishes.</span></div>
+            )}
+            {p && p.exclusions_applied && p.exclusions_applied.length > 0 && (
+              <p className="hint">Hidden right now: any job whose title contains {p.exclusions_applied.join(", ")}.</p>
+            )}
             {note && (
               <div className={"notice " + note.kind} role={note.kind === "error" ? "alert" : "status"}>
                 <Icon name={note.kind === "error" ? "alert" : "check"} /><span>{note.text}</span>
