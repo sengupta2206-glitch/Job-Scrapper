@@ -293,6 +293,26 @@ def gemini_text(api_key: str, prompt: str) -> str:
     raise RuntimeError(f"Gemini unavailable after retries ({last})")
 
 
+def read_page(url: str, core: str) -> str:
+    """Plain public GET, no login, no retries. Returns readable text or "" if the site says no."""
+    try:
+        r = requests.get(url, timeout=12, headers={"User-Agent": "Mozilla/5.0 (compatible; job-briefing/1.0)",
+                                                    "Accept-Language": "en"})
+        if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+            print(f"  page not readable ({r.status_code}): {url[:70]}")
+            return ""
+        html = re.sub(r"(?is)<(script|style|noscript|svg|nav|footer|header)[^>]*>.*?</\1>", " ", r.text)
+        text = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", html))
+        text = requests.utils.unquote(text).replace("&amp;", "&").replace("&nbsp;", " ").replace("&#39;", "'")
+        at = text.lower().find(core)
+        if at < 0 or len(text) < 400:
+            return ""
+        return text[max(0, at - 100):][:4000]
+    except Exception as e:
+        print(f"  page not readable ({str(e)[:60]}): {url[:70]}")
+        return ""
+
+
 def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
     company, title, loc = job.get("company") or "", job.get("title") or "", job.get("location") or ""
     core = core_name(company)
@@ -350,7 +370,18 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
                 "note": "Searches ran but returned nothing written about this company, so nothing is "
                         "shown rather than guessing."}
 
-    listing = "\n".join(f"[{i + 1}] {r['uri']}\n{r['title']}\n{r['text'][:700]}\n" for i, r in enumerate(found))
+    # Read the full public page for a few first-hand sources where the site allows it; the search
+    # excerpt alone is one or two sentences. A refused or failed read just keeps the excerpt.
+    read = 0
+    for r in [x for x in found if x.get("firsthand")][:8]:
+        page = read_page(r["uri"], core)
+        if page:
+            r["text"] = (r["text"] + " ... " + page)[:4500]
+            read += 1
+    print(f"full pages read: {read}")
+
+    listing = "\n".join(f"[{i + 1}] {r['uri']}\n{r['title']}\n{r['text'][:4500 if r.get('firsthand') else 700]}\n"
+                        for i, r in enumerate(found))
     prompt = (research_prompt(job).split("STRICT RULES:")[0]
               .replace("Use Google Search. Look for", "Below are search-result excerpts. Use them for")
               + "STRICT RULES:\n"
@@ -391,6 +422,8 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
             figures = re.findall(r"\d[\d.]*\d|\d", digits(re.sub(r"\[\d{1,2}\]", "", line)))
             if any(f.rstrip(".") not in evidence for f in figures):
                 continue                                     # rule 3: every figure must be in the excerpt
+            if key == "salary" and not any(float(f.rstrip(".")) > 0 for f in figures):
+                continue                                     # a pay line with no actual amount is noise
             kept.append(line)
             used.update(nums)
         sections[key] = "\n".join(kept).strip() or NOT_FOUND
@@ -401,7 +434,7 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
                                lambda m: f"[{renum[int(m.group(1))]}]" if int(m.group(1)) in renum else "",
                                sections[key])
     sources = [{"title": f"[{renum[o]}] {found[o - 1]['title'][:110]}", "uri": found[o - 1]["uri"],
-                "excerpt": found[o - 1]["text"][:280]} for o in order]
+                "excerpt": found[o - 1]["text"][:280], "firsthand": bool(found[o - 1].get("firsthand"))} for o in order]
     for o in order:
         print(f"  source [{renum[o]}] {found[o - 1]['uri'][:90]} :: {found[o - 1]['text'][:160]!r}")
     if not sources:
