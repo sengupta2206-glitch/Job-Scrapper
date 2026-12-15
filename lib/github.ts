@@ -78,3 +78,12 @@ export async function dispatchWorkflow(): Promise<boolean> {
   });
   return r.ok;
 }
+
+// Start the per-job briefing workflow (company research + fit check for one posting).
+export async function dispatchBriefing(slug: string, url: string): Promise<boolean> {
+  const r = await fetch(`${API}/repos/${REPO}/actions/workflows/briefing.yml/dispatches`, {
+    method: "POST", headers: headers(),
+    body: JSON.stringify({ ref: "main", inputs: { slug, url } }),
+  });
+  return r.ok;
+}

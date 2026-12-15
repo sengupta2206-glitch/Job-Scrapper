@@ -1,0 +1,299 @@
+"""
+briefing.py — pre-application briefing for ONE job, for ONE profile.
+
+Two Gemini calls, kept separate on purpose:
+  A. FIT (no web access, JSON)  requirement-by-requirement check of the posting
+     against the resume. The screening estimate is then CALCULATED IN CODE from
+     the counts — the model never produces the number.
+  B. COMPANY RESEARCH (Google Search grounding, plain text)  employee voices,
+     salary, issues, interview questions, selection/rejection signals.
+     Only kept when the API reports real search sources; otherwise every
+     section reads "Not found" — nothing is filled in from general knowledge.
+
+Invoked by .github/workflows/briefing.yml with BRIEF_SLUG and BRIEF_URL.
+Writes data/briefings/<slug>/<id>.json   (id = first 16 hex of sha1(url)).
+"""
+from __future__ import annotations
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+
+import requests
+
+from rank import read_resume, GEMINI_URL, DEFAULT_MODEL
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WEIGHTS = {"must": 0.5, "ats": 0.3, "level": 0.2}
+
+SECTIONS = [
+    ("voices", "EMPLOYEE VOICES"),
+    ("salary", "SALARY"),
+    ("issues", "ISSUES EMPLOYEES REPORT"),
+    ("questions", "INTERVIEW QUESTIONS REPORTED"),
+    ("selected", "WHAT GETS CANDIDATES SELECTED"),
+    ("rejected", "WHAT GETS CANDIDATES REJECTED"),
+    ("before", "BEFORE YOU APPLY"),
+]
+NOT_FOUND = "Not found"
+
+
+def job_id(url: str) -> str:
+    return hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
+
+
+def situation(profile: dict) -> str:
+    home = profile.get("home_country") or "United Arab Emirates"
+    rights = [c for c in (profile.get("work_rights") or [home]) if c]
+    s = f"Lives in {home}. Has the legal right to work only in: {', '.join(rights)}."
+    if profile.get("job_type"):
+        s += f" Looking for {profile['job_type']} roles."
+    return s
+
+
+# ---------------------------------------------------------------- A. fit
+
+def fit_prompt(resume: str, job: dict, sit: str) -> str:
+    return (
+        "You are screening ONE candidate against ONE job posting. Work only from the two texts "
+        "below. Do not assume anything that is not written in them.\n\n"
+        f"CANDIDATE SITUATION: {sit}\n\nRESUME:\n{resume[:7000]}\n\n"
+        f"JOB: {job.get('title')} at {job.get('company')} ({job.get('location')})\n"
+        f"POSTING:\n{(job.get('description') or '')[:3000]}\n\n"
+        "Return ONE JSON object with exactly these keys:\n"
+        '"requirements": every distinct requirement the posting states (maximum 14). Each item:\n'
+        '   {"requirement": a short phrase copied or closely paraphrased from the posting,\n'
+        '    "type": "must" if the posting states it as required or it is a core duty, else "nice",\n'
+        '    "status": "met", "partly" or "not",\n'
+        '    "evidence": the exact resume wording that proves it, or "" if there is none,\n'
+        '    "blocking": true only if status is "not" AND the posting presents it as mandatory '
+        "(minimum years, degree, licence, language, nationality, location), else false}\n"
+        '"add": up to 5 changes to the resume or application for THIS job. Each must name the '
+        "requirement or keyword from the posting it addresses, and must be true of the candidate "
+        "according to the resume. If a gap is real and cannot be fixed by wording, say that.\n"
+        '"summary": one sentence that states the counts (how many requirements met, partly, not).\n'
+        "Return ONLY the JSON object."
+    )
+
+
+def run_fit(api_key: str, resume: str, job: dict, sit: str) -> dict:
+    if not (job.get("description") or "").strip():
+        return {"available": False, "reason": "The job board gave no description for this posting, "
+                                              "so its requirements cannot be checked."}
+    raw = _call_gemini_obj(api_key, fit_prompt(resume, job, sit))
+    reqs = []
+    for r in raw.get("requirements") or []:
+        if not isinstance(r, dict) or not r.get("requirement"):
+            continue
+        status = str(r.get("status") or "not").lower()
+        reqs.append({
+            "requirement": str(r["requirement"])[:200],
+            "type": "must" if str(r.get("type") or "must").lower() == "must" else "nice",
+            "status": status if status in ("met", "partly", "not") else "not",
+            "evidence": str(r.get("evidence") or "")[:240],
+            "blocking": bool(r.get("blocking")) and status == "not",
+        })
+    return {"available": True, "requirements": reqs[:14],
+            "add": [str(a)[:300] for a in (raw.get("add") or [])][:5],
+            "summary": str(raw.get("summary") or "")[:300]}
+
+
+def _call_gemini_obj(api_key: str, prompt: str) -> dict:
+    """JSON-mode call that returns an object (rank._call_gemini expects an array)."""
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.1, "response_mime_type": "application/json"}}
+    last = None
+    for attempt in range(4):
+        r = requests.post(GEMINI_URL.format(model=DEFAULT_MODEL), params={"key": api_key},
+                          json=body, timeout=120)
+        if r.status_code in (429, 500, 503):
+            last = f"HTTP {r.status_code}"
+            time.sleep(20 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        m = re.search(r"\{.*\}", text, re.S)
+        return json.loads(m.group(0) if m else text)
+    raise RuntimeError(f"Gemini unavailable after retries ({last})")
+
+
+def screening(fit: dict, job: dict) -> dict:
+    """The estimate is arithmetic on counted facts. Nothing here is the model's opinion."""
+    if not fit.get("available"):
+        return {"available": False, "reason": fit.get("reason", "")}
+    musts = [r for r in fit["requirements"] if r["type"] == "must"] or fit["requirements"]
+    if not musts:
+        return {"available": False, "reason": "The posting lists no checkable requirements."}
+    met = sum(r["status"] == "met" for r in musts)
+    partly = sum(r["status"] == "partly" for r in musts)
+    not_met = sum(r["status"] == "not" for r in musts)
+    must_pct = 100 * (met + 0.5 * partly) / len(musts)
+    parts = [{"label": "Required items met", "detail": f"{met} met, {partly} partly, {not_met} not, of {len(musts)}",
+              "value": round(must_pct), "weight": WEIGHTS["must"]}]
+    if isinstance(job.get("ats"), (int, float)):
+        parts.append({"label": "ATS keyword match", "detail": "share of the posting's scan terms found in the resume",
+                      "value": int(job["ats"]), "weight": WEIGHTS["ats"]})
+    if isinstance(job.get("level"), (int, float)):
+        parts.append({"label": "Seniority match", "detail": "level asked for vs level shown in the resume",
+                      "value": int(job["level"]), "weight": WEIGHTS["level"]})
+    total_w = sum(p["weight"] for p in parts)
+    for p in parts:
+        p["weight"] = round(p["weight"] / total_w, 2)          # renormalise if a part is missing
+    score = round(sum(p["value"] * p["weight"] for p in parts))
+    return {"available": True, "score": score, "parts": parts,
+            "formula": " + ".join(f"{p['value']} x {p['weight']}" for p in parts) + f" = {score}",
+            "blocking": [r["requirement"] for r in musts if r["blocking"]]}
+
+
+# ---------------------------------------------------------------- B. research
+
+def research_prompt(job: dict) -> str:
+    company, title, loc = job.get("company") or "", job.get("title") or "", job.get("location") or ""
+    heads = "\n".join(f"{h}" for _, h in SECTIONS)
+    return (
+        f'Research the employer "{company}" ({loc}) for a candidate considering the role "{title}". '
+        "Use Google Search. Look for what employees and candidates have written about THIS company on "
+        "review sites and forums (Glassdoor, Indeed company reviews, AmbitionBox, Blind, Reddit, "
+        "Comparably, Levels.fyi, GulfTalent, Bayt, LinkedIn) and for recent news about it.\n\n"
+        "Write these sections in this order. Start each with its heading on its own line, in capitals, "
+        f"exactly as written here:\n{heads}\n\n"
+        "What each section must contain:\n"
+        "EMPLOYEE VOICES: one paragraph on what current and former employees say about culture, "
+        "management, workload and growth; say how many sources and how recent.\n"
+        "SALARY: the pay reported for this role or the closest role at this company and location, "
+        "with currency and period.\n"
+        "ISSUES EMPLOYEES REPORT: up to 4 recurring complaints, each with how often it appears.\n"
+        "INTERVIEW QUESTIONS REPORTED: up to 6 actual questions or tasks that candidates say they were "
+        "given at this company, with the interview stage where stated.\n"
+        "WHAT GETS CANDIDATES SELECTED: what candidates, employees or interviewers of this company "
+        "say the company looked for, or what successful candidates did.\n"
+        "WHAT GETS CANDIDATES REJECTED: the rejection reasons reported for this company.\n"
+        "BEFORE YOU APPLY: company size and stage, recent news, visa or sponsorship practice, and "
+        "the length and steps of the hiring process.\n\n"
+        "STRICT RULES:\n"
+        "- Every statement must come from a search result about this specific company. End each "
+        "bullet or sentence group with the source site in square brackets, e.g. [Glassdoor].\n"
+        f'- If you cannot find company-specific information for a section, write exactly "{NOT_FOUND}" '
+        "under its heading. Never substitute generic advice, typical interview questions, industry "
+        "averages or information about other companies. Never estimate.\n"
+        "- Paraphrase; do not quote at length; do not name individual employees.\n"
+        "- Mark anything older than two years as dated.\n"
+        "- Plain text. Bullets start with '- '. No tables. Maximum 450 words."
+    )
+
+
+def run_research(api_key: str, job: dict) -> dict:
+    empty = {k: NOT_FOUND for k, _ in SECTIONS}
+    if not (job.get("company") or "").strip():
+        return {"grounded": False, "sections": empty, "sources": [], "queries": [],
+                "note": "The posting does not name the company."}
+    body = {"contents": [{"parts": [{"text": research_prompt(job)}]}],
+            "tools": [{"google_search": {}}],
+            "generationConfig": {"temperature": 0.2}}
+    resp, last = None, ""
+    for attempt in range(3):
+        r = requests.post(GEMINI_URL.format(model=DEFAULT_MODEL), params={"key": api_key},
+                          json=body, timeout=180)
+        if r.status_code in (429, 500, 503):
+            last = f"HTTP {r.status_code}"
+            time.sleep(25 * (attempt + 1))
+            continue
+        if r.status_code >= 400:
+            last = f"HTTP {r.status_code}: {r.text[:200]}"
+            break
+        resp = r.json()
+        break
+    if resp is None:
+        return {"grounded": False, "sections": empty, "sources": [], "queries": [],
+                "note": f"Web research could not be run for this briefing ({last})."}
+
+    cand = (resp.get("candidates") or [{}])[0]
+    text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []))
+    meta = cand.get("groundingMetadata") or {}
+    sources, seen = [], set()
+    for ch in meta.get("groundingChunks") or []:
+        web = ch.get("web") or {}
+        if web.get("uri") and web["uri"] not in seen:
+            seen.add(web["uri"])
+            sources.append({"title": web.get("title") or "source", "uri": web["uri"]})
+    queries = [q for q in (meta.get("webSearchQueries") or []) if q]
+
+    # The guarantee: no real search sources -> no research text is shown at all.
+    if not sources:
+        return {"grounded": False, "sections": empty, "sources": [], "queries": queries,
+                "note": "No public sources about this company were retrieved, so nothing is shown "
+                        "rather than guessing."}
+    return {"grounded": True, "sections": split_sections(text), "sources": sources[:20],
+            "queries": queries[:8], "note": ""}
+
+
+def split_sections(text: str) -> dict:
+    marks = []
+    for key, head in SECTIONS:
+        m = re.search(r"^[#*\s]*" + re.escape(head) + r"[*:\s]*$", text, re.I | re.M)
+        if m:
+            marks.append((m.start(), m.end(), key))
+    marks.sort()
+    out = {k: NOT_FOUND for k, _ in SECTIONS}
+    for i, (start, end, key) in enumerate(marks):
+        stop = marks[i + 1][0] if i + 1 < len(marks) else len(text)
+        body = text[end:stop].strip().strip("*").strip()
+        out[key] = body[:1800] if body else NOT_FOUND
+    return out
+
+
+# ---------------------------------------------------------------- main
+
+def main():
+    slug = os.environ.get("BRIEF_SLUG", "").strip()
+    url = os.environ.get("BRIEF_URL", "").strip()
+    if not re.fullmatch(r"[a-z0-9-]{1,60}", slug) or not url.startswith("http"):
+        sys.exit("BRIEF_SLUG and BRIEF_URL are required")
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    profile = json.load(open(os.path.join(ROOT, "profiles", f"{slug}.json"), encoding="utf-8"))
+    results = json.load(open(os.path.join(ROOT, "data", "results", f"{slug}.json"), encoding="utf-8"))
+    job = next((j for j in results.get("jobs_newest_first", []) if j.get("url") == url), None)
+    if job is None:
+        sys.exit("That job is no longer in this profile's results")
+
+    out_dir = os.path.join(ROOT, "data", "briefings", slug)
+    os.makedirs(out_dir, exist_ok=True)
+    out = {"id": job_id(url), "url": url, "slug": slug, "title": job.get("title"),
+           "company": job.get("company"), "location": job.get("location"),
+           "generated_at": datetime.now(timezone.utc).isoformat(), "model": DEFAULT_MODEL}
+
+    if not api_key:
+        out["error"] = "The Gemini key is not available to the worker."
+    else:
+        resume_file = profile.get("resume")
+        resume = read_resume(os.path.join(ROOT, "resumes", resume_file)) if resume_file else ""
+        if not resume:
+            fit = {"available": False, "reason": "This profile has no readable resume."}
+        else:
+            try:
+                fit = run_fit(api_key, resume, job, situation(profile))
+            except Exception as e:
+                fit = {"available": False, "reason": f"The fit check could not be completed ({str(e)[:120]})."}
+        out["fit"] = fit
+        out["screening"] = screening(fit, job)
+        time.sleep(4)
+        try:
+            out["research"] = run_research(api_key, job)
+        except Exception as e:
+            out["research"] = {"grounded": False, "sections": {k: NOT_FOUND for k, _ in SECTIONS},
+                               "sources": [], "queries": [],
+                               "note": f"Web research could not be run ({str(e)[:120]})."}
+        print(f"fit: {'ok' if fit.get('available') else fit.get('reason')} | screening: "
+              f"{out['screening'].get('score')} | research grounded: {out['research']['grounded']} "
+              f"({len(out['research']['sources'])} sources) {out['research'].get('note', '')}")
+
+    path = os.path.join(out_dir, f"{out['id']}.json")
+    json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print("wrote", path)
+
+
+if __name__ == "__main__":
+    main()

@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Icon } from "./icons";
+import Briefing from "./briefing";
 
 type Job = {
   title: string; company: string; location: string; date_posted: string;
@@ -101,6 +102,7 @@ export default function Dashboard() {
   const [state, setState] = useState<"loading" | "ready" | "error">("loading");
   const [updated, setUpdated] = useState("");
   const [active, setActive] = useState("");
+  const [briefJob, setBriefJob] = useState<{ title: string; company: string; url: string } | null>(null);
   const [regions, setRegions] = useState<Region[]>(["uae", "remote"]);
   const [days, setDays] = useState(30);
   const [sort, setSort] = useState("fit");
@@ -369,6 +371,9 @@ export default function Dashboard() {
                     <span className="tags">
                       {j.email && <a className="tag" href={`mailto:${j.email}`}><Icon name="mail" />{j.email}</a>}
                     </span>
+                    <button type="button" className="btn ghost brief-btn" onClick={() => setBriefJob({ title: j.title, company: j.company, url: j.url })}>
+                      <Icon name="brief" />Company briefing
+                    </button>
                     <a className="btn primary" href={j.url} target="_blank" rel="noopener noreferrer">
                       View job<Icon name="external" /><span className="sr-only"> (opens in a new tab)</span>
                     </a>
@@ -405,6 +410,7 @@ export default function Dashboard() {
           )}
         </main>
       </div>
+      {briefJob && <Briefing key={briefJob.url} slug={active} job={briefJob} onClose={() => setBriefJob(null)} />}
     </>
   );
 }

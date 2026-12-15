@@ -1,0 +1,47 @@
+name: Job briefing
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Profile slug
+        required: true
+      url:
+        description: Job posting URL
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests pypdf python-docx
+
+      - name: Build briefing
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-flash-lite-latest
+          BRIEF_SLUG: ${{ inputs.slug }}
+          BRIEF_URL: ${{ inputs.url }}
+        run: python worker/briefing.py
+
+      - name: Commit briefing
+        run: |
+          git config user.name  "job-scrapper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/briefings
+          git commit -m "Add job briefing" || { echo "no changes"; exit 0; }
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            echo "push race, retry $i"; sleep 4
+          done
+          echo "could not push after retries"; exit 1
