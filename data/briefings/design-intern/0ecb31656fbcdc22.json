@@ -1,0 +1,67 @@
+{
+  "id": "0ecb31656fbcdc22",
+  "url": "https://www.linkedin.com/jobs/view/4418828634",
+  "slug": "design-intern",
+  "title": "Internship Programme 2027: Product Designer",
+  "company": "Revolut",
+  "location": "United Arab Emirates",
+  "generated_at": "2026-12-15T09:04:16.133013+00:00",
+  "model": "gemini-flash-lite-latest",
+  "fit": {
+    "available": false,
+    "reason": "The job board gave no description for this posting, so its requirements cannot be checked."
+  },
+  "screening": {
+    "available": false,
+    "reason": "The job board gave no description for this posting, so its requirements cannot be checked."
+  },
+  "research": {
+    "grounded": true,
+    "mode": "excerpts",
+    "sections": {
+      "voices": "Based on reviews from sources including Glassdoor, Indeed, AmbitionBox, and Blind from 2025 and 2026, employee opinions on culture and management are mixed. Some sources report that 81% to 84% of employees would recommend working there, with ratings for work-life balance between 3.8 and 4.0 out of 5, culture and values between 4.1 and 4.2 out of 5, and career opportunities between 4.3 and 4.4 out of 5 [2]. Conversely, other employee reviews describe a toxic, non-existent or awful work culture with poor management from department heads, a 2.4 out of 5 work culture rating from 61 employees on AmbitionBox, and a \"hire and fire\" environment where past achievements are wiped clean every quarter [2][3][4].",
+      "salary": "- Between $5,000 USD per year ($416 USD per month) and $15,000 USD per year ($1,250 USD per month) for an Internship Programme 2027: Product Designer in United Arab Emirates [1].",
+      "issues": "- A toxic or non-existent work culture, appearing in multiple reviews [2].\n- Poor management by department heads with limited tenure, appearing in multiple reviews [2].\n- A \"hire and fire\" culture with massive turnover in senior and head-level positions, appearing in reviews dated October 20, 2026 [2].\n- Past achievements being wiped clean every single quarter, appearing in reviews dated October 20, 2026 [2].",
+      "questions": "Not found",
+      "selected": "Not found",
+      "rejected": "Not found",
+      "before": "Not found"
+    },
+    "sources": [
+      {
+        "title": "[1] Internship Programme 2027: Product Designer Salary at Revolut",
+        "uri": "https://zerotaxjobs.com/salaries/companies/revolut/internship-programme-2027-product-designer-5y5qmryf",
+        "excerpt": "An internship programme 2027: product designer in United Arab Emirates, United Arab Emirates earns between $5,000 USD per year ($416 USD per month) and $15,000 USD per year($1,250 USD per month).",
+        "firsthand": false
+      },
+      {
+        "title": "[2] Working at Revolut: Employee Reviews | Indeed.comRevolut Reviews (6,880): Pros & Cons of Working At RevolutWor",
+        "uri": "https://www.indeed.com/cmp/Revolut/reviews",
+        "excerpt": "Jul 31, 2025 · Reviews from Revolut employees about Revolut culture, salaries, benefits, work-life balance, management, job security, and more. 84% of Revolut employees would recommend working there to a friend based on Glassdoor reviews. Employees also rated Revolut 4.0 out of 5",
+        "firsthand": true
+      },
+      {
+        "title": "[3] Revolut Work Life Balance Reviews by 60+ Employees | AmbitionBoxRevolut Reviews - \"Awful culture, but can be o",
+        "uri": "https://www.ambitionbox.com/reviews/revolut-work-life-balance-reviews-902697",
+        "excerpt": "Sep 4, 2025 · Work culture at Revolut is rated 2.4 out of 5 by 61 employees on AmbitionBox, indicating a below-average environment. Work culture encompasses aspects like collaboration, support, and overall employee satisfaction. Oct 20, 2026 · The company has a \"hire and fire\" cu",
+        "firsthand": true
+      },
+      {
+        "title": "[4] Revolut Reviews - \"Awful culture, but can be ok for career ...",
+        "uri": "https://www.teamblind.com/company/Revolut/review/X90EEXU4-e",
+        "excerpt": "Oct 20, 2026 · The company has a \"hire and fire\" culture, with massive turnover across all senior and head-level positions. Past achievements are wiped clean every single quarter.",
+        "firsthand": true
+      }
+    ],
+    "queries": [
+      "\"Revolut\" interview questions Internship Programme 2027: Product Designer",
+      "\"Revolut\" interview experience glassdoor",
+      "\"Revolut\" employee reviews glassdoor ambitionbox indeed",
+      "\"Revolut\" Internship Programme 2027: Product Designer salary",
+      "\"Revolut\" interview rejected reddit",
+      "\"Revolut\" working there culture management reviews",
+      "\"Revolut\" company news hiring United Arab Emirates"
+    ],
+    "note": "Built from search-result excerpts of 4 pages (the numbers in brackets match the sources below). Statements without a source, figures not present in the source, and interview or culture points not taken from employee or candidate reports were removed automatically."
+  }
+}
