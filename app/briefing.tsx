@@ -159,6 +159,7 @@ export default function Briefing({ slug, job, onClose }: { slug: string; job: Jo
           {data && res && (
             <>
               {!res.grounded && <div className="notice"><Icon name="alert" /><span>{res.note || "No public sources were found for this company."}</span></div>}
+              {res.grounded && res.note && <p className="hint">{res.note}</p>}
               {RESEARCH.map(([key, label]) => (
                 <section className="brief-sec" key={key}>
                   <h3>{label}</h3>

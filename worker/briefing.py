@@ -216,9 +216,7 @@ def run_research(api_key: str, job: dict) -> dict:
         if resp is not None:
             break
     if resp is None:
-        return {"grounded": False, "sections": empty, "sources": [], "queries": [],
-                "note": f"Web research could not be run for this briefing ({last}). "
-                        "Nothing is shown rather than guessing."}
+        return search_fallback(api_key, job, empty, last)
 
     cand = (resp.get("candidates") or [{}])[0]
     text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []))
@@ -231,13 +229,123 @@ def run_research(api_key: str, job: dict) -> dict:
             sources.append({"title": web.get("title") or "source", "uri": web["uri"]})
     queries = [q for q in (meta.get("webSearchQueries") or []) if q]
 
-    # The guarantee: no real search sources -> no research text is shown at all.
     if not sources:
-        return {"grounded": False, "sections": empty, "sources": [], "queries": queries,
-                "note": "No public sources about this company were retrieved, so nothing is shown "
-                        "rather than guessing."}
+        return search_fallback(api_key, job, empty, "search returned no sources")
     return {"grounded": True, "sections": split_sections(text), "sources": sources[:20],
             "queries": queries[:8], "note": ""}
+
+
+# ---------------------------------------------------------------- B2. keyless search path
+# Used when Google Search grounding is not available on the key (free tier has no quota for it).
+# We run the searches ourselves, hand Gemini ONLY the retrieved excerpts, and keep a section
+# only if it cites one of them. Uncited text is discarded in code.
+
+SUFFIX_RE = re.compile(r"\b(llc|l\.l\.c|ltd|limited|inc|fz-?llc|fze|fzco|dmcc|pjsc|plc|gmbh|co|corp|"
+                       r"corporation|group|holding|holdings|technologies|technology)\b\.?", re.I)
+
+
+def core_name(company: str) -> str:
+    return re.sub(r"\s+", " ", SUFFIX_RE.sub(" ", company)).strip(" .,-").lower() or company.lower()
+
+
+def web_search(query: str, n: int = 6) -> list[dict]:
+    try:
+        from ddgs import DDGS
+    except ImportError:
+        from duckduckgo_search import DDGS
+    for attempt in range(2):
+        try:
+            return [{"title": r.get("title") or "", "uri": r.get("href") or "", "text": r.get("body") or ""}
+                    for r in DDGS().text(query, max_results=n)]
+        except Exception as e:
+            print(f"search failed ({query[:50]}): {str(e)[:120]}")
+            time.sleep(4)
+    return []
+
+
+def gemini_text(api_key: str, prompt: str) -> str:
+    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.1}}
+    last = ""
+    for attempt in range(4):
+        r = requests.post(GEMINI_URL.format(model=DEFAULT_MODEL), params={"key": api_key},
+                          json=body, timeout=120)
+        if r.status_code in (429, 500, 503):
+            last = f"HTTP {r.status_code}"
+            time.sleep(20 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        return "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+    raise RuntimeError(f"Gemini unavailable after retries ({last})")
+
+
+def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
+    company, title, loc = job.get("company") or "", job.get("title") or "", job.get("location") or ""
+    core = core_name(company)
+    role = re.sub(r"\(.*?\)|[-–|,].*$", "", title).strip() or title
+    queries = [
+        f'"{company}" interview questions {role}',
+        f'"{company}" interview experience glassdoor',
+        f'"{company}" employee reviews glassdoor ambitionbox indeed',
+        f'"{company}" {role} salary',
+        f'"{company}" interview rejected reddit',
+        f'"{company}" working there culture management reviews',
+        f'"{company}" company news hiring {loc.split(",")[0]}',
+    ]
+    found, seen = [], set()
+    for q in queries:
+        for r in web_search(q):
+            blob = f"{r['title']} {r['text']} {r['uri']}".lower()
+            if not r["uri"] or r["uri"] in seen or core not in blob or len(r["text"]) < 40:
+                continue                      # keep only results that are about this company
+            seen.add(r["uri"])
+            found.append(r)
+        time.sleep(1.5)
+    found = found[:28]
+    print(f"keyless search: {len(found)} company-specific results from {len(queries)} searches")
+    if not found:
+        return {"grounded": False, "sections": empty, "sources": [], "queries": queries,
+                "note": "Searches ran but returned nothing written about this company, so nothing is "
+                        "shown rather than guessing."}
+
+    listing = "\n".join(f"[{i + 1}] {r['uri']}\n{r['title']}\n{r['text'][:700]}\n" for i, r in enumerate(found))
+    prompt = (research_prompt(job).split("STRICT RULES:")[0]
+              .replace("Use Google Search. Look for", "Below are search-result excerpts. Use them for")
+              + "STRICT RULES:\n"
+              "- Use ONLY the numbered excerpts below. You have no other knowledge of this company. "
+              "Do not add anything that is not written in an excerpt.\n"
+              "- After every sentence or bullet put the number(s) of the excerpt it comes from in square "
+              "brackets, e.g. [3] or [2][7]. A statement with no number will be deleted.\n"
+              f"- Ignore excerpts about a different organisation with a similar name; the employer is "
+              f'"{company}" ({loc}).\n'
+              f'- If the excerpts do not cover a section, write exactly "{NOT_FOUND}" under its heading. '
+              "Never substitute generic advice, typical interview questions or industry averages.\n"
+              "- Give the year of a report where the excerpt shows it. Do not name individual employees.\n"
+              "- Plain text. Bullets start with '- '. No tables. Maximum 450 words.\n\n"
+              f"EXCERPTS:\n{listing}")
+    sections = split_sections(gemini_text(api_key, prompt))
+
+    used = set()
+    for key, body in sections.items():
+        kept = []
+        for line in body.splitlines():
+            nums = [int(n) for n in re.findall(r"\[(\d{1,2})\]", line) if 1 <= int(n) <= len(found)]
+            if nums:                                         # code-enforced: uncited lines are dropped
+                kept.append(line)
+                used.update(nums)
+        sections[key] = "\n".join(kept).strip() or NOT_FOUND
+    order = sorted(used)
+    renum = {old: new for new, old in enumerate(order, 1)}
+    for key in sections:
+        sections[key] = re.sub(r"\[(\d{1,2})\]",
+                               lambda m: f"[{renum[int(m.group(1))]}]" if int(m.group(1)) in renum else "",
+                               sections[key])
+    sources = [{"title": f"[{renum[o]}] {found[o - 1]['title'][:110]}", "uri": found[o - 1]["uri"]} for o in order]
+    if not sources:
+        return {"grounded": False, "sections": empty, "sources": [], "queries": queries,
+                "note": "The search results did not contain usable reports about this company."}
+    return {"grounded": True, "mode": "excerpts", "sections": sections, "sources": sources, "queries": queries,
+            "note": f"Built from search-result excerpts of {len(sources)} pages (the numbers in brackets match "
+                    "the sources below). Excerpts are short, so open a source before relying on a point."}
 
 
 def split_sections(text: str) -> dict:
