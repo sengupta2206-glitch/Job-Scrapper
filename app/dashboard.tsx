@@ -130,6 +130,20 @@ export default function Dashboard() {
     setSort(read("js.sort", "fit"));
     setMinFit(read("js.minFit", 0));
     load();
+    // A reopened or restored tab must not keep showing the list it loaded earlier.
+    let last = Date.now();
+    const refresh = () => {
+      if (document.visibilityState === "visible" && Date.now() - last > 15000) { last = Date.now(); load(); }
+    };
+    const onShow = (e: PageTransitionEvent) => { if (e.persisted) { last = Date.now(); load(); } };
+    document.addEventListener("visibilitychange", refresh);
+    window.addEventListener("focus", refresh);
+    window.addEventListener("pageshow", onShow);
+    return () => {
+      document.removeEventListener("visibilitychange", refresh);
+      window.removeEventListener("focus", refresh);
+      window.removeEventListener("pageshow", onShow);
+    };
   }, []);
 
   function toggleRegion(id: Region) {

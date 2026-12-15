@@ -2,6 +2,9 @@ import { NextResponse } from "next/server";
 import { isAuthed } from "../../../lib/auth";
 import { listDir, getFile, putFile, deleteFile } from "../../../lib/github";
 
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
 function slugify(name: string) {
   return (name || "profile").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "profile";
 }

@@ -2,6 +2,9 @@ import { NextResponse } from "next/server";
 import { isAuthed } from "../../../lib/auth";
 import { listDir, putFile, deleteFile, getFile } from "../../../lib/github";
 
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
 const MAX = 3;
 
 // GET ?slug= : list a profile's resumes. POST: upload (enforces max 3).

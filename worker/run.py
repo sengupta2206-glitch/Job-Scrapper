@@ -24,7 +24,7 @@ import os
 import re
 from datetime import datetime, timezone, date, timedelta
 
-from search_jobs import search, home_of, rights_of, _key
+from search_jobs import search, home_of, rights_of, _key, _excluded
 import rank
 from rank import read_resume, assess, nationals_phrase, ats_score, extract_keywords
 
@@ -150,6 +150,8 @@ def run_profile(path: str) -> dict:
         url = j.get("url")
         if not url or url in seen_url or url in rejected_urls or too_old(j):
             continue
+        if _excluded(j.get("title"), profile.get("exclusions")):
+            continue        # exclusions apply to earlier results too, not only new ones
         k = _key(j)
         if k in seen_key:
             continue
