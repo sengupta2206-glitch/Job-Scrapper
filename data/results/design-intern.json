@@ -1,7 +1,7 @@
 {
   "profile": "Design Intern",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\", \"India\"], [], \"internship\", \"design-intern/Sananda_Sengupta_Resume_ATS.pdf\"]",
-  "generated_at": "2026-12-15T08:03:37.223142+00:00",
+  "generated_at": "2026-12-15T08:31:56.320540+00:00",
   "query": {
     "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
     "home_country": "United Arab Emirates",
@@ -16,24 +16,75 @@
     "exclusions": [
       "senior",
       "lead",
-      "principal"
+      "principal",
+      "graphic designer",
+      "wordpress"
     ]
   },
-  "count": 45,
+  "count": 41,
   "resume": "Sananda_Sengupta_Resume_ATS.pdf",
   "resume_readable": true,
   "stats": {
-    "eligible": 36,
+    "eligible": 32,
     "unclear": 9,
     "pending": 0,
-    "filtered_out": 110,
+    "filtered_out": 128,
     "sources": {
-      "linkedin": 12,
-      "indeed": 29,
-      "bayt": 4
+      "linkedin": 13,
+      "indeed": 28
     }
   },
   "jobs_newest_first": [
+    {
+      "title": "Ui/Ux intern",
+      "company": "Xander Continental LLP",
+      "location": "India",
+      "job_type": "internship",
+      "date_posted": "2026-12-15",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4501444269",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "**UI/UX Designer Intern**\n\n**Company:**\nXander\n\n**Location:**\nRemote (Pan India)\n\n**Duration:**\n3 Months\n\n**Stipend:**\nUp to ₹10,000 (Performance-Based)\n\n**Internship Type:**\nPaid, Remote Internship\n\n**Eligibility:**\nStudents | Freshers | Graduates | Working Professionals | Career Switchers\n\n**About the Opportunity**\n\nInterested in UI/UX Design, user-centered problem solving, or crafting intuitive, visually engaging web and mobile experiences? Here's an opportunity to develop your skills!\n\nXander llp continental is inviting applications for its UI/UX Designer Internship Program, designed for individuals interested in gaining practical experience in user research, wireframing, interactive prototyping, visual interface design, and usability testing.\n\nWhether you're a college student, fresher, self-taught learner, working professional, or someone transitioning into Product Design, this opportunity is open to applicants across India.\n\nNo prior professional experience is required. Your empathy for users, visual sensibility, and willingness to learn matter.\n\n**What You'll Do**\n\n* Conduct basic user research, competitor audits, and user interviews to understand user needs and pain points.\n* Create user personas, user flows, sitemaps, and information architecture to map out seamless digital journeys.\n* Design low-fidelity wireframes and transform them into clean, high-fidelity UI mockups for web and mobile platforms.\n* Build interactive, clickable prototypes to demonstrate screen transitions, interactions, and edge cases.\n* Maintain visual consistency across typography, color palettes, spacing, and reusable design system components.\n* Run lightweight usability tests, gather user feedback, and iterate on designs to resolve friction points.\n* Prepare organized design specs and assets for smooth handoff to front-end and full-stack developers.\n* Collaborate remotely with product managers, developers, and stakeholders on assigned design tasks.\n\n**Who Can Apply?**\n\n* College students from any academic background.\n* Freshers and recent graduates interested in UI/UX Design and Product Design.\n* Working professionals looking to expand their user experience, wireframing, and visual design skills.\n* Career switchers exploring opportunities in UI/UX Design and Digital Product Experiences.\n* Self-taught designers and individuals interested in human-centered digital solutions.\n* Candidates with foundational design thinking, visual layout, or prototyping knowledge.\n* Applicants from all educational backgrounds are welcome. A specialized Design degree or previous agency experience is not mandatory.\n\n**Skills We're Looking For**\n\n* Basic understanding of UI/UX principles, visual hierarchy, typography, and color theory.\n* Familiarity with wireframing, user flows, and responsive layout concepts across mobile and web.\n* Interest in user research, usability testing, accessibility, and interactive design.\n* Strong user empathy, creative problem-solving, and sharp attention to",
+      "region_note": "",
+      "skills": 90,
+      "level": 100,
+      "domain": 95,
+      "fit": 94,
+      "why": "Great match for an interaction design student seeking an internship, and eligible as it is remote in India where the candidate holds work rights.",
+      "work_mode": "remote",
+      "country": "India",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Designer Intern",
+        "user research",
+        "competitor audits",
+        "user interviews",
+        "user personas",
+        "user flows",
+        "sitemaps",
+        "information architecture",
+        "wireframes",
+        "UI mockups",
+        "interactive, clickable prototypes",
+        "usability tests"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 42,
+      "ats_missing": [
+        "UI/UX Designer Intern",
+        "competitor audits",
+        "user personas",
+        "sitemaps",
+        "information architecture",
+        "UI mockups",
+        "interactive, clickable prototypes"
+      ]
+    },
     {
       "title": "Visual Design Intern",
       "company": "SPARK+ Academia",
@@ -486,55 +537,6 @@
       ]
     },
     {
-      "title": "Intern Graphic Designer",
-      "company": "RenB Digital",
-      "location": "Remote, India",
-      "job_type": "fulltime",
-      "date_posted": "2026-11-26",
-      "is_remote": true,
-      "url": "https://in.indeed.com/viewjob?jk=1e115cdd95338638",
-      "email": null,
-      "source": "indeed",
-      "salary": "INR 7000.0-10000.0",
-      "description": "**Job Description:**\n\nAt RenB Digital, we believe great design is built through creativity, curiosity, and continuous learning. As a Intern - Graphic Design, you’ll work closely with our design team and gain hands-on experience across real client projects in branding, digital marketing, and UI/UX.\n\nThis role is ideal for someone who is passionate about design, eager to learn, and ready to grow in a fast-paced agency environment.\n\n**What You’ll Do :**\n\n* Assist the design team in creating visuals for social media, websites, presentations, and marketing campaigns\n* Support the development of basic UI layouts, banners, and digital creatives\n* Participate in brainstorming sessions and contribute creative ideas\n* Research current design trends and help apply them to ongoing projects\n* Help organize and manage design files and digital assets\n* Make revisions and improvements based on feedback\n* Learn industry tools, workflows, and client communication processes\n\n**What We’re Looking For:**\n\n* Basic knowledge of Adobe Photoshop, Illustrator, or Figma\n* Understanding of design fundamentals (typography, color, layout, hierarchy)\n* A portfolio (academic/personal projects are welcome)\n* Willingness to learn and accept feedback\n* Strong attention to detail\n* Good communication skills\n* Familiarity with After Effects, Premiere Pro, InDesign, or UI/UX tools.\n\n**What You’ll Gain:**\n\n* Real-world agency experience\n* Exposure to live client projects\n* Structured feedback and mentorship\n* Portfolio-worthy work\n* Opportunity for a full-time role based on performance\n\nIf you're someone who’s hungry to learn, excited about digital design, and ready to build your career from the ground up — we’d love to hear from you.\n\nPay: ₹7,000.00 - ₹10,000.00 per month\n\nBenefits:\n\n* Work from home\n\nApplication Question(s):\n\n* Do you have Work experience in Social Media Post Design, Brochure Design, Photoshop, illustrator, Image editing ,Banner Design ,Packaging Design?\n* We are hiring only Graduates.",
-      "region_note": "",
-      "fit": 80,
-      "why": "Matches foundational graphic and UI skills for an internship and is remote in India where candidate is authorized.",
-      "skills": 75,
-      "level": 100,
-      "domain": 60,
-      "work_mode": "remote",
-      "country": "India",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "Intern - Graphic Design",
-        "Adobe Photoshop",
-        "Illustrator",
-        "Figma",
-        "UI/UX",
-        "branding",
-        "digital marketing",
-        "typography",
-        "color",
-        "layout",
-        "hierarchy"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 36,
-      "ats_missing": [
-        "Intern - Graphic Design",
-        "Adobe Photoshop",
-        "UI/UX",
-        "branding",
-        "digital marketing",
-        "typography",
-        "layout"
-      ]
-    },
-    {
       "title": "graphics design and video editing intern",
       "company": "EngineersCradle",
       "location": "Remote, India",
@@ -813,41 +815,6 @@
         "qualitative and quantitative data",
         "customer service",
         "strategic vision"
-      ]
-    },
-    {
-      "title": "Graphic Designer Executive/ Intern (Apply Via Link)",
-      "company": "Middlesex University Duba",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-11",
-      "is_remote": false,
-      "url": "https://www.bayt.com/en/uae/jobs/graphic-designer-executive-intern-apply-via-link-75645502/",
-      "email": null,
-      "source": "bayt",
-      "salary": null,
-      "description": "",
-      "region_note": "",
-      "skills": 70,
-      "level": 90,
-      "domain": 70,
-      "fit": 76,
-      "why": "Strong match for location (UAE), level (intern), and design background, though focused on graphic design rather than interaction design.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "Graphic Designer Executive",
-        "Intern"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 0,
-      "ats_missing": [
-        "Graphic Designer Executive",
-        "Intern"
       ]
     },
     {
@@ -1251,35 +1218,6 @@
       ]
     },
     {
-      "title": "Graphic Designer Intern (apply via link)",
-      "company": "Middlesex University Duba",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-11",
-      "is_remote": false,
-      "url": "https://www.bayt.com/en/uae/jobs/graphic-designer-intern-apply-via-link-75635227/",
-      "email": null,
-      "source": "bayt",
-      "salary": null,
-      "description": "",
-      "region_note": "",
-      "skills": 50,
-      "level": 90,
-      "domain": 60,
-      "fit": 64,
-      "why": "Matches location and internship level, but description is missing to fully evaluate graphic design skill overlap.",
-      "work_mode": "unknown",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [],
-      "status": "ok",
-      "note": "",
-      "ats": null,
-      "ats_missing": []
-    },
-    {
       "title": "Marketing Intern/ Trainee",
       "company": "TRELLEBORG",
       "location": "Dubai, DU, United Arab Emirates",
@@ -1563,41 +1501,6 @@
       ]
     },
     {
-      "title": "Graphic Designer & Animator (Hybrid)(Apply via link)",
-      "company": "Middlesex University Duba",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-11",
-      "is_remote": false,
-      "url": "https://www.bayt.com/en/uae/jobs/graphic-designer-animator-hybrid-apply-via-link-75633082/",
-      "email": null,
-      "source": "bayt",
-      "salary": null,
-      "description": "",
-      "region_note": "",
-      "skills": 60,
-      "level": 50,
-      "domain": 60,
-      "fit": 57,
-      "why": "Location matches UAE and candidate has visual design skills, but lacks professional animation and graphic design employment.",
-      "work_mode": "hybrid",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "Graphic Designer",
-        "Animator"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 0,
-      "ats_missing": [
-        "Graphic Designer",
-        "Animator"
-      ]
-    },
-    {
       "title": "Technology & Development",
       "company": "Celexa",
       "location": "TN, India",
@@ -1646,41 +1549,6 @@
         "JavaScript",
         "Database Concepts",
         "Software Development Basics"
-      ]
-    },
-    {
-      "title": "WordPress Front-End Developer Intern",
-      "company": "Middlesex University Duba",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-11",
-      "is_remote": false,
-      "url": "https://www.bayt.com/en/uae/jobs/wordpress-front-end-developer-intern-75634730/",
-      "email": null,
-      "source": "bayt",
-      "salary": null,
-      "description": "",
-      "region_note": "",
-      "skills": 30,
-      "level": 90,
-      "domain": 50,
-      "fit": 52,
-      "why": "Location and internship level match, but requires WordPress front-end development rather than UX/UI design.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "WordPress",
-        "Front-End Developer Intern"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 0,
-      "ats_missing": [
-        "WordPress",
-        "Front-End Developer Intern"
       ]
     },
     {
@@ -2942,6 +2810,150 @@
       "company": "Garmin",
       "location": "Olathe, KS, USA",
       "url": "https://www.linkedin.com/jobs/view/4491754026",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern (2027)",
+      "company": "GoFundMe",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502292069",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "STAGE - Product designer UI/UX, solutions data & IA – H/F",
+      "company": "Thales",
+      "location": "Vélizy-Villacoublay, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4492984574",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Intership - Junior Product Designer",
+      "company": "Lacoste",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4476574823",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Intern, Product Design",
+      "company": "Open Government Products",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4500236674",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer H/F - Stage",
+      "company": "Lease a Bike | France",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4499348357",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern (2027)",
+      "company": "Figma",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4466108984",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design, Intern (Summer 2027)",
+      "company": "DoorDash",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4463984844",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS）",
+      "company": "TikTok",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4351871758",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Experience Team – Associate Product Design Internships – Summer 2027",
+      "company": "ServiceNow",
+      "location": "San Diego, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4498178372",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern",
+      "company": "Innovaccer",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4496928144",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern (Summer 2027)",
+      "company": "Robinhood",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4494837167",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Product Design Intern",
+      "company": "Skydio",
+      "location": "San Mateo, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4488422952",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern",
+      "company": "Stripe",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4488102647",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern",
+      "company": "Tinder",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4486991660",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "STAGE DESIGNER PRODUIT F/H",
+      "company": "Groupe SEB",
+      "location": "Rumilly, Auvergne-Rhône-Alpes, France",
+      "url": "https://www.linkedin.com/jobs/view/4486148930",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Design Intern",
+      "company": "ThinkNovaa Pvt. Ltd.",
+      "location": "India",
+      "url": "https://www.linkedin.com/jobs/view/4501418480",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Design and Growth Intern",
+      "company": "Ancilar",
+      "location": "Indore, Madhya Pradesh, India",
+      "url": "https://www.linkedin.com/jobs/view/4500389625",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Social Media Marketing Intern",
+      "company": "SunsysTechsol Pvt. Ltd.",
+      "location": "India",
+      "url": "https://www.linkedin.com/jobs/view/4501261304",
       "source": "linkedin",
       "reason": "Unknown role outside United Arab Emirates"
     }

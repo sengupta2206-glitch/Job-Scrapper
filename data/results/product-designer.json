@@ -1,9 +1,9 @@
 {
   "profile": "Product Designer",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\"], [\"India\"], null, \"product-designer/Anindya_Sengupta_Resume_Telecom.pdf\"]",
-  "generated_at": "2026-12-15T08:05:22.057423+00:00",
+  "generated_at": "2026-12-15T08:33:09.589528+00:00",
   "query": {
-    "keywords": "product designer, interaction designer, UX designer",
+    "keywords": "Product Designer, UX Research, UX Design, UX/UI, UX-UI",
     "home_country": "United Arab Emirates",
     "work_rights": [
       "United Arab Emirates"
@@ -15,7 +15,7 @@
     "job_type": null,
     "freshness": "24h",
     "exclusions": [
-      "Graphic Designer"
+      "Graphic"
     ]
   },
   "count": 50,
@@ -25,7 +25,7 @@
     "eligible": 49,
     "unclear": 1,
     "pending": 0,
-    "filtered_out": 212,
+    "filtered_out": 225,
     "sources": {
       "linkedin": 28,
       "indeed": 13,
@@ -3739,6 +3739,110 @@
       "url": "https://himalayas.app/companies/azav-pilot/jobs/product-designer-ux-ui-m-w-d-teil-oder-vollzeit-remote?utm_source=api",
       "source": "himalayas",
       "reason": "Remote, but not open to candidates in United Arab Emirates (\"Germany\")"
+    },
+    {
+      "title": "Mechanical CAD Designer – 3D Printing & Prototyping",
+      "company": "HSA International General Trading",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=2e13204a9778dc8b",
+      "source": "indeed",
+      "reason": "Weak match for this resume (26% fit)"
+    },
+    {
+      "title": "Front End Engineer – React Native & React.js",
+      "company": "DICETEK LLC",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=b57f1d0ce9bffa03",
+      "source": "indeed",
+      "reason": "Weak match for this resume (44% fit)"
+    },
+    {
+      "title": "Designer (AI and Video)",
+      "company": "VentureOne",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501995283",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Vice President – Product Management",
+      "company": "ALDAR",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501262254",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "AI Developer & Cybersecurity Engineer",
+      "company": "SIDCO FOODS MEAT TRADING L.L.C",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=e2ba1462ab76dd16",
+      "source": "indeed",
+      "reason": "Weak match for this resume (36% fit)"
+    },
+    {
+      "title": "Website Designer - Wordpress",
+      "company": "Alex Renner Motors Garage L.L.C.",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=fbb57bd9809a2948",
+      "source": "indeed",
+      "reason": "Weak match for this resume (42% fit)"
+    },
+    {
+      "title": "Principal Interaction Designer",
+      "company": "Stryker",
+      "location": "Portage, MI, USA",
+      "url": "https://www.linkedin.com/jobs/view/4496666907",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead User Experience Designer",
+      "company": "Eaton",
+      "location": "Moon, PA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4483935572",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Lloyds Banking Group",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4501972289",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UI/UX Designer (Product Design)",
+      "company": "VividFront",
+      "location": "Cleveland, OH, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501999246",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer, AI",
+      "company": "MaintainX",
+      "location": "Raleigh, NC, USA",
+      "url": "https://www.linkedin.com/jobs/view/4468021585",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Chicago Public Media",
+      "location": "Chicago, IL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501281871",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Interaction Designer",
+      "company": "Sonova Group",
+      "location": "Stäfa, Zurich, Switzerland",
+      "url": "https://www.linkedin.com/jobs/view/4501963298",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
     }
   ]
 }
