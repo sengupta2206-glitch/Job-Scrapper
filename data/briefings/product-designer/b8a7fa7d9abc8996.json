@@ -1,0 +1,187 @@
+{
+  "id": "b8a7fa7d9abc8996",
+  "url": "https://ae.indeed.com/viewjob?jk=64f87bdf4b39ed8b",
+  "slug": "product-designer",
+  "title": "Senior Product Designer",
+  "company": "Tentwenty",
+  "location": "United Arab Emirates",
+  "generated_at": "2026-12-15T08:37:34.518284+00:00",
+  "model": "gemini-flash-lite-latest",
+  "fit": {
+    "available": true,
+    "requirements": [
+      {
+        "requirement": "Lead the design of digital products across web and mobile",
+        "type": "must",
+        "status": "met",
+        "evidence": "Product designer specialising in telecom, banking and fintech self-service products, with 15+ years across mobile technology",
+        "blocking": false
+      },
+      {
+        "requirement": "Translate business and user requirements into clear product experiences",
+        "type": "must",
+        "status": "met",
+        "evidence": "Complex, function-heavy products taken from discovery research through MVP to scaled release, with each release tied to a retention, upsell or cost-to-serve goal",
+        "blocking": false
+      },
+      {
+        "requirement": "Create user flows, wireframes, prototypes, and high-fidelity UI designs",
+        "type": "must",
+        "status": "met",
+        "evidence": "User research, user flows and end-to-end product functionality enhancement. // Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff",
+        "blocking": false
+      },
+      {
+        "requirement": "Think strategically about features, usability, and product direction",
+        "type": "must",
+        "status": "met",
+        "evidence": "Principal, User Experience... Product design and design delivery lead on client engagements, from discovery research to final designs",
+        "blocking": false
+      },
+      {
+        "requirement": "Collaborate closely with product managers, developers, and stakeholders",
+        "type": "must",
+        "status": "met",
+        "evidence": "Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff",
+        "blocking": false
+      },
+      {
+        "requirement": "Present and explain design decisions clearly to internal teams and clients",
+        "type": "must",
+        "status": "met",
+        "evidence": "Design delivery and pre-sales (a small share of the role): scoped, estimated and pitched design engagements with sales and delivery teams",
+        "blocking": false
+      },
+      {
+        "requirement": "Identify UX issues and propose smart, practical solutions",
+        "type": "must",
+        "status": "met",
+        "evidence": "Designed after-sales experiences for the du app... bill payments, account security, home services",
+        "blocking": false
+      },
+      {
+        "requirement": "Contribute to and evolve design systems and best practices",
+        "type": "must",
+        "status": "met",
+        "evidence": "Core team member on enterprise design systems for Lloyds Banking Group, BP, BT and PwC",
+        "blocking": false
+      },
+      {
+        "requirement": "Ensure a high level of craft, consistency, and attention to detail throughout the product",
+        "type": "must",
+        "status": "met",
+        "evidence": "Chose to return to hands-on product design in 2021 after leading design practices at Deloitte, Wipro and Virtusa",
+        "blocking": false
+      },
+      {
+        "requirement": "Support the team with design feedback, collaboration, and design leadership",
+        "type": "must",
+        "status": "met",
+        "evidence": "Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams",
+        "blocking": false
+      }
+    ],
+    "add": [
+      "{'adjustment': \"Highlight web design experience alongside mobile platforms to match the posting's requirement for digital products across web and mobile.\"}",
+      "{'adjustment': 'Explicitly mention wireframing alongside user flows and prototypes to align with specific wording in the UI/UX creation requirement.'}",
+      "{'adjustment': 'Emphasize stakeholder management and cross-functional collaboration within the du and Wipro experience sections.'}",
+      "{'adjustment': 'Feature Figma proficiency more prominently in the summary section to address the specific tool requirement.'}"
+    ],
+    "summary": "Out of 10 requirements evaluated, 10 are met, 0 are partly met, and 0 are not met."
+  },
+  "screening": {
+    "available": true,
+    "score": 93,
+    "parts": [
+      {
+        "label": "Required items met",
+        "detail": "10 met, 0 partly, 0 not, of 10",
+        "value": 100,
+        "weight": 0.5
+      },
+      {
+        "label": "ATS keyword match",
+        "detail": "share of the posting's scan terms found in the resume",
+        "value": 80,
+        "weight": 0.3
+      },
+      {
+        "label": "Seniority match",
+        "detail": "level asked for vs level shown in the resume",
+        "value": 95,
+        "weight": 0.2
+      }
+    ],
+    "formula": "100 x 0.5 + 80 x 0.3 + 95 x 0.2 = 93",
+    "blocking": []
+  },
+  "research": {
+    "grounded": true,
+    "mode": "excerpts",
+    "sections": {
+      "voices": "Current and former employees give mixed reviews about Tentwenty, with an overall company rating of 3.5 out of 5 stars based on 26 reviews on Glassdoor, while another platform places it lower at 2.6 out of 5 stars based on 7 reviews [3][4]. Employees report opportunities for continuous learning, a chance to try new things if they convince management, and an environment where management values smart and hard work [10]. Conversely, others highlight issues with unpredictable management styles, micromanagement, unrealistic deadlines, and pressure [9][11]. Approximately 68% of employees would recommend working there to a friend [3].",
+      "salary": "From employer-provided job listings, the salary for a Senior Product Designer in Dubai is AED 15,000 per month [5][6][7].",
+      "issues": "- Micromanagement and unnecessary processes [11].\n- Too much pressure, high expectations, and unrealistic deadlines set by management [11].\n- An unpredictable management style that is not always clear, affecting morale [9].\n- Below-average employee experience regarding work culture, benefits, and career growth opportunities on certain review platforms [4].",
+      "questions": "Not found",
+      "selected": "Not found",
+      "rejected": "Candidates can be rejected after multiple interview rounds and positive feedback (even from the CEO) if another applicant has slightly more experience [8].",
+      "before": "Tentwenty is a digital agency [1] that builds apps and websites for clients across the Middle East, including flagship government clients [1][2]. Recent job postings for Dubai list the Senior Product Designer role as an employer-provided salary position requiring close collaboration with product managers [5][6][7]. The hiring process can involve multiple interview rounds (such as four rounds) [8]. Sponsorship and visa practices, exact company size, and specific step-by-step hiring details are not detailed in the excerpts."
+    },
+    "sources": [
+      {
+        "title": "[1] Senior Product Designer | Careers | Tentwenty Digital Agency ...",
+        "uri": "https://tentwenty.com/careers/senior-product-designer"
+      },
+      {
+        "title": "[2] Join Our Creative Digital Team | Careers | Tentwenty Digital ...",
+        "uri": "https://tentwenty.com/careers"
+      },
+      {
+        "title": "[3] Working at Tentwenty* | GlassdoorTentwenty* Reviews (26): Pros & Cons of Working At Tentwenty*Tentwenty* Sr Ru",
+        "uri": "https://www.glassdoor.com/Overview/Working-at-Tentwenty-EI_IE1628204.11,20.htm"
+      },
+      {
+        "title": "[4] Tentwenty* Reviews - GlassdoorTentwenty* Reviews: What Is It Like to Work At Tentwenty ...Life at TenTwenty: C",
+        "uri": "https://www.glassdoor.co.in/Reviews/Tentwenty-Reviews-E1628204.htm"
+      },
+      {
+        "title": "[5] 160 lead product designer Jobs in Dubai, October 2026 | Glassdoor",
+        "uri": "/go/v1/AZhxV-SMOouaayD8LAF5hqD4ViHHqOlI_rhBC9LJgbNOmZHPU5NNJTHLos7x3_Vk3rMimbNyaGLsxjXYveH4ELRHBvar527E0Ycg7ckqcuFC1V8wtPY_N_0AXCBMbVe5jPlXc7ZpY5rVAYHaMPnFWpO_YMGAB1Uyseca-KiicABTEqgzXijSRMPGwlAnDZo46ySHmKfmD1-IV7yNpumCQpI_s4m0zY-Jt1MRq-uUQrMCuKZ6ccxqpUXoj734otupB5GvWNsTNTIjWwBlpdxNyasD"
+      },
+      {
+        "title": "[6] 49 ui ux designer Jobs in Dubai, December 2026 | Glassdoor",
+        "uri": "/go/v1/AZhxV-SMOouaayD8LAF5hqD4ViHHqOlI_rhBC9LJgsbb2qJM4dXh6xZaeVGVhuP7SvqIb4OApyulcs34BJPzsD_KuEMfDHxmRzaqvlm3IlPKGsCMZ1A-BtLVoLlMM-88J3NPsmoL5_5maKM6ocHPlPWWKBDp9N0EdKe61Umo0Y-ANHKlLsnva8xSltmrcYoy-XBubHKfAioIfnmVxaz7TRD0TF8nQNvWEwm8UQvmCz9hiPHEYrcehFGMTvtEBzENpPzMZtAnGTNKHgs"
+      },
+      {
+        "title": "[7] 54 ui designer Jobs in Dubai, December 2026 | Glassdoor",
+        "uri": "/go/v1/AZhxV-SMOouaayD8LAF5hqD4ViHHqOlI_rhBC9LJhG5-k-YL2ZhuJPsYdx6wPKAK6j5CICvamPRLiXk2q4JOnmK5uomUXBeLT1b77hEgG9xFlF5IMrZMtGPTncvutZKrXu_Ow92qtAcJ9zkcuO3eIhRr8scBw8jdUM3WNb4kN1fKvKhLKaZfezEIkaxCOuL5OJ3eJjaL1ryXgFP1AM2TClRbDoRARNZ6PMOHwMppYtWzFzbkRRwIjmAsrGkLR3Ww2vBCsKq6RwM"
+      },
+      {
+        "title": "[8] Help! My son has this Sperry Remington tentwenty ... - RedditFour interviews, CEO praise, then rejection: Vira",
+        "uri": "https://www.reddit.com/r/TypewriterRepair/comments/q89v3f/help_my_son_has_this_sperry_remington_tentwenty/"
+      },
+      {
+        "title": "[9] Tentwenty* - Poor mangement | Glassdoor",
+        "uri": "/go/v1/Ad3lMbR7alMHayD8LAGOvQR2Qasrw5Wo3GXWmwM4gnqHKP043xHbvwJqgZvQgWyvxkievVne5lGHSK9i-_EdDj-cBC7bVReSX4bEzQC4dfSrTXAhU5NtP3iuNMrk4KYOMdQGpyJ24vlczUgO8BCmZTp-ONuYnXw3MK244bB3VMLQQhZ0gJaBHyXdGPmTc2q-mkP5jGc4KQd4wxtVcF1OPRErEExMK6TIyJSRU5kDzUMqFD6FPDWEAb5hm5LU1cr9p0MG0kcuAw"
+      },
+      {
+        "title": "[10] Tentwenty* Reviews in Dubai | Glassdoor",
+        "uri": "/go/v1/Ad3lMbR7alMHayD8LAGOvQR2Qasrw5Wo3GXWmwM4hELlHuOgeybHyPs2cnmqpFPWVoThhVCiSZU867eYe-OeYu4J1Bsw_kIlgzG5gw4O9elq2DGTuBNTgaSTQaQEktgsQi3cENcRrWyKUEcF6NoLrmxZGfK1EbFq2hQC69UvT4yYIVq409FMai0K8eq5DVeP1h9dYgmmcpAsZb_bZ0cSk6JZbTLjjmRKXPiB62Z_y4XXDXRODyXs9uCS4EKaqmbB03WKlcaIe-zO5wnJ1qITCw"
+      },
+      {
+        "title": "[11] Tentwenty* Reviews in Islamabad | Glassdoor",
+        "uri": "/go/v1/Ad3lMbR7alMHayD8LAGOvQR2Qasrw5Wo3GXWmwM4hiiuwJvX1_bY-UOP_ODvmkfgAv9lpvwE-DjPZwFhSUCN-0qEyBSSIFMmU2w8hbJAjaRxt6ISeLhCPIh6LzibdIFVPVJs75ibp4awkt8KhccOBp9zOVF79wAmdPp4OobBfeYfLnmOL4meri-bDH2M5Vq6ZSMW1zZSXU2YEzSFXNYHs2jzRktAgMRgMz617lIPrKaiBOmnUniKuzxeprCYDsjv5liybB8NoYwK-SaETuIdXa9Kp6GsicsL"
+      }
+    ],
+    "queries": [
+      "\"Tentwenty\" interview questions Senior Product Designer",
+      "\"Tentwenty\" interview experience glassdoor",
+      "\"Tentwenty\" employee reviews glassdoor ambitionbox indeed",
+      "\"Tentwenty\" Senior Product Designer salary",
+      "\"Tentwenty\" interview rejected reddit",
+      "\"Tentwenty\" working there culture management reviews",
+      "\"Tentwenty\" company news hiring United Arab Emirates"
+    ],
+    "note": "Built from search-result excerpts of 11 pages (the numbers in brackets match the sources below). Excerpts are short, so open a source before relying on a point."
+  }
+}
