@@ -5,7 +5,7 @@
   "title": "Senior Product Designer",
   "company": "Tentwenty",
   "location": "United Arab Emirates",
-  "generated_at": "2026-12-15T08:40:30.930497+00:00",
+  "generated_at": "2026-12-15T08:44:24.755108+00:00",
   "model": "gemini-flash-lite-latest",
   "fit": {
     "available": true,
@@ -14,42 +14,42 @@
         "requirement": "Lead the design of digital products across web and mobile",
         "type": "must",
         "status": "met",
-        "evidence": "Product designer specialising in telecom, banking and fintech self-service products, with 15+ years across mobile technology",
+        "evidence": "Product designer specialising in telecom, banking and fintech self-service products, with 15+ years across mobile technology...",
         "blocking": false
       },
       {
         "requirement": "Translate business and user requirements into clear product experiences",
         "type": "must",
         "status": "met",
-        "evidence": "Complex, function-heavy products taken from discovery research through MVP to scaled release, with each release tied to a retention, upsell or cost-to-serve goal",
+        "evidence": "Complex, function-heavy products taken from discovery research through MVP to scaled release, with each release tied to a retention, upsell or cost-to-serve goal.",
         "blocking": false
       },
       {
         "requirement": "Create user flows, wireframes, prototypes, and high-fidelity UI designs",
         "type": "must",
         "status": "met",
-        "evidence": "User research, user flows and end-to-end product functionality enhancement. // Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff.",
+        "evidence": "User research, user flows and end-to-end product functionality enhancement.",
         "blocking": false
       },
       {
         "requirement": "Think strategically about features, usability, and product direction",
         "type": "must",
         "status": "met",
-        "evidence": "Principal, User Experience 2018 – 2021... Responsible for designing after-sales digital product journeys for the du app and du Kiosk, from MVP to scaled release",
+        "evidence": "Chose to return to hands-on product design in 2021 after leading design practices at Deloitte, Wipro and Virtusa.",
         "blocking": false
       },
       {
         "requirement": "Collaborate closely with product managers, developers, and stakeholders",
         "type": "must",
         "status": "met",
-        "evidence": "Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff",
+        "evidence": "Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff.",
         "blocking": false
       },
       {
         "requirement": "Present and explain design decisions clearly to internal teams and clients",
         "type": "must",
         "status": "met",
-        "evidence": "Design delivery and pre-sales (a small share of the role): scoped, estimated and pitched design engagements with sales and delivery teams",
+        "evidence": "Scoped, estimated and pitched design engagements with sales and delivery teams.",
         "blocking": false
       },
       {
@@ -70,22 +70,22 @@
         "requirement": "Ensure a high level of craft, consistency, and attention to detail throughout the product",
         "type": "must",
         "status": "met",
-        "evidence": "Chose to return to hands-on product design in 2021 after leading design practices at Deloitte, Wipro and Virtusa",
+        "evidence": "Designed after-sales experiences for the du app used by 8M+ customers across the UAE...",
         "blocking": false
       },
       {
         "requirement": "Support the team with design feedback, collaboration, and design leadership",
         "type": "must",
         "status": "met",
-        "evidence": "Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams",
+        "evidence": "Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams.",
         "blocking": false
       }
     ],
     "add": [
-      "Highlight specific web platform design examples alongside mobile experience to fully address web and mobile product design requirements.",
-      "Explicitly mention wireframing experience to complement the existing mentions of user flows, prototyping, and high-fidelity UI designs."
+      "Mention web design experience more explicitly to fully match the requirement to lead digital products across web and mobile.",
+      "Add explicit mention of wireframing and prototyping deliverables to align with the user flows, wireframes, prototypes, and high-fidelity UI designs requirement."
     ],
-    "summary": "Out of 10 requirements evaluated, 10 are met, 0 are partly met, and 0 are not met."
+    "summary": "The candidate meets 10 requirements, partly meets 0 requirements, and does not meet 0 requirements."
   },
   "screening": {
     "available": true,
@@ -117,44 +117,24 @@
     "grounded": true,
     "mode": "excerpts",
     "sections": {
-      "voices": "Current and former employee feedback on Glassdoor (comprising various source counts and ratings up to November 2024) indicates a rating of 3.5 out of 5 stars based on 26 reviews, with 60% recommending the company to a friend, alongside ratings of 2.9 for work-life balance, 3.2 for culture and values, and 4.0 for career opportunities [3]. Conversely, AmbitionBox shows a rating of 2.6 out of 5 stars based on 7 reviews, reflecting a below-average employee experience and poor satisfaction with work culture, benefits, and career growth [4].",
-      "salary": "Not found",
-      "issues": "- Poor satisfaction with the company's work culture (appearing across AmbitionBox reviews) [4].\n- Poor satisfaction with benefits (appearing across AmbitionBox reviews) [4].\n- Poor satisfaction with career growth opportunities (appearing across AmbitionBox reviews) [4].\n- Below average employee experience regarding overall satisfaction (appearing across AmbitionBox reviews) [4].",
-      "questions": "- Articulate both your creative process and your technical decision-making logic (core competencies look-up) [1].",
-      "selected": "Candidates should be confident turning complex requirements into clear, intuitive, and polished digital experiences [2]. Successful candidates need to balance business goals with user needs and play a key role in defining product direction and improving user journeys [2]. Candidates must also be prepared to articulate both their creative process and their technical decision-making logic [1].",
+      "voices": "Not found",
+      "salary": "- Tentwenty Senior Designer in Dubai: $0 [1]\n- Tentwenty Senior Designer in Dubai: [salary] [2]",
+      "issues": "Not found",
+      "questions": "Not found",
+      "selected": "Not found",
       "rejected": "Not found",
-      "before": "Tentwenty is a digital agency located in Dubai, UAE, offering web development, mobile apps, UI/UX design, ecommerce, SaaS solutions, and digital marketing services [6]. Recent company postings highlight hiring for senior roles such as a Senior Product Owner to lead digital product portfolios for flagship government clients, involving web products and a mobile application developed and maintained from the agency side [5]. The provided excerpts do not contain details regarding company size, stage, visa or sponsorship practices, or the length and steps of the hiring process."
+      "before": "Not found"
     },
     "sources": [
       {
-        "title": "[1] Tentwenty*UX/UI Designer interview questions & guide 2026",
-        "uri": "https://dataford.io/interview-guides/tentwenty*/ux-ui-designer",
-        "excerpt": "Dec 3, 2026 · The following questions reflect the core competencies we look for in our design team. While your specific interview may vary based on the project focus, you should prepare to articulate both your creative process and your technical decision-making logic."
+        "title": "[1] Tentwenty* Senior Designer Salaries - Glassdoor",
+        "uri": "https://www.glassdoor.co.in/Salary/Tentwenty-Senior-Designer-Salaries-E1628204_D_KO10,25.htm",
+        "excerpt": "Average salaries for Tentwenty Senior Designer: $0. Tentwenty salary trends based on salaries posted anonymously by Tentwenty employees."
       },
       {
-        "title": "[2] Senior Product Designer | Careers | Tentwenty Digital Agency ...",
-        "uri": "https://tentwenty.com/careers/senior-product-designer",
-        "excerpt": "You should be confident turning complex requirements into clear, intuitive, and polished digital experiences. As a Senior Product Designer, you’ll play a key role in defining product direction, improving user journeys, and delivering designs that balance business goals with user "
-      },
-      {
-        "title": "[3] Tentwenty* Reviews (26): Pros & Cons of Working At Tentwenty*Working at Tentwenty* | GlassdoorTentwenty* Revie",
-        "uri": "https://www.glassdoor.com/Reviews/Tentwenty-Reviews-E1628204.htm",
-        "excerpt": "Tentwenty* has an employee rating of 3.5 out of 5 stars, based on 26 company reviews on Glassdoor which indicates that most employees have a good working experience there. See what employees say it's like to work at Tentwenty*. Salaries, reviews, and more - all posted by employee"
-      },
-      {
-        "title": "[4] Life at TenTwenty: Culture, Salary, Reviews, Interviews & more",
-        "uri": "https://www.ambitionbox.com/overview/tentwenty-overview",
-        "excerpt": "Nov 10, 2024 · TenTwenty is rated 2.6 out of 5 stars on AmbitionBox, based on 7 company reviews.This rating reflects a below average employee experience, indicating poor satisfaction with the company’s work culture, benefits, and career growth opportunities."
-      },
-      {
-        "title": "[5] Join Our Creative Digital Team | Careers | Tentwenty Digital ...",
-        "uri": "https://tentwenty.com/careers",
-        "excerpt": "We are looking for a Senior Product Owner to lead the digital product portfolio for one of our flagship government clients. You will own the vision, roadmap, and day-to-day delivery of several public-facing web products and a mobile application, all developed and maintained from "
-      },
-      {
-        "title": "[6] Websites, Mobile Apps & AI | Tentwenty Digital Agency Dubai UAE",
-        "uri": "https://tentwenty.com/",
-        "excerpt": "Tentwenty is a digital agency in Dubai, UAE offering web development, mobile apps, UI/UX design, ecommerce, Saas solutions, and digital marketing services."
+        "title": "[2] Tentwenty* Senior Designer Salaries in Dubai | Glassdoor",
+        "uri": "https://www.glassdoor.com/Salary/Tentwenty-Senior-Designer-Dubai-Salaries-EI_IE1628204.0,9_KO10,25_IL.26,31_IC2204498.htm",
+        "excerpt": "Average salary for Tentwenty* Senior Designer in Dubai: [salary]. Based on 2 salaries posted anonymously by Tentwenty* Senior Designer employees in Dubai."
       }
     ],
     "queries": [
@@ -166,6 +146,6 @@
       "\"Tentwenty\" working there culture management reviews",
       "\"Tentwenty\" company news hiring United Arab Emirates"
     ],
-    "note": "Built from search-result excerpts of 6 pages (the numbers in brackets match the sources below). Excerpts are short, so open a source before relying on a point."
+    "note": "Built from search-result excerpts of 2 pages (the numbers in brackets match the sources below). Statements without a source, figures not present in the source, and interview or culture points not taken from employee or candidate reports were removed automatically."
   }
 }
