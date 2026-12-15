@@ -71,7 +71,7 @@ def fit_prompt(resume: str, job: dict, sit: str) -> str:
         '    "evidence": the exact resume wording that proves it, or "" if there is none,\n'
         '    "blocking": true only if status is "not" AND the posting presents it as mandatory '
         "(minimum years, degree, licence, language, nationality, location), else false}\n"
-        '"add": up to 5 changes to the resume or application for THIS job. Each must name the '
+        '"add": a list of up to 5 plain strings (not objects), each one change to the resume or application for THIS job. Each must name the '
         "requirement or keyword from the posting it addresses, and must be true of the candidate "
         "according to the resume. If a gap is real and cannot be fixed by wording, say that.\n"
         '"summary": one sentence that states the counts (how many requirements met, partly, not).\n'
@@ -97,7 +97,8 @@ def run_fit(api_key: str, resume: str, job: dict, sit: str) -> dict:
             "blocking": bool(r.get("blocking")) and status == "not",
         })
     return {"available": True, "requirements": reqs[:14],
-            "add": [str(a)[:300] for a in (raw.get("add") or [])][:5],
+            "add": [(" ".join(str(v) for v in a.values()) if isinstance(a, dict) else str(a))[:300]
+                    for a in (raw.get("add") or [])][:5],
             "summary": str(raw.get("summary") or "")[:300]}
 
 
@@ -248,19 +249,33 @@ def core_name(company: str) -> str:
     return re.sub(r"\s+", " ", SUFFIX_RE.sub(" ", company)).strip(" .,-").lower() or company.lower()
 
 
+BACKENDS = [b.strip() for b in os.environ.get("SEARCH_BACKENDS", "duckduckgo,brave,bing,yahoo,google").split(",")]
+
+
 def web_search(query: str, n: int = 6) -> list[dict]:
+    """Keyless web search. Tries each engine until one returns results with real page addresses."""
     try:
         from ddgs import DDGS
     except ImportError:
         from duckduckgo_search import DDGS
-    for attempt in range(2):
+    for backend in list(BACKENDS):
         try:
-            return [{"title": r.get("title") or "", "uri": r.get("href") or "", "text": r.get("body") or ""}
-                    for r in DDGS().text(query, max_results=n)]
+            rows = DDGS().text(query, max_results=n, backend=backend)
         except Exception as e:
-            print(f"search failed ({query[:50]}): {str(e)[:120]}")
-            time.sleep(4)
+            print(f"search via {backend} failed ({query[:40]}): {str(e)[:100]}")
+            continue
+        out = [{"title": (r.get("title") or "")[:140], "uri": r.get("href") or "", "text": r.get("body") or ""}
+               for r in rows or [] if str(r.get("href") or "").startswith("http")]
+        if len(out) >= 2:
+            if BACKENDS[0] != backend:               # remember the engine that works on this runner
+                BACKENDS.remove(backend)
+                BACKENDS.insert(0, backend)
+            return out
     return []
+
+
+WORK_RE = re.compile(r"interview|review|salar|employee|career|job|hiring|recruit|work(ing|place)? |culture|"
+                     r"glassdoor|ambitionbox|indeed|comparably|levels\.fyi|linkedin|company|agency|team", re.I)
 
 
 def gemini_text(api_key: str, prompt: str) -> str:
@@ -295,8 +310,12 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
     for q in queries:
         for r in web_search(q):
             blob = f"{r['title']} {r['text']} {r['uri']}".lower()
-            if not r["uri"] or r["uri"] in seen or core not in blob or len(r["text"]) < 40:
-                continue                      # keep only results that are about this company
+            # keep only results that name this company in the title or excerpt (not just the address)
+            # and are about work there, so a same-named product or place cannot leak in
+            named = core in f"{r['title']} {r['text']}".lower()
+            if (not r["uri"] or r["uri"] in seen or not named or len(r["text"]) < 40
+                    or not WORK_RE.search(blob)):
+                continue
             seen.add(r["uri"])
             found.append(r)
         time.sleep(1.5)
@@ -339,7 +358,10 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
         sections[key] = re.sub(r"\[(\d{1,2})\]",
                                lambda m: f"[{renum[int(m.group(1))]}]" if int(m.group(1)) in renum else "",
                                sections[key])
-    sources = [{"title": f"[{renum[o]}] {found[o - 1]['title'][:110]}", "uri": found[o - 1]["uri"]} for o in order]
+    sources = [{"title": f"[{renum[o]}] {found[o - 1]['title'][:110]}", "uri": found[o - 1]["uri"],
+                "excerpt": found[o - 1]["text"][:280]} for o in order]
+    for o in order:
+        print(f"  source [{renum[o]}] {found[o - 1]['uri'][:90]} :: {found[o - 1]['text'][:160]!r}")
     if not sources:
         return {"grounded": False, "sections": empty, "sources": [], "queries": queries,
                 "note": "The search results did not contain usable reports about this company."}

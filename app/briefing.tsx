@@ -9,7 +9,7 @@ type BriefingData = {
   fit?: { available: boolean; reason?: string; requirements?: Req[]; add?: string[]; summary?: string };
   screening?: { available: boolean; reason?: string; score?: number; parts?: Part[]; formula?: string; blocking?: string[] };
   research?: { grounded: boolean; note?: string; sections: Record<string, string>;
-    sources: { title: string; uri: string }[]; queries: string[] };
+    sources: { title: string; uri: string; excerpt?: string }[]; queries: string[] };
 };
 type JobRef = { title: string; company: string; url: string };
 
@@ -112,7 +112,7 @@ export default function Briefing({ slug, job, onClose }: { slug: string; job: Jo
                 <>
                   <div className="estimate">
                     <b>{s.score}%</b>
-                    <span>calculated chance of passing the first screening for this posting</span>
+                    <span>screening match: how much of what this posting screens for is shown in the resume</span>
                   </div>
                   <ul className="calc">
                     {s.parts!.map(p => (
@@ -174,7 +174,8 @@ export default function Briefing({ slug, job, onClose }: { slug: string; job: Jo
                 <section className="brief-sec">
                   <h3>Sources</h3>
                   <ul className="plain">
-                    {res.sources.map((x, i) => <li key={i}><a href={x.uri} target="_blank" rel="noopener noreferrer">{x.title}</a></li>)}
+                    {res.sources.map((x, i) => <li key={i}><a href={x.uri} target="_blank" rel="noopener noreferrer">{x.title}</a>
+                      {x.excerpt && <div className="hint">Excerpt used: “{x.excerpt}”</div>}</li>)}
                   </ul>
                   {res.queries.length > 0 && (
                     <p className="hint">Searches run: {res.queries.map((t, i) => (
