@@ -5,13 +5,13 @@
   "title": "Associate Vice President - Experience Design",
   "company": "Rakbank",
   "location": "United Arab Emirates",
-  "generated_at": "2026-12-15T08:31:40.160941+00:00",
+  "generated_at": "2026-12-15T08:34:53.155987+00:00",
   "model": "gemini-flash-lite-latest",
   "fit": {
     "available": true,
     "requirements": [
       {
-        "requirement": "10+ years of experience in Experience Design, UX/UI Design, or Product Design within digital, financial services, or consumer-facing organizations",
+        "requirement": "10+ years of experience in Experience Design, UX/UI Design, or Product Design",
         "type": "must",
         "status": "met",
         "evidence": "Product designer specialising in telecom, banking and fintech self-service products, with 15+ years across mobile technology, government, healthcare and sports.",
@@ -21,7 +21,7 @@
         "requirement": "Proven leadership experience managing and mentoring design teams in Agile environments",
         "type": "must",
         "status": "met",
-        "evidence": "Principal and Head of Center of Excellence, UX and Mobility 2015 – 2017 ... Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams.",
+        "evidence": "Principal and Head of Center of Excellence, UX and Mobility 2015 – 2017... Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams.",
         "blocking": false
       },
       {
@@ -35,7 +35,7 @@
         "requirement": "Deep understanding of Personal Banking customer journeys, digital channels, and regulatory considerations",
         "type": "must",
         "status": "met",
-        "evidence": "Banking and fintech: JPMorgan Chase, Citibank, S&P, State Street, Broadidge, Lloyds Banking Group, FAB, ADCB, ADIB, Al Hilal Bank, Finance House, EmPay UAE",
+        "evidence": "Banking and fintech: JPMorgan Chase, Citibank, S&P, State Street, Broadridge, Lloyds Banking Group, FAB, ADCB, ADIB, Al Hilal Bank, Finance House, EmPay UAE",
         "blocking": false
       },
       {
@@ -44,15 +44,35 @@
         "status": "met",
         "evidence": "Core team member on enterprise design systems for Lloyds Banking Group, BP, BT and PwC.",
         "blocking": false
+      },
+      {
+        "requirement": "Lead and shape the end-to-end customer experience across Personal Banking digital journeys",
+        "type": "must",
+        "status": "met",
+        "evidence": "Complex, function-heavy products taken from discovery research through MVP to scaled release",
+        "blocking": false
+      },
+      {
+        "requirement": "Govern adherence to the Design Language System (DLS), ensuring consistency across touchpoints",
+        "type": "must",
+        "status": "met",
+        "evidence": "Core team member on enterprise design systems for Lloyds Banking Group, BP, BT and PwC.",
+        "blocking": false
+      },
+      {
+        "requirement": "Explore, validate, and champion AI-enabled customer experiences including personalization",
+        "type": "nice",
+        "status": "met",
+        "evidence": "AI-native design: AI-assisted research synthesis and fact-checking, rapid prototyping with Claude and Claude Code",
+        "blocking": false
       }
     ],
     "add": [
-      "{'requirement': 'Leadership experience managing and mentoring design teams', 'action': 'Highlight leadership and mentorship of design practitioners more explicitly under current or past senior roles to match the AVP/VP management expectations.'}",
-      "{'requirement': 'Design system governance', 'action': 'Emphasize experience in governing design systems in addition to building them for enterprise clients like Lloyds and PwC.'}",
-      "{'requirement': 'Personal Banking customer journeys', 'action': \"Explicitly mention personal banking and retail financial journeys from the candidate's work with FAB, ADCB, ADIB, and Finance House.\"}",
-      "{'requirement': 'AI-enabled customer experiences', 'action': \"Connect the candidate's existing AI-native design workflow and work with Saal.ai to the requirement for exploring and championing AI-enabled customer experiences.\"}"
+      "{'requirement': 'banking and personal finance digital journeys', 'action': \"Explicitly highlight past UX design leadership work for retail and personal banking clients like FAB, ADCB, ADIB, and Finance House to directly align with RAKBANK's Personal Banking focus.\"}",
+      "{'requirement': 'mentoring design teams', 'action': 'Emphasize past experience mentoring and leading design practitioners during roles at Wipro, Deloitte, and Virtusa.'}",
+      "{'requirement': 'Design Language System (DLS) governance', 'action': 'Frame work on enterprise design systems for Lloyds Banking Group and PwC explicitly around DLS governance and multi-channel consistency.'}"
     ],
-    "summary": "Out of 5 key requirements evaluated, 5 are met, 0 are partly met, and 0 are not met."
+    "summary": "Out of 8 requirements evaluated, 8 are met, 0 are partly met, and 0 are not met."
   },
   "screening": {
     "available": true,
@@ -60,7 +80,7 @@
     "parts": [
       {
         "label": "Required items met",
-        "detail": "5 met, 0 partly, 0 not, of 5",
+        "detail": "7 met, 0 partly, 0 not, of 7",
         "value": 100,
         "weight": 0.5
       },
@@ -93,6 +113,6 @@
     },
     "sources": [],
     "queries": [],
-    "note": "Web research could not be run for this briefing (HTTP 429)."
+    "note": "Web research could not be run for this briefing (HTTP 429). Nothing is shown rather than guessing."
   }
 }
