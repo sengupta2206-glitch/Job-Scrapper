@@ -1,7 +1,7 @@
 {
   "profile": "Design Intern",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\", \"India\"], [], \"internship\", \"design-intern/Sananda_Sengupta_Resume_ATS.pdf\"]",
-  "generated_at": "2026-12-14T09:33:27.565610+00:00",
+  "generated_at": "2026-12-15T08:03:37.223142+00:00",
   "query": {
     "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
     "home_country": "United Arab Emirates",
@@ -19,17 +19,17 @@
       "principal"
     ]
   },
-  "count": 41,
+  "count": 45,
   "resume": "Sananda_Sengupta_Resume_ATS.pdf",
   "resume_readable": true,
   "stats": {
-    "eligible": 33,
-    "unclear": 8,
+    "eligible": 36,
+    "unclear": 9,
     "pending": 0,
-    "filtered_out": 102,
+    "filtered_out": 110,
     "sources": {
       "linkedin": 12,
-      "indeed": 25,
+      "indeed": 29,
       "bayt": 4
     }
   },
@@ -129,6 +129,49 @@
       ]
     },
     {
+      "title": "UI/UX Designer Intern",
+      "company": "ashley technologies",
+      "location": "Remote, India",
+      "job_type": "internship",
+      "date_posted": "2026-12-14",
+      "is_remote": true,
+      "url": "https://in.indeed.com/viewjob?jk=c4ded9af136c491b",
+      "email": null,
+      "source": "indeed",
+      "salary": "INR 1.0-?",
+      "description": "**Please note:** **This role focuses on UI/UX design only, not coding.**\n\nAre you passionate about UI/UX design?\n\nWe're looking for a creative UI/UX Design Intern to join our startup!\n\nThis is your chance to work on real projects, gain hands-on experience, and build a standout case study.\n\n**What You'll Do:**\n\n* **UI/UX design:** Design user interfaces for websites, apps, and digital products.\n* **Create Beautiful Designs:** Work on wireframes, prototypes, and mockups that bring ideas to life.\n* **Test and Improve:** Participate in user testing to gather feedback and refine your designs.\n* **Ensure Consistency:** Help maintain a cohesive, polished look across all products.\n\n**What We're Looking For:**\n\n* **Basic Design Knowledge:** Understanding of UI/UX fundamentals.\n* **Design Tools Experience:** Familiarity with tools like Figma is essential.\n* **Attention to Detail:** A keen eye for visually appealing designs.\n* **Creative Problem-Solving:** Ability to think outside the box.\n* **Strong Communication Skills:** Ability to explain your design choices and work well with others.\n\nIf you're eager to learn, grow, and contribute to real projects, send us your resume and portfolio!\n\nStart your UI/UX design journey with us!\n\nPay: From ₹1.00 per month\n\nWork Location: Remote",
+      "region_note": "",
+      "skills": 90,
+      "level": 90,
+      "domain": 90,
+      "fit": 90,
+      "why": "Strong match for UI/UX skills and student status; eligible via remote work from India, though posting does not state geographic restrictions.",
+      "work_mode": "remote",
+      "country": "India",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Designer Intern",
+        "UI/UX design",
+        "User interfaces",
+        "Wireframes",
+        "Prototypes",
+        "Mockups",
+        "User testing",
+        "Figma"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 50,
+      "ats_missing": [
+        "UI/UX Designer Intern",
+        "UI/UX design",
+        "User interfaces",
+        "Mockups"
+      ]
+    },
+    {
       "title": "Design Intern – UI/UX Banners",
       "company": "Keeta",
       "location": "Dubai, Dubai, United Arab Emirates",
@@ -173,6 +216,51 @@
         "typography",
         "banners",
         "landing pages"
+      ]
+    },
+    {
+      "title": "UI/UX Designer Intern – HealthTech Startup",
+      "company": "Welldone Healthcare Pvt. Ltd",
+      "location": "Remote, India",
+      "job_type": "fulltime, internship",
+      "date_posted": "2026-12-13",
+      "is_remote": true,
+      "url": "https://in.indeed.com/viewjob?jk=93c11c2106499f32",
+      "email": null,
+      "source": "indeed",
+      "salary": "INR 4255.26-6087.88",
+      "description": "Welldone Health is a fast-growing **HealthTech startup** building a **real-time doctor appointment booking platform and EMR system** for clinics, hospitals, and patients. Our mission is to make healthcare **accessible, transparent, and efficient** through technology.\n\n**Role Overview**\n\nWe are looking for a **creative and passionate UI/UX Designer Intern** to help design intuitive and engaging user experiences for our **mobile and web healthcare platform**.\n\n**Responsibilities**\n\n* Design **mobile and web app UI screens**\n* Create **wireframes, mockups, and prototypes**\n* Improve **user experience and usability**\n* Collaborate with **developers and product team**\n* Conduct **basic user research and feedback analysis**\n* Maintain **design consistency across the platform**\n\n**Required Skills**\n\n* Knowledge of **Figma / Adobe XD / Sketch**\n* Basic understanding of **UI/UX principles**\n* Strong **creative and visual design skills**\n* Understanding of **mobile-first design**\n* Ability to work in a **startup environment**\n\n**Eligibility**\n\n* Students or recent graduates in **Design, Computer Science, IT, or related fields**\n* Passion for **UI/UX and product design**\n* Portfolio or sample design projects (preferred)\n\n**Perks**\n\n* **Startup experience in HealthTech industry**\n* Opportunity to work on **real product used by doctors & patients**\n* **Certificate of Internship**\n* **Letter of Recommendation (based on performance)**\n* Potential **full-time opportunity**\n\nPay: ₹4,255.26 - ₹6,087.88 per month\n\nBenefits:\n\n* Cell phone reimbursement\n* Flexible schedule\n* Health insurance\n* Internet reimbursement\n* Life insurance\n* Work from home\n\nEducation:\n\n* Bachelor's (Preferred)\n\nExperience:\n\n* Healthcare: 1 year (Preferred)\n* Figma: 1 year (Required)\n* UI/UX Design: 1 year (Required)\n\nLanguage:\n\n* Hindi (Required)\n\nWork Location: Remote",
+      "region_note": "",
+      "skills": 90,
+      "level": 90,
+      "domain": 80,
+      "fit": 88,
+      "why": "Strong UI/UX fit and eligible via remote work from India, though experience requirement (1 year Figma) slightly exceeds student profile.",
+      "work_mode": "remote",
+      "country": "India",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Designer Intern",
+        "Mobile and web app UI screens",
+        "Wireframes",
+        "Mockups",
+        "Prototypes",
+        "User research",
+        "Figma",
+        "Adobe XD",
+        "Sketch"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 44,
+      "ats_missing": [
+        "UI/UX Designer Intern",
+        "Mobile and web app UI screens",
+        "Mockups",
+        "Adobe XD",
+        "Sketch"
       ]
     },
     {
@@ -315,6 +403,52 @@
         "interactive prototypes",
         "User Experience Design (UED)",
         "Front-End Development"
+      ]
+    },
+    {
+      "title": "UI/UX Design Intern",
+      "company": "Calibium",
+      "location": "Remote, India",
+      "job_type": "fulltime, internship",
+      "date_posted": "2026-11-19",
+      "is_remote": true,
+      "url": "https://in.indeed.com/viewjob?jk=d5a80807c4d6a480",
+      "email": null,
+      "source": "indeed",
+      "salary": "INR ?-8000.0",
+      "description": "UI/UX Design Intern\n\n**Company:** CALIBIUM  \n**Internship Duration:** 3 Months  \n**Experience:** Freshers / 0–1 Year  \n**Employment Type:** Internship  \n**Location:** Remote  \n**Salary:** Up to ₹8,000 per month  \n**Opportunity:** Potential full-time continuation based on performance and project availability.\n\nAbout CALIBIUM\n\nCALIBIUM is a digital technology and creative company focused on website development, UI/UX design, branding, and digital solutions.\n\nWe are looking for a motivated UI/UX Design Intern who is interested in learning, designing real-world digital products, and building practical industry experience.\n\nRole Overview\n\nAs a UI/UX Design Intern, you will work with our team on real website and digital product projects.\n\nYou will get exposure to the complete design process, from understanding requirements and creating wireframes to designing high-fidelity interfaces and improving user experience.\n\nThis opportunity is suitable for freshers, recent graduates, or candidates with basic UI/UX knowledge who are looking to start their career in UI/UX design.\n\nKey Responsibilities\n\n* Assist in designing website and web application interfaces.\n* Create wireframes, user flows, and high-fidelity UI designs.\n* Design responsive layouts for desktop, tablet, and mobile.\n* Work with Figma to create and maintain design files.\n* Understand client/project requirements and convert them into design solutions.\n* Assist with improving usability and user experience.\n* Create basic design systems, components, and reusable UI elements.\n* Collaborate with developers to ensure accurate implementation of designs.\n* Make design changes based on feedback and project requirements.\n* Learn and follow modern UI/UX design practices.\n\nRequired Skills\n\n* Basic knowledge of UI/UX Design.\n* Knowledge of Figma.\n* Basic understanding of HTML and CSS.\n* Understanding of responsive web design.\n* Good understanding of typography, spacing, colors, and visual hierarchy.\n* Ability to create clean and user-friendly interfaces.\n* Good communication skills and willingness to learn.\n\nWho Can Apply?\n\n* Freshers and recent graduates.\n* Candidates with basic UI/UX design knowledge.\n* Candidates who have completed a UI/UX Design certification/course.\n* Candidates with a portfolio or academic/personal UI/UX projects.\n* Candidates with basic HTML and CSS knowledge.\n* Candidates who are passionate about design and want practical project experience.\n\nA strong portfolio or good design projects can be considered even if you have limited professional experience.\n\nInternship Details\n\n**Duration:** 3 Months\n\nDuring the internship, you will work on practical design assignments and, depending on project requirements, contribute to real client/internal projects.\n\nOpportunity After Internship\n\nBased on performance, skills, professionalism, and availability of suitable projects, selected interns may be considered for a continued/full-time opportunity with CALIBIUM.\n\nContinuation is not guaranteed and ",
+      "region_note": "",
+      "skills": 90,
+      "level": 100,
+      "domain": 95,
+      "fit": 94,
+      "why": "Strong match for skills and student level in UI/UX Design, but remote location is India and posting does not explicitly state it accepts candidates outside India.",
+      "work_mode": "remote",
+      "country": "India",
+      "nationals_only": false,
+      "elig": "unclear",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Design Intern",
+        "Wireframes",
+        "User flows",
+        "UI designs",
+        "Figma",
+        "Design systems",
+        "Components",
+        "User experience",
+        "Responsive layouts",
+        "Website design"
+      ],
+      "status": "unclear",
+      "note": "Remote, but the posting does not say who may apply",
+      "ats": 50,
+      "ats_missing": [
+        "UI/UX Design Intern",
+        "UI designs",
+        "Components",
+        "Responsive layouts",
+        "Website design"
       ]
     },
     {
@@ -1063,6 +1197,57 @@
         "Product Designer",
         "Graduate Programme",
         "fintech"
+      ]
+    },
+    {
+      "title": "Application Developer",
+      "company": "DigitalQatalyst For Information Technology Consultants Co. L.L.C",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "fulltime, internship",
+      "date_posted": "2026-12-08",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=17807de7bde3dfda",
+      "email": null,
+      "source": "indeed",
+      "salary": "AED 2000.0-?",
+      "description": "We're Hiring | Application Developer\n\n**Company:** DigitalQatalyst (DQ)  \n**Location:** Dubai, UAE  \n**Employment Type:** Intern | Full-time  \n**Specialisation:** UI/UX | Front-End | Back-End\n\nDigitalQatalyst is looking for proactive, technically minded Application Developers who are passionate about building quality software using AI-assisted development and vibe coding.\n\nYou will use AI tools to design, build, test and deliver functional applications, taking ownership of your work from concept to completion.\n\nKey Responsibilities\n\n* Design and develop functional, user-friendly applications using AI-assisted coding tools.\n* Contribute to UI/UX design, front-end or back-end development based on your strengths.\n* Write effective prompts to generate quality, maintainable and scalable code.\n* Translate business requirements into working application features.\n* Test, debug and optimise applications for quality, performance and usability.\n* Collaborate with Product Owners and development teams to drive delivery.\n* Take ownership of assigned tasks and proactively drive them to closure.\n\nWhat We're Looking For\n\n* Practical understanding of application development, UI/UX, front-end or back-end technologies.\n* Familiarity with AI tools such as ChatGPT, Claude, Cursor, Lovable, Replit or similar.\n* Strong prompting and AI-assisted coding capabilities.\n* Ability to review, debug and refine AI-generated code.\n* Strong problem-solving skills and attention to detail.\n* Proactive mindset, accountability and willingness to learn.\n\nWho Can Apply?\n\nFresh graduates, junior developers and experienced professionals with practical application development capabilities are welcome.\n\nYou do not need to specialise in all three areas (UI/UX, front-end and back-end). We value attitude, technical aptitude, AI proficiency and the ability to build working applications.\n\nExamples of applications you have built through personal projects, coursework or professional experience are highly encouraged.\n\nSelection Process\n\n* Initial screening call.\n* Open day – TestGorilla and role-specific practical assessment.\n* In-person office trial.\n\n**Apply now with your CV and, where available, your GitHub profile, portfolio or examples of applications you have built.**\n\n#Hiring #DubaiJobs #ApplicationDevelopment #VibeCoding #SoftwareDevelopment #AI #Frontend #Backend #UIUX\n\nPay: From AED2,000.00 per month\n\nWork Location: In person",
+      "region_note": "",
+      "skills": 60,
+      "level": 70,
+      "domain": 70,
+      "fit": 65,
+      "why": "Location matches (Dubai) and fits design background, but emphasizes AI-assisted coding and development tools.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Application Developer",
+        "UI/UX",
+        "Front-End",
+        "Back-End",
+        "AI-assisted coding tools",
+        "ChatGPT",
+        "Claude",
+        "Cursor",
+        "Lovable",
+        "Replit"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 0,
+      "ats_missing": [
+        "Application Developer",
+        "UI/UX",
+        "Front-End",
+        "Back-End",
+        "AI-assisted coding tools",
+        "ChatGPT",
+        "Claude",
+        "Cursor",
+        "Lovable",
+        "Replit"
       ]
     },
     {
@@ -2695,6 +2880,70 @@
       "url": "https://www.bayt.com/en/uae/jobs/technical-consultant-75645386/",
       "source": "bayt",
       "reason": "Weak match for this resume (15% fit)"
+    },
+    {
+      "title": "Intern 3D Designer for Events",
+      "company": "Websters It Solution",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=43ebdf861e58a069",
+      "source": "indeed",
+      "reason": "Weak match for this resume (18% fit)"
+    },
+    {
+      "title": "3D Visualizer Intern",
+      "company": "Tridum VISTA 360 LLC",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=709d025ab6fd8caf",
+      "source": "indeed",
+      "reason": "Weak match for this resume (29% fit)"
+    },
+    {
+      "title": "Business Development Executive Intern",
+      "company": "QodeNexus",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=088f95d3005be263",
+      "source": "indeed",
+      "reason": "Weak match for this resume (46% fit)"
+    },
+    {
+      "title": "SEO Intern",
+      "company": "Miracuves",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=1b15656116dda95e",
+      "source": "indeed",
+      "reason": "Weak match for this resume (39% fit)"
+    },
+    {
+      "title": "Social Media Intern",
+      "company": "Global HR",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=8c25f389ca4d80c9",
+      "source": "indeed",
+      "reason": "Weak match for this resume (46% fit)"
+    },
+    {
+      "title": "Communications Internship (6 months), Dubai - UAE",
+      "company": "Siemens Healthineers",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4500364800",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (37% fit)"
+    },
+    {
+      "title": "UI/UX Intern",
+      "company": "Pressd",
+      "location": "San Diego, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4500301561",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer Intern",
+      "company": "Garmin",
+      "location": "Olathe, KS, USA",
+      "url": "https://www.linkedin.com/jobs/view/4491754026",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
     }
   ]
 }

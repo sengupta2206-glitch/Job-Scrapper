@@ -1,7 +1,7 @@
 {
   "profile": "Product Designer",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\"], [\"India\"], null, \"product-designer/Anindya_Sengupta_Resume_Telecom.pdf\"]",
-  "generated_at": "2026-12-14T09:34:27.808995+00:00",
+  "generated_at": "2026-12-15T08:05:22.057423+00:00",
   "query": {
     "keywords": "product designer, interaction designer, UX designer",
     "home_country": "United Arab Emirates",
@@ -14,7 +14,9 @@
     "remote": false,
     "job_type": null,
     "freshness": "24h",
-    "exclusions": []
+    "exclusions": [
+      "Graphic Designer"
+    ]
   },
   "count": 50,
   "resume": "Anindya_Sengupta_Resume_Telecom.pdf",
@@ -23,10 +25,10 @@
     "eligible": 49,
     "unclear": 1,
     "pending": 0,
-    "filtered_out": 167,
+    "filtered_out": 212,
     "sources": {
-      "linkedin": 27,
-      "indeed": 14,
+      "linkedin": 28,
+      "indeed": 13,
       "weworkremotely": 3,
       "bayt": 3,
       "jobicy": 3
@@ -72,6 +74,48 @@
       "ats": 90,
       "ats_missing": [
         "AI-powered design"
+      ]
+    },
+    {
+      "title": "Associate Vice President - Experience Design",
+      "company": "Rakbank",
+      "location": "United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-14",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4501947781",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "**Job Description**\nAt RAKBANK, we believe in fostering a culture of innovation, growth, and excellence. We are not just a bank, we are a community that thrives on collaboration, customer-centricity, and creating meaningful digital experiences that drive business impact.\n  \n  \nAs an AVP/VP – Experience Design, your role is to lead and shape the end-to-end customer experience across Personal Banking digital journeys and products. You will work within an Agile, squad-based delivery environment, ensuring customer experience is embedded from discovery through delivery while balancing strategic vision with iterative execution. You will partner closely with Product, Technology, and Business teams to drive innovation, elevate experience standards, and deliver measurable customer outcomes.\n  \n  \n**What You'll Be Doing**\n\n* Own and be accountable for customer experience design outcomes across digital journeys and products delivered through Agile squads.\n* Collaborate closely with Product Owners, Engineers, Business Stakeholders, and Chapter Leads to ensure customer experience is embedded throughout the product lifecycle.\n* Balance long-term experience strategy with sprint-based delivery priorities to drive continuous improvement.\n* Lead experience reviews and quality assessments to ensure solutions are intuitive, accessible, and aligned with customer needs.\n* Govern adherence to the Design Language System (DLS), ensuring consistency across all digital touchpoints.\n* Act as the final experience sign-off authority for Personal Banking initiatives and customer-facing solutions.\n* Drive experience research and innovation initiatives to uncover customer insights, emerging trends, and future opportunities.\n* Explore, validate, and champion AI-enabled customer experiences including personalization, intelligent guidance, and process automation.\n* Ensure AI-driven experiences remain customer-centric, ethical, transparent, and compliant with regulatory requirements.\n* Partner with Banking Leadership, Product, and Technology teams to influence prioritization and strategic decision-making through a customer experience lens.\n* Lead, mentor, and develop experience designers and content practitioners, fostering a culture of accountability, collaboration, and innovation.\n* Promote continuous improvement and maturity of design practices, methodologies, and experience governance across the organization.\n\n**What We're Looking For**\n\n* 10+ years of experience in Experience Design, UX/UI Design, or Product Design within digital, financial services, or consumer-facing organizations.\n* Proven leadership experience managing and mentoring design teams in Agile environments.\n* Strong experience working within Agile, squad-based delivery models and cross-functional teams.\n* Deep understanding of Personal Banking customer journeys, digital channels, and regulatory considerations.\n* Demonstrated expertise in developing, implementing, and governing design systems at scale.\n* Experienc",
+      "region_note": "",
+      "skills": 95,
+      "level": 95,
+      "domain": 95,
+      "fit": 95,
+      "why": "Strong match for senior product and experience design leadership in personal banking/fintech, matching the candidate's extensive enterprise UX background.",
+      "work_mode": "unknown",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Experience Design",
+        "digital journeys",
+        "Agile",
+        "product lifecycle",
+        "Design Language System",
+        "DLS",
+        "customer experience",
+        "AI-enabled customer experiences"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 62,
+      "ats_missing": [
+        "product lifecycle",
+        "DLS",
+        "AI-enabled customer experiences"
       ]
     },
     {
@@ -323,6 +367,50 @@
         "global HR platform",
         "mockups",
         "interactive prototypes"
+      ]
+    },
+    {
+      "title": "Principal Product Designer",
+      "company": "Inception42",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-14",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4484853846",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n  \n  \n**Overview**\nWe are looking for a hands-on Principal Product Designer to lead design work and manage a design pod across our AI-native portfolio: personal AI agents, executive intelligence, agentic workflows, governance platforms, and domain-specific solutions.\n  \n  \nThis is a role for an inventor. Your central job is to translate abstract vision — an executive ambition, a policy goal, a model capability that appeared six months ago — into concrete, innovative products that people trust and use every day. Your work will define how people should delegate real work to autonomous systems, and stay in control of the outcomes achieved by AI that are inherently non-deterministic.\n  \n  \nYou will own design from discovery through delivery, set the craft bar and the design systems across multiple products, and redefine the product design best practices at Inception42. You will work at the boundary of design, product, and applied AI — shaping not only the interface, but how the AI behaves with it.\n  \n  \n**Responsibilities**\n**Vision and strategy**\n\n* Define the design vision, experience principles and quality standards across Inception42’s AI product portfolio.\n* Translate business ambitions, government requirements and emerging AI capabilities into practical product concepts and shipped experiences.\n* Partner with Product, Engineering and Science to shape near- and long-term roadmaps, strengthen design thinking and improve delivery processes.\n\n**End-to-end AI product design**\n\n* Lead discovery, user research, journey mapping, interaction design, prototyping, usability testing and production, owning design from strategy through launch.\n* Manage multiple projects in a fast-moving environment, balancing ambiguity, stakeholder input, functional requirements and timelines.\n* Design intuitive agents, copilots, multi-agent systems, dashboards, conversational interfaces and workflows, including memory, citations and long-running actions.\n* Design for uncertainty and failure, including incorrect or fabricated outputs, incomplete information, refusals, streaming, latency, tool errors and unpredictable behaviour.\n* Make AI capabilities and limitations clear, helping users judge reliability, delegate work confidently and retain control over outcomes.\n* Collaborate on prompts, system behaviour, tone of voice, output structure, content standards and guardrails so AI behaviour supports the intended experience.\n* Define good output from the user’s perspective and contribute to e",
+      "region_note": "",
+      "skills": 95,
+      "level": 90,
+      "domain": 90,
+      "fit": 92,
+      "why": "Exceptional match. Candidate is in the UAE, has extensive principal-level product design experience, and background in AI-native workflows matches Inception42's requirements.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Principal Product Designer",
+        "AI-native portfolio",
+        "personal AI agents",
+        "agentic workflows",
+        "governance platforms",
+        "user research",
+        "design systems",
+        "product design",
+        "Figma",
+        "prototyping"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 70,
+      "ats_missing": [
+        "personal AI agents",
+        "agentic workflows",
+        "governance platforms"
       ]
     },
     {
@@ -1953,107 +2041,6 @@
         "iOS",
         "Android"
       ]
-    },
-    {
-      "title": "Graphic Designer",
-      "company": "Legend Holding Group",
-      "location": "Dubai, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-13",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4499916352",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "**Job Summary**\n\nLegend Holding Group is seeking a creative, detail-oriented, and talented Senior Graphic designer to join its Communications team.\n\nThe ideal candidate should have a strong creative mindset, advanced technical design capabilities, and experience in developing sophisticated corporate branding materials, digital content, and AI-generated visuals.\n\nThe role requires someone who can translate business concepts into visually compelling designs, with a particular focus on corporate profiles, premium visual aesthetics, photorealistic AI generation, and subtle brand integration and tight deadlines.\n\n**Key Responsibilities**\n\n**1. Corporate Branding & Graphic Design**\n\n* Design professional company profiles, corporate brochures, business proposals, presentations, and other corporate communication materials.\n* Develop high-quality creative concepts that reflect the Group's brand identity and corporate positioning.\n* Maintain consistent branding across the Group's subsidiaries and business sectors.\n* Create sophisticated, modern, and visually engaging designs with strong attention to typography, layout, composition, and color.\n* Apply subtle and elegant branding techniques, ensuring brand recognition without excessive use of logos or corporate elements.\n* Develop creative materials for both digital and print applications.\n\n**2. AI-Generated Visuals & Creative Development**\n\n* Utilize AI-powered creative tools to generate realistic, high-quality visuals for marketing and corporate communications.\n* Develop photorealistic images and creative compositions that can be seamlessly integrated into corporate profiles, campaigns, and presentations.\n* Combine AI-generated visuals with advanced Photoshop editing to produce polished, professional results.\n* Explore innovative creative angles and visual storytelling approaches that elevate the Group's overall brand image.\n* Ensure AI-generated visuals maintain realistic lighting, proportions, perspectives, and professional quality.\n* Develop mood boards, creative concepts, and visual directions for marketing campaigns and corporate projects.\n* Ensure all generated content is consistent with the Group's brand guidelines.\n\n**3. Digital & Social Media Design**\n\n* Create engaging visual content for LinkedIn, Instagram, Facebook, and other digital platforms.\n* Design social media posts, digital advertisements, promotional banners, and marketing campaigns, brochures, VIP gifts\n* Develop creative infographics, illustrations, and other visual communication materials.\n* Adapt designs across various digital formats while maintaining consistency and visual quality.\n* Collaborate with the communications team to execute social media content plans and campaigns.\n\n**4. Video Editing & Motion Graphics**\n\n* Edit corporate videos, promotional content, interviews, and event highlights.\n* Develop motion graphics, animations, and visual effects for corporate and digital content.\n* Create engaging short-form video content fo",
-      "region_note": "",
-      "skills": 70,
-      "level": 80,
-      "domain": 70,
-      "fit": 73,
-      "why": "Strong match for UAE location, visual design aesthetics, corporate branding, and AI visual tools; gap is that this is a graphic/communication design role rather than UX/product design.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "Graphic Designer",
-        "Senior Graphic designer",
-        "corporate branding materials",
-        "digital content",
-        "AI-generated visuals",
-        "corporate profiles",
-        "visual aesthetics",
-        "photorealistic AI generation",
-        "brand identity",
-        "typography",
-        "layout",
-        "Photoshop"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 0,
-      "ats_missing": [
-        "Graphic Designer",
-        "Senior Graphic designer",
-        "corporate branding materials",
-        "digital content",
-        "AI-generated visuals",
-        "corporate profiles",
-        "visual aesthetics",
-        "photorealistic AI generation",
-        "brand identity",
-        "typography",
-        "layout",
-        "Photoshop"
-      ]
-    },
-    {
-      "title": "Lead Designer",
-      "company": "Sport Seven Sports Services LLC",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-08",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=3681d87376537717",
-      "email": null,
-      "source": "indeed",
-      "salary": "AED 3500.0-4000.0",
-      "description": "**Role Description**\n\nS7 Group is looking for a Designer to join our marketing team in Dubai. You'll turn briefs into strong, on-brand visuals across digital, print, and on-ground activations, working closely with marketing and strategy to keep everything we put out consistent and high quality. The Lead Designer is a full-time, on-site role based in Dubai, United Arab Emirates.\n\nThis role oversees end-to-end design execution across brand, digital, and experiential projects, ensuring visual consistency and high-quality outcomes that align with S7 Group’s strategic objectives. Day-to-day responsibilities include leading design concept development, creating and refining visual assets, managing design workflows, and providing clear direction and feedback to designers and creative partners.\n\n**Qualifications**\n\n* Strong visual and interaction design skills, with expertise in brand design, layout, typography, and digital/UX design.\n* Proficiency in industry-standard design tools (e.g., Adobe Creative Cloud, Figma, Sketch) and familiarity with prototyping and presentation tools.\n* Experience leading creative projects from concept to delivery, including art direction, feedback management, and stakeholder communication.\n* Ability to collaborate effectively with cross-functional teams, synthesize complex requirements, and present design rationale clearly.\n* Demonstrated experience in experiential, environmental, or campaign design for corporate, government, or community-focused initiatives is a plus.\n* Relevant education in Design, Visual Communication, Fine Arts, or a related field or equivalent practical experience.\n* Excellent organizational skills, attention to detail, and the ability to manage multiple priorities in a fast-paced environment.\n* Comfort working in an on-site, collaborative setting in Dubai and openness to working on culture, sustainability, sports, and community impact projects.\n\n**Nice to have**\n\nVideo editing\n\n**Company Description** S7 Group is a Dubai-",
-      "region_note": "",
-      "skills": 70,
-      "level": 80,
-      "domain": 60,
-      "fit": 71,
-      "why": "Good location match, but the role leans heavier on brand/print/marketing visual design than core product UX.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats_keywords": [
-        "Lead Designer",
-        "brand design",
-        "layout",
-        "typography",
-        "digital/UX design",
-        "Adobe Creative Cloud",
-        "Figma",
-        "Sketch",
-        "prototyping",
-        "art direction"
-      ],
-      "ats": 50,
-      "ats_missing": [
-        "layout",
-        "typography",
-        "Adobe Creative Cloud",
-        "Sketch",
-        "art direction"
-      ]
     }
   ],
   "rejected": [
@@ -3392,6 +3379,366 @@
       "url": "https://www.linkedin.com/jobs/view/4440270665",
       "source": "linkedin",
       "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Cricbuzz.com",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4499974685",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Senior UX Designer, Marketplace & CX",
+      "company": "eBay",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4500349471",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "WE’RE HIRING: 3D EXHIBITION & EVENT DESIGNER",
+      "company": "Key Media Conferences & Exhibition Stand",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=5943ad44dc70cd1b",
+      "source": "indeed",
+      "reason": "Weak match for this resume (28% fit)"
+    },
+    {
+      "title": "Marketing Executive",
+      "company": "AWS Investment Group LLC",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=3e9d46ce47fb9677",
+      "source": "indeed",
+      "reason": "Weak match for this resume (24% fit)"
+    },
+    {
+      "title": "Digital Marketing & E-Commerce Specialist",
+      "company": "Scent Library Official",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=d4c35745c389d48b",
+      "source": "indeed",
+      "reason": "Weak match for this resume (36% fit)"
+    },
+    {
+      "title": "Sales Executive",
+      "company": "Unitrust Real Estate",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=a7118d728a244612",
+      "source": "indeed",
+      "reason": "Weak match for this resume (21% fit)"
+    },
+    {
+      "title": "Sanitary Ware Sales (Arab Only)",
+      "company": "High Home Ceramic",
+      "location": "Dubai International City, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=bfeb8612b513b25b",
+      "source": "indeed",
+      "reason": "Weak match for this resume (16% fit)"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Aseel Technology Incorporation",
+      "location": "Remote, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=21a2113f39707477",
+      "source": "indeed",
+      "reason": "Weak match for this resume (48% fit)"
+    },
+    {
+      "title": "3D Designer",
+      "company": "Lifco",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=3347fc5e7e8395e8",
+      "source": "indeed",
+      "reason": "Weak match for this resume (16% fit)"
+    },
+    {
+      "title": "Marketing and Launch Manager",
+      "company": "Fiza Waseem Cosmetics L.L.C-FZ",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=9b57ff0bd7f9c08e",
+      "source": "indeed",
+      "reason": "Weak match for this resume (26% fit)"
+    },
+    {
+      "title": "Intern 3D Designer for Events",
+      "company": "Websters It Solution",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=43ebdf861e58a069",
+      "source": "indeed",
+      "reason": "Weak match for this resume (18% fit)"
+    },
+    {
+      "title": "CHOCOLATE DESIGNER",
+      "company": "Al Kayan Human Resources Consultancies",
+      "location": "Abu Dhabi, AZ, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=7b98ecc743c8462a",
+      "source": "indeed",
+      "reason": "Weak match for this resume (3% fit)"
+    },
+    {
+      "title": "Sales Coordinator – Blinds & Furniture",
+      "company": "H K Z INTERIOR DECORATION LLC",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=ebf57be837f4e1f9",
+      "source": "indeed",
+      "reason": "Weak match for this resume (19% fit)"
+    },
+    {
+      "title": "Product Designer (Corporate Banking)",
+      "company": "Salt",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4500393337",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Graduate Graphic Design",
+      "company": "KEO Group",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4502614672",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Senior Mechanical Engineer",
+      "company": "Vertiv",
+      "location": "United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4450233171",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (3% fit)"
+    },
+    {
+      "title": "Research Assistant",
+      "company": "United Arab Emirates University, Department of Family Medicine",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4500990664",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (36% fit)"
+    },
+    {
+      "title": "Principal Engineer - Frontend",
+      "company": "Inception42",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4500990030",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (45% fit)"
+    },
+    {
+      "title": "AI Video Multimedia Designer & Animation",
+      "company": "MultiBank Group",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501945583",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (43% fit)"
+    },
+    {
+      "title": "Product Engineer",
+      "company": "Nameless Ventures",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501939898",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Product Director - Private Investments AI",
+      "company": "Inception42",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4481905410",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Senior Engineer - Full Stack",
+      "company": "Inception42",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4485417508",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Senior Full-Stack Developer",
+      "company": "Ohana Development",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4499979680",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (44% fit)"
+    },
+    {
+      "title": "Technical Recruiter & Executive Assistant to the CEO",
+      "company": "20Five",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=99f4468da1d9a6cf",
+      "source": "indeed",
+      "reason": "Weak match for this resume (15% fit)"
+    },
+    {
+      "title": "UX Designer - Digital Program",
+      "company": "Ascensus",
+      "location": "Pennsylvania, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502278390",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer - Supply",
+      "company": "Expedia Group",
+      "location": "Austin, TX, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501447031",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer III - Supply",
+      "company": "Expedia Group",
+      "location": "Austin, TX, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501436364",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead Designer - UX",
+      "company": "United Airlines",
+      "location": "Chicago, IL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502282112",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Principal Product Designer",
+      "company": "Octave",
+      "location": "Madison, WI, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501432586",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Designer - Product",
+      "company": "Shopee",
+      "location": "Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4479962465",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Experience Designer III",
+      "company": "eBay",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4500339883",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UI/UX Designer",
+      "company": "Manulife",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4500994040",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer II",
+      "company": "Elsevier",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4501243490",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead UX Designer",
+      "company": "Office Depot",
+      "location": "Boca Raton, FL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501254704",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "UX/Product Designer - (Barcelona hybrid)",
+      "company": "Wizeline",
+      "location": "Barcelona, Catalonia, Spain",
+      "url": "https://www.linkedin.com/jobs/view/4472822175",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer Kruidvat",
+      "company": "AS Watson Benelux",
+      "location": "Renswoude, Utrecht, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4466850752",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Designer til et sterkt fagmiljø",
+      "company": "Gjensidige",
+      "location": "Oslo, Oslo, Norway",
+      "url": "https://www.linkedin.com/jobs/view/4500310992",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead UX Designer",
+      "company": "athenahealth",
+      "location": "Boston, MA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502257247",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "プロダクトデザイナー　　リモートワークあり！クラウドサービスの開発企業でプロダクトデザインのお仕事 [AQ-30952]",
+      "company": "Aquent",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4499979365",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "ELEVI Associates",
+      "location": "Washington, DC, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502251660",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "PSC Biotech® Corporation",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4501239171",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Wayflyer",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/162196-senior-product-designer-21",
+      "source": "jobicy",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Europe\")"
+    },
+    {
+      "title": "Senior Product Designer, AI",
+      "company": "MaintainX",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/155335-senior-product-designer-ai",
+      "source": "jobicy",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Canada\")"
+    },
+    {
+      "title": "Staff Product Designer (Contract)",
+      "company": "Flex",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/155321-staff-product-designer-contract",
+      "source": "jobicy",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"USA\")"
+    },
+    {
+      "title": "Product Designer UX/UI (m/w/d), Teil- oder Vollzeit, Remote",
+      "company": "AZAV Pilot",
+      "location": "Germany",
+      "url": "https://himalayas.app/companies/azav-pilot/jobs/product-designer-ux-ui-m-w-d-teil-oder-vollzeit-remote?utm_source=api",
+      "source": "himalayas",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Germany\")"
     }
   ]
 }
