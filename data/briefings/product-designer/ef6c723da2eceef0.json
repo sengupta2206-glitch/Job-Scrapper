@@ -1,0 +1,98 @@
+{
+  "id": "ef6c723da2eceef0",
+  "url": "https://www.linkedin.com/jobs/view/4501947781",
+  "slug": "product-designer",
+  "title": "Associate Vice President - Experience Design",
+  "company": "Rakbank",
+  "location": "United Arab Emirates",
+  "generated_at": "2026-12-15T08:31:40.160941+00:00",
+  "model": "gemini-flash-lite-latest",
+  "fit": {
+    "available": true,
+    "requirements": [
+      {
+        "requirement": "10+ years of experience in Experience Design, UX/UI Design, or Product Design within digital, financial services, or consumer-facing organizations",
+        "type": "must",
+        "status": "met",
+        "evidence": "Product designer specialising in telecom, banking and fintech self-service products, with 15+ years across mobile technology, government, healthcare and sports.",
+        "blocking": false
+      },
+      {
+        "requirement": "Proven leadership experience managing and mentoring design teams in Agile environments",
+        "type": "must",
+        "status": "met",
+        "evidence": "Principal and Head of Center of Excellence, UX and Mobility 2015 – 2017 ... Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams.",
+        "blocking": false
+      },
+      {
+        "requirement": "Strong experience working within Agile, squad-based delivery models and cross-functional teams",
+        "type": "must",
+        "status": "met",
+        "evidence": "Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff.",
+        "blocking": false
+      },
+      {
+        "requirement": "Deep understanding of Personal Banking customer journeys, digital channels, and regulatory considerations",
+        "type": "must",
+        "status": "met",
+        "evidence": "Banking and fintech: JPMorgan Chase, Citibank, S&P, State Street, Broadidge, Lloyds Banking Group, FAB, ADCB, ADIB, Al Hilal Bank, Finance House, EmPay UAE",
+        "blocking": false
+      },
+      {
+        "requirement": "Demonstrated expertise in developing, implementing, and governing design systems at scale",
+        "type": "must",
+        "status": "met",
+        "evidence": "Core team member on enterprise design systems for Lloyds Banking Group, BP, BT and PwC.",
+        "blocking": false
+      }
+    ],
+    "add": [
+      "{'requirement': 'Leadership experience managing and mentoring design teams', 'action': 'Highlight leadership and mentorship of design practitioners more explicitly under current or past senior roles to match the AVP/VP management expectations.'}",
+      "{'requirement': 'Design system governance', 'action': 'Emphasize experience in governing design systems in addition to building them for enterprise clients like Lloyds and PwC.'}",
+      "{'requirement': 'Personal Banking customer journeys', 'action': \"Explicitly mention personal banking and retail financial journeys from the candidate's work with FAB, ADCB, ADIB, and Finance House.\"}",
+      "{'requirement': 'AI-enabled customer experiences', 'action': \"Connect the candidate's existing AI-native design workflow and work with Saal.ai to the requirement for exploring and championing AI-enabled customer experiences.\"}"
+    ],
+    "summary": "Out of 5 key requirements evaluated, 5 are met, 0 are partly met, and 0 are not met."
+  },
+  "screening": {
+    "available": true,
+    "score": 88,
+    "parts": [
+      {
+        "label": "Required items met",
+        "detail": "5 met, 0 partly, 0 not, of 5",
+        "value": 100,
+        "weight": 0.5
+      },
+      {
+        "label": "ATS keyword match",
+        "detail": "share of the posting's scan terms found in the resume",
+        "value": 62,
+        "weight": 0.3
+      },
+      {
+        "label": "Seniority match",
+        "detail": "level asked for vs level shown in the resume",
+        "value": 95,
+        "weight": 0.2
+      }
+    ],
+    "formula": "100 x 0.5 + 62 x 0.3 + 95 x 0.2 = 88",
+    "blocking": []
+  },
+  "research": {
+    "grounded": false,
+    "sections": {
+      "voices": "Not found",
+      "salary": "Not found",
+      "issues": "Not found",
+      "questions": "Not found",
+      "selected": "Not found",
+      "rejected": "Not found",
+      "before": "Not found"
+    },
+    "sources": [],
+    "queries": [],
+    "note": "Web research could not be run for this briefing (HTTP 429)."
+  }
+}
