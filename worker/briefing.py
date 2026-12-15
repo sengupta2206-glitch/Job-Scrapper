@@ -320,6 +320,22 @@ def search_fallback(api_key: str, job: dict, empty: dict, why: str) -> dict:
             found.append(r)
         time.sleep(1.5)
     found = found[:28]
+    # Second check, by reading: drop excerpts about a same-named product, place or other company.
+    if found:
+        try:
+            listing = "\n".join(f"[{i + 1}] {r['uri']} | {r['title']} | {r['text'][:300]}" for i, r in enumerate(found))
+            verdict = _call_gemini_obj(api_key, (
+                f'The employer is "{company}" ({loc}). What it posted: "{title}". About the role: '
+                f'"{(job.get("description") or "")[:400]}"\n\nFor each numbered search result below decide '
+                "whether it is about THIS organisation as an employer or business (its reviews, interviews, pay, "
+                "jobs, news or own website). A result about a different company, a product, a place or anything "
+                'else that merely shares the name is not. Return ONLY JSON: {"keep": [numbers to keep]}\n\n' + listing))
+            keep = {int(n) for n in verdict.get("keep") or [] if str(n).isdigit()}
+            print(f"relevance check: kept {len(keep)} of {len(found)}")
+            found = [r for i, r in enumerate(found, 1) if i in keep]
+            time.sleep(4)
+        except Exception as e:
+            print(f"relevance check skipped: {str(e)[:100]}")
     print(f"keyless search: {len(found)} company-specific results from {len(queries)} searches")
     if not found:
         return {"grounded": False, "sections": empty, "sources": [], "queries": queries,
