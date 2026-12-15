@@ -5,23 +5,23 @@
   "title": "Associate Vice President - Experience Design",
   "company": "Rakbank",
   "location": "United Arab Emirates",
-  "generated_at": "2026-12-15T08:36:39.288906+00:00",
+  "generated_at": "2026-12-15T08:41:49.900828+00:00",
   "model": "gemini-flash-lite-latest",
   "fit": {
     "available": true,
     "requirements": [
       {
-        "requirement": "10+ years of experience in Experience Design, UX/UI Design, or Product Design within digital, financial services, or consumer-facing organizations",
+        "requirement": "10+ years of experience in Experience Design, UX/UI Design, or Product Design",
         "type": "must",
         "status": "met",
-        "evidence": "Product designer specialising in telecom, banking and fintech self-service products, with 15+ years across mobile technology...",
+        "evidence": "15+ years across mobile technology, government, healthcare and sports... Product designer specialising in telecom, banking and fintech self-service products",
         "blocking": false
       },
       {
         "requirement": "Proven leadership experience managing and mentoring design teams in Agile environments",
         "type": "must",
         "status": "met",
-        "evidence": "Principal, User Experience 2018 – 2021 ... Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams.",
+        "evidence": "Led the UX and Mobility Center of Excellence, creating shared standards, practices and ways of working across product teams.",
         "blocking": false
       },
       {
@@ -35,7 +35,7 @@
         "requirement": "Deep understanding of Personal Banking customer journeys, digital channels, and regulatory considerations",
         "type": "must",
         "status": "met",
-        "evidence": "Banking and fintech: JPMorgan Chase, Citibank, S&P, State Street, Broadridge, Lloyds Banking Group, FAB, ADCB, ADIB, Al Hilal Bank, Finance House...",
+        "evidence": "Banking and fintech: JPMorgan Chase, Citibank, S&P, State Street, Broadridge, Lloyds Banking Group, FAB, ADCB, ADIB, Al Hilal Bank, Finance House, EmPay UAE",
         "blocking": false
       },
       {
@@ -44,14 +44,21 @@
         "status": "met",
         "evidence": "Core team member on enterprise design systems for Lloyds Banking Group, BP, BT and PwC.",
         "blocking": false
+      },
+      {
+        "requirement": "Explore, validate, and champion AI-enabled customer experiences including personalization, intelligent guidance, and process automation",
+        "type": "nice",
+        "status": "met",
+        "evidence": "AI-native design: AI-assisted research synthesis and fact-checking, rapid prototyping with Claude and Claude Code, and MCP-connected design workflows.",
+        "blocking": false
       }
     ],
     "add": [
-      "{'requirement': 'Personal Banking customer journeys', 'action': \"Explicitly highlight retail and personal banking mobile app journeys under your banking clients to map directly to Rakbank's personal banking focus.\"}",
-      "{'requirement': 'Design Language System (DLS) governance', 'action': \"Use the exact term 'Design Language System' or design system governance when describing your work on enterprise design systems for Lloyds, BP, BT, and PwC.\"}",
-      "{'requirement': 'Mentoring design teams', 'action': 'Expand on the mentoring and direct line-management of junior and mid-level experience designers within your leadership experience at Wipro and Deloitte.'}"
+      "Highlight direct line-management experience of design team members to more explicitly address the leadership requirement.",
+      "Mention specific personal banking journeys (e.g., retail accounts, loans) to reinforce the Personal Banking domain experience.",
+      "Detail examples of Design Language System (DLS) governance and compliance management in past enterprise roles."
     ],
-    "summary": "Out of 5 key requirements evaluated, 5 are met, 0 are partly met, and 0 are not met."
+    "summary": "Out of 6 requirements, 6 are met, 0 are partly met, and 0 are not met."
   },
   "screening": {
     "available": true,
@@ -83,74 +90,54 @@
     "grounded": true,
     "mode": "excerpts",
     "sections": {
-      "voices": "Current and former employees describe RAKBANK as having a mixed culture, with some reviews stating the workplace culture is free and conducive to growth, while others report a blame culture, disrespectful management, and a lack of staff value where management prioritizes business people. Regarding workload and growth, multiple sources state there is no work-life balance, no salary increases, and no room for promotions or career progression. These insights are drawn from over 100 employee reviews across AmbitionBox, Glassdoor, and Indeed, spanning up to 2026. [5][6][7][11][12][14][15]",
-      "salary": "- AED 15,000 per month (listed for an Associate Vice President – Digital Product Owner role in Abu Dhabi, UAE). [10]\n- AED 55,000 to 80,000 a month (benchmarked for an Associate Vice President & Solution Architect-Wealth role via Michael Page). [9]\n- £72,702 to £80,780 (listed for an Associate Vice President - Experience Design role with an end date of July 21, 2026). [8]",
-      "issues": "- No salary increase or promotions: Appears in employee feedback on Glassdoor and AmbitionBox. [5][7]\n- Lack of work-life balance: Appears in employee reviews on Glassdoor and Indeed. [12][13]\n- Blame culture and poor management: Appears in employee reviews on Glassdoor and Indeed. [12][13]\n- Nationality bias and lack of staff value: Appears in employee feedback on Glassdoor. [11][15]",
-      "questions": "- An aptitude test and questions regarding banking products (reported by a Vice President candidate). [2]\n- Create a piece of work for assessment that took hours to complete (reported during an interview with 3 administrators). [4]",
-      "selected": "- Candidates get selected when they interview well, though employees note the company can sometimes hire the wrong people based solely on strong interview performance. [3]",
+      "voices": "Current and former employees on AmbitionBox rate the work culture at 2.9 out of 5 based on 106 responses from October 2025, and Glassdoor lists an overall employee rating of 2.8 out of 5 based on 121 reviews, indicating a below-average and average working experience respectively [3][6]. Some reviews from March 2024 describe working there as a fun experience with good team members and a great environment where people are grateful for the learning [5].",
+      "salary": "As an Associate Vice President with senior experience, you can expect to earn around $100,000 USD per year, which is approximately $6,666 USD per month [4].",
+      "issues": "Not found",
+      "questions": "- One Vice President candidate reported an aptitude test [1][2].\n- One Vice President candidate reported banking products questions [2].",
+      "selected": "Not found",
       "rejected": "Not found",
-      "before": "- Length and steps of the hiring process: Candidate reports describe the hiring process as usually short, consisting of one or two rounds, typically a one-on-one with the hiring manager, sometimes a case study, and an HR conversation. [1][2] Search listings put the average time from application to offer at roughly 24 to 27 days. [2]"
+      "before": "- Company size and stage: RAKBANK has 5,001 to 10,000 employees, started in 1976, and is headquartered in Ras Al Khaimah, United Arab Emirates [7][8].\n- Recent news: The company has 77 open jobs as of December 2026, with hiring having accelerated in November 2026 [8].\n- Length and steps of the hiring process: Candidate reports describe the interviews as usually short, consisting of one or two rounds, typically a one-on-one with the hiring manager, sometimes a case study, and an HR conversation [1][2]. Glassdoor search listings in mid-2026 put the average process at roughly 24 to 27 days from application to offer [1][2]."
     },
     "sources": [
       {
         "title": "[1] 10+ RAKBANK Interview Questions & Answers 2025 | AmbitionBoxRAKBANK Interview Experience & Questions (2026) | ",
-        "uri": "https://www.ambitionbox.com/interviews/rak-bank-interview-questions"
+        "uri": "https://www.ambitionbox.com/interviews/rak-bank-interview-questions",
+        "excerpt": "Jul 10, 2024 · RAKBANK Interview Questions and Answers Updated 6 Oct 2025 Popular Designations Relationship Officer Vice President Business Support Officer Credit Analyst Jun 24, 2026 · RAKBANK interview details: 10 interview questions and 9 interview reviews posted anonymously b"
       },
       {
         "title": "[2] RAKBANK Interview Process and Questions | Natively",
-        "uri": "https://heynatively.com/companies/rakbank"
+        "uri": "https://heynatively.com/companies/rakbank",
+        "excerpt": "6 days ago · RAKBANK interviews are usually short: candidate reports collected by AmbitionBox describe one or two rounds, typically a one-on-one with the hiring manager, sometimes a case study, and an HR conversation. Glassdoor's search listings in mid-2026 put the average at rou"
       },
       {
-        "title": "[3] RAKBANK Reviews: What Is It Like to Work At RAKBANK? | Glassdoor",
-        "uri": "/go/v1/Abg9Gc-D8lfIayD78AH-iXE0QcqX7t5uFX1xKtdGg_eoQ6jzzbTCw_xCjKZfyWjh9dYGa3sToILwV_OG1jRPjiqTF8JPk6LCeUWltbbObIEW7G261Yw780A4Ss8yluC-Z2AW0oTAKp4o9sLnHjQKlbdJ2Clb4HTxOTaL1scFaLepv5XeP1o_8iQJKtyZMrzXo2vToxVXRA4idGMLQzTvJ01wD4U_s7QZGxlm4HQcKwsDAg"
+        "title": "[3] RAKBANK Reviews (121): Pros & Cons of Working At ... - GlassdoorRAKBANK Reviews by 100+ Employees | Rated 3.3/",
+        "uri": "https://www.glassdoor.com/Reviews/RAKBANK-Reviews-E393180.htm",
+        "excerpt": "121 RAKBANK reviews. A free inside look at company reviews and salaries posted anonymously by employees. Oct 4, 2025 · Work culture at RAKBANK is rated 2.9 out of 5 by 106 employees on AmbitionBox, indicating a below-average environment. Work culture encompasses aspects like coll"
       },
       {
-        "title": "[4] RAKBANK - Good company | Glassdoor",
-        "uri": "/go/v1/Abg9Gc-D8lfIayD78AH-iXE0QcqX7t5uFX1xKtdGhPLWgfZHoCbbCjakuU9_450PQNFfjnEQ_yR6NM0jOmEF2ah6hc94nQmEvwwDfzL3LZ4lkKQXvi1z1_mSPrNrgvxEwHpCB9ErHCy6lnaYLnxyWxfI2IUVdk3rCoa8ObJIxHWDwh94VBv44E6jm5i0pEqxLuBm8jKj4sGAdGCTaX2Hh-YUMY92bjucdvpOd1KbomkUvIlJf0NDxVHuLLlqUyaqqfChCQ"
+        "title": "[4] RAKBANK Salaries by 400+ Employees (Updated 2025)Associate Vice President – Payments Processing Hub at Rakbank",
+        "uri": "https://www.ambitionbox.com/salaries/rak-bank-salaries",
+        "excerpt": "Nov 1, 2025 · Latest salaries by RAKBANK employees 5d ago Associate Vice President 20 years exp. ₹50 Lakhs 1w ago Brach Operation Manager 15 years exp. Salary Overview As an associate vice president – payments processing hub in United Arab Emirates, with senior (5+ years) experie"
       },
       {
-        "title": "[5] RAK BANK Customer Service Reviews | Glassdoor",
-        "uri": "/go/v1/Abg9Gc-D8lfIayD78AH-iXE0QcqX7t5uFX1xKtdGhcHyq_HxMAmnG0O1jZU67Oj8H4KXlnIxWYgZzLUbd0GCyeN5ftNouNsneeIehmphQFVf4Iwx5GOjeZb9UXcmGEJGzKFY0ZWBPHcfo4jE_0Y53JDEJ0iWcbayEm2DHswJ0rgwUFJODcVdYUAV8W_Me0ZdA6RtZtVwTTCK0pg0kqFuKRbwg_ZtKC2ofvkSJva-2kZfbI2plqX0Vf8Blo4KZBnRQYM-Ip842dMuo8gGjTj7DQc"
+        "title": "[5] RAKBANK Work Culture Reviews by 6 Employees | AmbitionBoxWorking at RAKBANK: Employee Reviews about Culture - ",
+        "uri": "https://www.ambitionbox.com/reviews/rak-bank-work-culture-reviews-177166",
+        "excerpt": "Mar 25, 2024 · RAKBANK Work Culture Reviews by current and past employees about salary & benefits work culture skill development career growth job security work-life balance and more. Read more about working at RAKBANK Work Culture. working at rakbank was a fun experience, I was "
       },
       {
-        "title": "[6] RAKBANK Reviews by 100+ Employees | Rated 3.3/5 | AmbitionBox",
-        "uri": "/go/v1/ASSpBq2rAJhvayD78AGYxmjGtXqqV18NWsXzykK_gDQcDn3U71doLbqf9DEmULiCzq_z-6REv1o0bLwT38b9nr9jU4Ign7yYszC464J5dYRvH97VnbsIBolfIDL5sFcX4hWcz7XiaxNVho8Zf-fJg6d9pafuATlP2h3QDxcUVrsN9bKjNa-6tdQuBuK7XTe65yrTXVicylRfLO9tGkgXlSqf_ioqRwY"
+        "title": "[6] Working at RAKBANK: Employee Reviews about Culture - IndeedRAKBANK Reviews by 100+ Employees | Rated 3.3/5 | A",
+        "uri": "https://ae.indeed.com/cmp/Rakbank/reviews?ftopic=culture",
+        "excerpt": "working at rakbank was a fun experience, I was happy to work with good team members, the environment was great and I'm so grateful for the experience and the people that I met and learned from.... Oct 4, 2025 · Work culture at RAKBANK is rated 2.9 out of 5 by 106 employees on Amb"
       },
       {
-        "title": "[7] Life at RAKBANK: Culture, Salary, Reviews, Interviews & more",
-        "uri": "/go/v1/ASSpBq2rAJhvayD78AGYxmjGtXqqV18NWsXzykK_ghkuyX03iEIEb3aIUtHQUHW6JTpugWs0beAXpzETPs5ZTq1wUfQo22Na439IZH9_1KZ9mJoyz7ZDzJ6dvJmnNQnZHPzQB7GanJYKcKmpfJRBJ7ZP7FLkV7vo4fc2oig6c1kdpIIL_CBWxd9Q8aRFKQZhqziiTfCZflVZT_Aq5AT-bVJZE3Mvbk3eDA"
+        "title": "[7] RAKBANK Careers UAE – New Job Openings 2026 - EHSS.AESearch Jobs - Rak Bank Career Site CareersRAKBANK — Open ",
+        "uri": "https://ehss.ae/rakbank-careers-in-uae-new-job-openings/",
+        "excerpt": "RAKBANK, or the National Bank of Ras Al-Khaimah, started in 1976 and is in Ras Al-Khaimah. They provide various banking and financial services to individuals, businesses, and corporations in the UAE and globally. They offer services like retail banking, corporate banking, investm"
       },
       {
-        "title": "[8] Associate Vice President - Experience Design — RAKBANK · freehire",
-        "uri": "/go/v1/AcIB2r55hqcAayD78AFiuguN90UEgOklsH8-ZI-ygdC1kv5zdyW7_Df5_c4V1jF5PR2_C2LCsxIl58pC8NIzsDh4deqZ5FPULvn4UFEa6w6IlosJrirb51GPxNuoheEv0BWVUfav_DcMQ1Vv-ea-puzoxqAODMlmBoAXh3_DotMNeKZj_in7mboIkJ5XoVjWry7Tt36FIt0gNg6AeGXuPygFl-eg6c1rCsjMQxxBZQtIG3v6y8R3Qai9_MkVmoTtLGfoYcJqBg"
-      },
-      {
-        "title": "[9] Associate Vice President & Solution Architect-Wealth at RAKBANK",
-        "uri": "/go/v1/AcIB2r55hqcAayD78AFiuguN90UEgOklsH8-ZI-ygpUtiXf7pynwyfqJg2BssEiVv4sBARfmGPlWI-GEm476Vg85IkZiLfSE68z33CXssxd5xq9uIEUm6Sk1970Ui3B9gifOI3qPt14ig4_CHVV2ch6jMI9jYiA9JQjq892pH9-FWLKqHrr_6m8L1UW6OMIek0XVBopu50dHahkcQ21lHQ4TsmqXEB2fqke3a3P8b3pwGrLfdQElNZT_z3Iz2maS_f-qlgVrs4dtINZG9Q8"
-      },
-      {
-        "title": "[10] Associate Vice President – Digital Product Owner — RAKBANK · freehire",
-        "uri": "/go/v1/AcIB2r55hqcAayD78AFiuguN90UEgOklsH8-ZI-yhHXfb8bb1pk_xq8yyd3b95yeNx5xYFV9DeP5vFl2BmdLQjSvXXvxeRzU7PsuPYyebrnJCE_kDMse_gkpAEV6SUidKvTy8beRPqiSNsn8tMaSPRmb43tOc2BOR4bB2QzgbIago4Dy_VfHMxFonbU0xdy-qs7wgfRMs4pBWBlK831RJrTLr8yYPesmpD9igcxsTLg1sjp6IoXt9Tm_MpQNvIOKuMLXgtEyrj510AM"
-      },
-      {
-        "title": "[11] 10+ RAKBANK Interview Questions & Answers 2026 | AmbitionBox",
-        "uri": "/go/v1/Absa3dGxnqakayD8LAF6K5ihwTY-ygSBwNDKTAhhjUUtEmgTZQ4kIQgHO4kUpTKjh3XxABfJwd1t7UMDaoK0oFKa7YZKnFQdQEV7rompAnJleYgLpU7nfbSBlT3gLHg_BRgfue-hlIttcyRnDjzklXRYREXsLIJc4DaKCKcKDg76Ab-Ja1PCnISI__D0ousw8RIOakjKWk758H4Z_ZBZ0a05ETcn-mybCq24zA2vYsBvr_MOHAc"
-      },
-      {
-        "title": "[12] RAKBANK Reviews (120): Pros & Cons of Working At RAKBANK | Glassdoor",
-        "uri": "/go/v1/AavjS7yTNHfMayD8LAFdSluTaxHHLooErCZQ6N0qgGtstglSGB0RjdiLjF6T3HGfCw6glvFQmST_qHHNFqWqjtwbvjwHypVlQFcEWq0y95iNDewLQmjJnPvSy2rAChLmXUgIRltfmadd5nvMi0WE4DDphYAx4u4xu0nC0fUfIMwkGFK28AJe1qbeSKHcgHQ5XE8p2bPV1KlSdzcm_ktbNslBGljXOgQfeNIqnBlR8A0"
-      },
-      {
-        "title": "[13] Working at RAKBANK: 110 Reviews | Indeed.com",
-        "uri": "/go/v1/AavjS7yTNHfMayD8LAFdSluTaxHHLooErCZQ6N0qgT2D-AamoJ3TYTtlkqLRm8q8maaU7CQlC-wt80kl7dCMQbsHhlADkfOUDjsFeaSztWuLQTvxG021-FhZdFejLKBp4_hPzHV7JCjvfnURvVJQug797zMCm7gQHKNBDPbbItmwAu_eKbfAUjWk71oYofWQ25jJMeifh9KAGKcC"
-      },
-      {
-        "title": "[14] Working at RAKBANK: Employee Reviews about Culture | Indeed.com",
-        "uri": "/go/v1/AavjS7yTNHfMayD8LAFdSluTaxHHLooErCZQ6N0qggZQLYbv8URiquFz7rFzTVKNvXJXdrt0YEiVBEYX1cWAkMLstFirinzTgVQQu0bkjz30bHYOjK5T2rn0m_C_QS8HCWs01GpwR4v5mkGNq_MGg4xslQHcmYKSTqJ20DuvIFk_RHkiIUu7C5qZ_ulgrHLhsU_2_-V963XPibGppOkEYPe5RzW0fxcvJDUK"
-      },
-      {
-        "title": "[15] RAKBANK Q&A: What is the company culture at RAKBANK? | Glassdoor",
-        "uri": "/go/v1/AavjS7yTNHfMayD8LAFdSluTaxHHLooErCZQ6N0qhL3iCjM1f6ObbJbuTADkd29p-5KkQvkOAl4QFgKcz1nn2CPh6lz_juRRXndgVXu-gD4S0U8LzCTNiDwstRM60GOZHCYP5ZsahMk-IGaU8Q2GSWaYc10qNEW1Ox5sGZplAHKJqh6y4lHdWR4KIxBndUs9FBpT6kN0zFGrdBkvsTrwtukZffLpNVJOnH1KgSUw4gRlCQKyAWYB"
+        "title": "[8] RAKBANK — Open Jobs, Headcount & Hiring Trends (Dec 2026)",
+        "uri": "https://jobspipe.dev/hiring/rakbank.ae",
+        "excerpt": "Is RAKBANK hiring? 77 open roles, headcount and hiring trend RAKBANK has 77 open jobs as of 2 Dec 2026, with 26 added in the last 30 days. The company has 5,001–10,000 employees and is headquartered in Ras Al Khaimah, United Arab Emirates. It is hiring most in Finance & Accountin"
       }
     ],
     "queries": [
@@ -162,6 +149,6 @@
       "\"Rakbank\" working there culture management reviews",
       "\"Rakbank\" company news hiring United Arab Emirates"
     ],
-    "note": "Built from search-result excerpts of 15 pages (the numbers in brackets match the sources below). Excerpts are short, so open a source before relying on a point."
+    "note": "Built from search-result excerpts of 8 pages (the numbers in brackets match the sources below). Excerpts are short, so open a source before relying on a point."
   }
 }
