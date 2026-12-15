@@ -5,7 +5,7 @@
   "title": "Senior Product Designer",
   "company": "Tentwenty",
   "location": "United Arab Emirates",
-  "generated_at": "2026-12-15T08:44:24.755108+00:00",
+  "generated_at": "2026-12-15T08:48:36.925891+00:00",
   "model": "gemini-flash-lite-latest",
   "fit": {
     "available": true,
@@ -28,14 +28,14 @@
         "requirement": "Create user flows, wireframes, prototypes, and high-fidelity UI designs",
         "type": "must",
         "status": "met",
-        "evidence": "User research, user flows and end-to-end product functionality enhancement.",
+        "evidence": "Work in agile squads with product and engineering; Figma design, product prototyping and developer handoff.",
         "blocking": false
       },
       {
         "requirement": "Think strategically about features, usability, and product direction",
         "type": "must",
         "status": "met",
-        "evidence": "Chose to return to hands-on product design in 2021 after leading design practices at Deloitte, Wipro and Virtusa.",
+        "evidence": "Principal, User Experience... Product design and design delivery lead on client engagements, from discovery research to final designs...",
         "blocking": false
       },
       {
@@ -49,14 +49,14 @@
         "requirement": "Present and explain design decisions clearly to internal teams and clients",
         "type": "must",
         "status": "met",
-        "evidence": "Scoped, estimated and pitched design engagements with sales and delivery teams.",
+        "evidence": "Design delivery and pre-sales (a small share of the role): scoped, estimated and pitched design engagements with sales and delivery teams.",
         "blocking": false
       },
       {
         "requirement": "Identify UX issues and propose smart, practical solutions",
         "type": "must",
         "status": "met",
-        "evidence": "Run pre-design research: anonymised online community research, AI-assisted competitive and comparative analysis",
+        "evidence": "User research, user flows and end-to-end product functionality enhancement.",
         "blocking": false
       },
       {
@@ -70,7 +70,7 @@
         "requirement": "Ensure a high level of craft, consistency, and attention to detail throughout the product",
         "type": "must",
         "status": "met",
-        "evidence": "Designed after-sales experiences for the du app used by 8M+ customers across the UAE...",
+        "evidence": "Designed after-sales experiences for the du app used by 8M+ customers across the UAE... each release tied to a retention, upsell or cost-to-serve goal.",
         "blocking": false
       },
       {
@@ -82,10 +82,10 @@
       }
     ],
     "add": [
-      "Mention web design experience more explicitly to fully match the requirement to lead digital products across web and mobile.",
-      "Add explicit mention of wireframing and prototyping deliverables to align with the user flows, wireframes, prototypes, and high-fidelity UI designs requirement."
+      "Explicitly mention web design experience to directly address the requirement to design digital products across web and mobile.",
+      "Highlight specific wireframing experience to match the requirement for user flows, wireframes, prototypes, and high-fidelity UI designs."
     ],
-    "summary": "The candidate meets 10 requirements, partly meets 0 requirements, and does not meet 0 requirements."
+    "summary": "Out of 10 requirements evaluated, 10 are met, 0 are partly met, and 0 are not met."
   },
   "screening": {
     "available": true,
@@ -118,23 +118,43 @@
     "mode": "excerpts",
     "sections": {
       "voices": "Not found",
-      "salary": "- Tentwenty Senior Designer in Dubai: $0 [1]\n- Tentwenty Senior Designer in Dubai: [salary] [2]",
+      "salary": "- The average salary for a Senior Designer is ₹11,00,000 per year (estimate) in India [2].",
       "issues": "Not found",
       "questions": "Not found",
       "selected": "Not found",
       "rejected": "Not found",
-      "before": "Not found"
+      "before": "- Company size and stage: Tentwenty is a digital agency located in Dubai, UAE, offering services including web development, mobile apps, UI/UX design, ecommerce, SaaS solutions, and digital marketing, and driving innovative solutions across the Middle East [3][4][5].\n- The length and steps of the hiring process: Candidates give an average difficulty score of 1.5 out of 5 for their job interview, and 50% of job seekers rate their interview experience as positive [1]."
     },
     "sources": [
       {
-        "title": "[1] Tentwenty* Senior Designer Salaries - Glassdoor",
-        "uri": "https://www.glassdoor.co.in/Salary/Tentwenty-Senior-Designer-Salaries-E1628204_D_KO10,25.htm",
-        "excerpt": "Average salaries for Tentwenty Senior Designer: $0. Tentwenty salary trends based on salaries posted anonymously by Tentwenty employees."
+        "title": "[1] Tentwenty* Reviews (26): Pros & Cons of Working At Tentwenty*Working at Tentwenty* | GlassdoorTentwenty*: 3 pe",
+        "uri": "https://www.glassdoor.com/Reviews/Tentwenty-Reviews-E1628204.htm",
+        "excerpt": "Glassdoor has 26 Tentwenty* reviews submitted anonymously by Tentwenty* employees. Read employee reviews and ratings on Glassdoor to decide if Tentwenty* is right for you. 50% of job seekers rate their interview experience at Tentwenty* as positive. Candidates give an average dif",
+        "firsthand": true
       },
       {
-        "title": "[2] Tentwenty* Senior Designer Salaries in Dubai | Glassdoor",
-        "uri": "https://www.glassdoor.com/Salary/Tentwenty-Senior-Designer-Dubai-Salaries-EI_IE1628204.0,9_KO10,25_IL.26,31_IC2204498.htm",
-        "excerpt": "Average salary for Tentwenty* Senior Designer in Dubai: [salary]. Based on 2 salaries posted anonymously by Tentwenty* Senior Designer employees in Dubai."
+        "title": "[2] Tentwenty* Senior Designer Salaries - Glassdoor",
+        "uri": "https://www.glassdoor.co.in/Salary/Tentwenty-Senior-Designer-Salaries-E1628204_D_KO10,25.htm",
+        "excerpt": "The average salary for a Senior Designer is ₹11,00,000 per year (estimate) in India, which is Infinity% higher than the average Tentwenty* salary of $0 per year (estimate) for this job.",
+        "firsthand": false
+      },
+      {
+        "title": "[3] Join Our Creative Digital Team | Careers | Tentwenty Digital ...",
+        "uri": "https://tentwenty.com/careers",
+        "excerpt": "Explore open roles at Tentwenty in Dubai. Join our team of web developers, designers, and digital experts driving innovative solutions across the Middle East.",
+        "firsthand": false
+      },
+      {
+        "title": "[4] Websites, Mobile Apps & AI | Tentwenty Digital Agency Dubai UAE",
+        "uri": "https://tentwenty.com/",
+        "excerpt": "Tentwenty is a digital agency in Dubai, UAE offering web development, mobile apps, UI/UX design, ecommerce, Saas solutions, and digital marketing services.",
+        "firsthand": false
+      },
+      {
+        "title": "[5] tentwenty digital agency - LinkedIn",
+        "uri": "https://www.linkedin.com/company/tentwenty",
+        "excerpt": "We create digital growth opportunities in the Middle East. At TenTwenty, we believe that the effective interplay between design and functionality is what sets our digital products (web and mobile...",
+        "firsthand": false
       }
     ],
     "queries": [
@@ -146,6 +166,6 @@
       "\"Tentwenty\" working there culture management reviews",
       "\"Tentwenty\" company news hiring United Arab Emirates"
     ],
-    "note": "Built from search-result excerpts of 2 pages (the numbers in brackets match the sources below). Statements without a source, figures not present in the source, and interview or culture points not taken from employee or candidate reports were removed automatically."
+    "note": "Built from search-result excerpts of 5 pages (the numbers in brackets match the sources below). Statements without a source, figures not present in the source, and interview or culture points not taken from employee or candidate reports were removed automatically."
   }
 }
