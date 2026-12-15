@@ -194,21 +194,31 @@ def run_research(api_key: str, job: dict) -> dict:
             "tools": [{"google_search": {}}],
             "generationConfig": {"temperature": 0.2}}
     resp, last = None, ""
-    for attempt in range(3):
-        r = requests.post(GEMINI_URL.format(model=DEFAULT_MODEL), params={"key": api_key},
-                          json=body, timeout=180)
-        if r.status_code in (429, 500, 503):
+    # Search grounding has its own quota per model, so try each model in turn.
+    models = [m.strip() for m in os.environ.get(
+        "GEMINI_SEARCH_MODELS", f"{DEFAULT_MODEL},gemini-flash-latest").split(",") if m.strip()]
+    for model in models:
+        for attempt in range(2):
+            r = requests.post(GEMINI_URL.format(model=model), params={"key": api_key},
+                              json=body, timeout=180)
+            if r.status_code == 200:
+                resp = r.json()
+                break
+            try:
+                msg = (r.json().get("error") or {}).get("message", "")[:300]
+            except Exception:
+                msg = r.text[:300]
             last = f"HTTP {r.status_code}"
-            time.sleep(25 * (attempt + 1))
-            continue
-        if r.status_code >= 400:
-            last = f"HTTP {r.status_code}: {r.text[:200]}"
+            print(f"search grounding on {model}: HTTP {r.status_code} {msg}")
+            if r.status_code not in (429, 500, 503) or "quota" in msg.lower():
+                break                                   # not a temporary condition for this model
+            time.sleep(30)
+        if resp is not None:
             break
-        resp = r.json()
-        break
     if resp is None:
         return {"grounded": False, "sections": empty, "sources": [], "queries": [],
-                "note": f"Web research could not be run for this briefing ({last})."}
+                "note": f"Web research could not be run for this briefing ({last}). "
+                        "Nothing is shown rather than guessing."}
 
     cand = (resp.get("candidates") or [{}])[0]
     text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []))
