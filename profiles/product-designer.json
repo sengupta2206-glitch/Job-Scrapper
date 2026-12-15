@@ -1,7 +1,9 @@
 {
   "name": "Product Designer",
   "keywords": "product designer, interaction designer, UX designer",
-  "exclusions": [],
+  "exclusions": [
+    "Graphic Designer"
+  ],
   "home_country": "United Arab Emirates",
   "work_rights": [
     "United Arab Emirates"
