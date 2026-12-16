@@ -1,0 +1,166 @@
+{
+  "id": "2943b56d4243c43c",
+  "url": "https://ae.indeed.com/viewjob?jk=191d602d22f9ffd3",
+  "slug": "design-intern",
+  "title": "UI/UX Design Intern",
+  "company": "innopalm",
+  "location": "Dubai, DU, United Arab Emirates",
+  "generated_at": "2026-12-16T07:30:52.551131+00:00",
+  "model": "gemini-flash-lite-latest",
+  "fit": {
+    "available": true,
+    "requirements": [
+      {
+        "requirement": "Lives in Dubai, UAE",
+        "type": "must",
+        "status": "met",
+        "evidence": "Dubai, United Arab Emirates",
+        "blocking": false
+      },
+      {
+        "requirement": "Legal right to work in UAE",
+        "type": "must",
+        "status": "met",
+        "evidence": "Lives in United Arab Emirates. Has the legal right to work only in: United Arab Emirates, India.",
+        "blocking": false
+      },
+      {
+        "requirement": "Looking for internship roles",
+        "type": "must",
+        "status": "met",
+        "evidence": "Looking for internship roles.",
+        "blocking": false
+      },
+      {
+        "requirement": "Currently studying UX, Interaction Design, Graphic Design, HCI or related degree, 3rd year or above",
+        "type": "must",
+        "status": "met",
+        "evidence": "B.Des in Interaction Design, JK Lakshmipat University, Jaipur, India, 2024 - Present",
+        "blocking": false
+      },
+      {
+        "requirement": "A portfolio with at least two digital product projects showing process",
+        "type": "must",
+        "status": "met",
+        "evidence": "Museum Discovery & Booking Platform (2023), Sustainable Menstrual Products Awareness Campaign (2025), Mood-Based Collaborative Music Platform (2025), Delivery Transparency Feature Redesign (2025), Kintsugi: Sustainable Living App (2026), So",
+        "blocking": false
+      },
+      {
+        "requirement": "Good Figma skills: auto layout, components and prototypes",
+        "type": "must",
+        "status": "met",
+        "evidence": "Figma (Proficient)",
+        "blocking": false
+      },
+      {
+        "requirement": "A good eye for spacing, typography and accessibility",
+        "type": "must",
+        "status": "met",
+        "evidence": "Visual Design | Grid Systems | Color Theory | Information Hierarchy | Composition",
+        "blocking": false
+      },
+      {
+        "requirement": "Arabic, and experience designing right-to-left layouts",
+        "type": "nice",
+        "status": "not",
+        "evidence": "",
+        "blocking": false
+      },
+      {
+        "requirement": "Basic HTML and CSS",
+        "type": "nice",
+        "status": "not",
+        "evidence": "",
+        "blocking": false
+      },
+      {
+        "requirement": "Interest in B2B, SaaS or AI products",
+        "type": "nice",
+        "status": "not",
+        "evidence": "",
+        "blocking": false
+      }
+    ],
+    "add": [
+      "Add explicit mentions of Figma auto layout, components, and prototypes to align with the required Figma skill description.",
+      "Highlight any experience with spacing, typography, and accessibility in the resume bullet points.",
+      "Add the portfolio link explicitly to the resume header or contact section to meet the application requirement."
+    ],
+    "summary": "The candidate meets 7 requirements, partly meets 0 requirements, and does not meet 3 requirements."
+  },
+  "screening": {
+    "available": true,
+    "score": 94,
+    "parts": [
+      {
+        "label": "Required items met",
+        "detail": "7 met, 0 partly, 0 not, of 7",
+        "value": 100,
+        "weight": 0.5
+      },
+      {
+        "label": "ATS keyword match",
+        "detail": "share of the posting's scan terms found in the resume",
+        "value": 80,
+        "weight": 0.3
+      },
+      {
+        "label": "Seniority match",
+        "detail": "level asked for vs level shown in the resume",
+        "value": 100,
+        "weight": 0.2
+      }
+    ],
+    "formula": "100 x 0.5 + 80 x 0.3 + 100 x 0.2 = 94",
+    "blocking": []
+  },
+  "research": {
+    "grounded": true,
+    "mode": "excerpts",
+    "sections": {
+      "voices": "Not found",
+      "salary": "Not found",
+      "issues": "Not found",
+      "questions": "Not found",
+      "selected": "Not found",
+      "rejected": "Not found",
+      "before": "- Company size and stage: innopalm is a custom software and AI development company in the UAE that builds web and mobile apps, internal platforms, AI and machine learning features, system integrations, SaaS platforms, and an AI compliance platform [2][3][4].\n- Recent news: As of December 2026, its open job adverts highlight the skills Azure and Kubernetes [1].\n- Length and steps of the hiring process: Not found, and its job adverts do not describe the interview steps [1]."
+    },
+    "sources": [
+      {
+        "title": "[1] innopalm Interview Process & Questions (Dec 2026) | Alion",
+        "uri": "https://alion.io/company/innopalm/interview",
+        "excerpt": "From 3 open job adverts of innopalm read by Alion on Dec 8, 2026. Its adverts do not describe the interview steps. The skills it asks for most: Azure and Kubernetes.",
+        "firsthand": false
+      },
+      {
+        "title": "[2] Custom Software & AI Development Company UAE | innopalm",
+        "uri": "https://www.innopalm.com/",
+        "excerpt": "Frequently asked questions What does innopalm build? Custom software and AI built around your problem: web and mobile apps, internal platforms, AI and machine learning features, and integrations between your existing systems. We do not resell ready-made products.",
+        "firsthand": false
+      },
+      {
+        "title": "[3] innopalm hiring Full-Stack Engineering Intern Job in Dubai ...",
+        "uri": "https://www.glassdoor.co.uk/job-listing/full-stack-engineering-intern-innopalm-JV_IC2204498_KO0,29_KE30,38.htm?jl=1010355051111",
+        "excerpt": "innopalm builds AI-powered software, SaaS platforms and apps for UAE enterprises, founders and consultancies. As a Full-Stack Engineering Intern, you work with our engineers on SaaS products from research to launch: building features across the front end, back end and database, a",
+        "firsthand": false
+      },
+      {
+        "title": "[4] innopalm hiring Senior AI Engineer Job in Dubai | Glassdoor",
+        "uri": "https://www.glassdoor.co.in/job-listing/senior-ai-engineer-innopalm-JV_IC2204498_KO0,18_KE19,27.htm?jl=1010346294718",
+        "excerpt": "innopalm is building an AI compliance platform on Microsoft Azure, and we are hiring a Senior AI Engineer to design and build its AI core: agents that turn documents into structured requirements, reasoning backed by cited sources, and an agent that proposes code changes for a per",
+        "firsthand": false
+      }
+    ],
+    "queries": [
+      "\"innopalm\" interview questions UI/UX Design Intern",
+      "\"innopalm\" interview experience glassdoor",
+      "\"innopalm\" employee reviews glassdoor ambitionbox indeed",
+      "\"innopalm\" UI/UX Design Intern salary",
+      "\"innopalm\" interview rejected reddit",
+      "\"innopalm\" working there culture management reviews",
+      "\"innopalm\" company news hiring Dubai"
+    ],
+    "note": "Built from search-result excerpts of 4 pages (the numbers in brackets match the sources below). Statements without a source, figures not present in the source, and interview or culture points not taken from employee or candidate reports were removed automatically."
+  }
+}
