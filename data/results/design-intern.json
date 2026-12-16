@@ -1,7 +1,7 @@
 {
   "profile": "Design Intern",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\", \"India\"], [], \"internship\", \"design-intern/Sananda_Sengupta_Resume_ATS.pdf\"]",
-  "generated_at": "2026-12-15T08:58:09.627190+00:00",
+  "generated_at": "2026-12-16T00:08:57.457704+00:00",
   "query": {
     "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
     "home_country": "United Arab Emirates",
@@ -22,17 +22,17 @@
       "graphic"
     ]
   },
-  "count": 37,
+  "count": 40,
   "resume": "Sananda_Sengupta_Resume_ATS.pdf",
   "resume_readable": true,
   "stats": {
-    "eligible": 29,
+    "eligible": 32,
     "unclear": 8,
     "pending": 0,
-    "filtered_out": 129,
+    "filtered_out": 138,
     "sources": {
-      "linkedin": 11,
-      "indeed": 26
+      "linkedin": 12,
+      "indeed": 28
     }
   },
   "jobs_newest_first": [
@@ -84,6 +84,49 @@
         "information architecture",
         "UI mockups",
         "interactive, clickable prototypes"
+      ]
+    },
+    {
+      "title": "UI/UX Design Intern",
+      "company": "innopalm",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "fulltime, internship",
+      "date_posted": "2026-12-15",
+      "is_remote": true,
+      "url": "https://ae.indeed.com/viewjob?jk=191d602d22f9ffd3",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "Dubai, UAE (hybrid) · 3-month internship · Unpaid, hands-on and project-based\n\ninnopalm builds AI-powered software, SaaS platforms and apps for UAE enterprises, founders and consultancies. As our UI/UX Design Intern, you work with our engineers to design the screens and flows people use in our SaaS products, from early research to designs ready for development.\n\nThis is not a course. You design for real products from day one, side by side with the team. You learn by doing, take on more as you grow, and get feedback on your work along the way.\n\n**The work**\n\n* Research users and competitors, and turn what you learn into user flows and wireframes.\n* Design high-fidelity screens and clickable prototypes in Figma.\n* Help build and maintain our design system and components.\n* Design dashboards and data-heavy screens, in English and Arabic (right-to-left).\n* Hand designs to developers with clear specs, and check what gets built.\n\n**You have**\n\n* Currently studying UX, Interaction Design, Graphic Design, HCI or a related degree, 3rd year or above.\n* A portfolio with at least two digital product projects, from university or your own time, showing your process and not only final screens.\n* Good Figma skills: auto layout, components and prototypes.\n* A good eye for spacing, typography and accessibility.\n* Curiosity about how products work, not only how they look.\n\n**A plus**\n\n* Arabic, and experience designing right-to-left layouts.\n* Basic HTML and CSS.\n* Interest in B2B, SaaS or AI products.\n\n**What you get**\n\n* Real experience designing live SaaS and AI products, for your portfolio.\n* Feedback on your designs from the team that builds them.\n* Exposure to the full product lifecycle, from research to launch.\n* A certificate of completion, plus a reference letter and LinkedIn recommendation for strong performers.\n* First consideration for paid roles at innopalm as the team grows.\n* A flexible hybrid schedule, fitted around your university timetable.\n\n**About this internship**\n\nThis is an unpaid, full-time internship for 3 months, run under a MOHRE student training permit. It is open to currently enrolled university students with a valid UAE residence visa and a no-objection letter from their university. We arrange the permit.\n\n**How to apply**\n\nApply here on Indeed with your CV and answer the screening questions, including the link to your work. We contact shortlisted applicants for a short task and an interview. Your CV is used only to assess you for this role and is never shared outside innopalm.\n\nApplication Question(s):\n\n* Do you currently hold a valid UAE residence visa that innopalm would not need to sponsor?\n* Share a link to your design portfolio, such as Behance, Dribbble, a Figma file or your own website.\n* Describe one design decision you changed after feedback.\n* How would you rate your Figma skills, including auto layout, components and prototypes, from 1 (beginner) to 5 (expert)?\n* What languages do you speak?\n* What is the earliest date you ",
+      "region_note": "",
+      "skills": 90,
+      "level": 100,
+      "domain": 85,
+      "fit": 92,
+      "why": "Strong match for UI/UX design internship in Dubai, matches candidate's skill set and location.",
+      "work_mode": "hybrid",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Design Intern",
+        "user flows",
+        "wireframes",
+        "Figma",
+        "design system",
+        "dashboards",
+        "prototypes",
+        "UX",
+        "Interaction Design",
+        "accessibility"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 80,
+      "ats_missing": [
+        "UI/UX Design Intern",
+        "dashboards"
       ]
     },
     {
@@ -221,6 +264,56 @@
         "UI/UX design",
         "User interfaces",
         "Mockups"
+      ]
+    },
+    {
+      "title": "UI/UX Designer Intern (Immediate Joiner)",
+      "company": "Osiris James Group LLC",
+      "location": "Remote, India",
+      "job_type": "parttime, contract",
+      "date_posted": "2026-11-16",
+      "is_remote": true,
+      "url": "https://in.indeed.com/viewjob?jk=0f57af7b53c9ac52",
+      "email": null,
+      "source": "indeed",
+      "salary": "INR 1.0-1.0",
+      "description": "We are looking for a creative and enthusiastic **UI/UX Design Intern** to join our team. This is an excellent opportunity for aspiring designers who want to gain hands-on experience working on real-world web and mobile application projects.\n\nCandidates who demonstrate exceptional performance, creativity, and reliability during the internship may be offered a **full-time position** based on successful performance evaluation.\n\nResponsibilities\n\n* Design intuitive and visually appealing web and mobile application interfaces.\n* Create wireframes, user flows, mockups, and interactive prototypes.\n* Collaborate with developers and team members to understand project requirements.\n* Ensure designs are user-friendly, responsive, and aligned with brand guidelines.\n* Improve designs based on feedback and usability considerations.\n* Assist in maintaining design systems and reusable UI components.\n* Research modern UI/UX trends and design best practices.\n\nRequirements\n\n* Basic understanding of UI/UX design principles.\n* Familiarity with **Figma**.\n* Basic knowledge of Adobe XD, Photoshop, or Illustrator is a plus.\n* Understanding of wireframing and prototyping.\n* Knowledge of responsive and mobile-first design.\n* Creative thinking and attention to detail.\n* Good communication and problem-solving skills.\n* Ability to learn quickly, work collaboratively, and meet deadlines.\n* A portfolio or academic/personal design projects showcasing your skills is preferred.\n\nWhat We Offer\n\n* Hands-on experience with real-world web and mobile projects.\n* Opportunity to work closely with developers and experienced team members.\n* Practical exposure to product design and design systems.\n* Guidance and mentorship to improve your design skills.\n* Internship certificate upon successful completion.\n* Opportunity for a full-time position based on performance.\n\n**Who Can Apply?**\n\nStudents, fresh graduates, and aspiring UI/UX designers who are passionate about designing user-friendly digital experiences and eager to learn.\n\nPay: ₹1.00 per hour\n\nWork Location: Remote",
+      "region_note": "",
+      "skills": 85,
+      "level": 100,
+      "domain": 85,
+      "fit": 90,
+      "why": "Great match for UI/UX internship skills and remote location matching candidate's eligible country (India).",
+      "work_mode": "remote",
+      "country": "India",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UI/UX Design Intern",
+        "web and mobile application",
+        "wireframes",
+        "user flows",
+        "mockups",
+        "interactive prototypes",
+        "Figma",
+        "Adobe XD",
+        "Photoshop",
+        "Illustrator",
+        "responsive",
+        "mobile-first design"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 42,
+      "ats_missing": [
+        "UI/UX Design Intern",
+        "web and mobile application",
+        "mockups",
+        "interactive prototypes",
+        "Adobe XD",
+        "Photoshop",
+        "mobile-first design"
       ]
     },
     {
@@ -1159,6 +1252,53 @@
         "customer onboarding",
         "pre-sales support",
         "pitch decks"
+      ]
+    },
+    {
+      "title": "2027 Knowledge Seekers Summer Internship Programme",
+      "company": "Knowledge E",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "job_type": "volunteer",
+      "date_posted": "2026-12-15",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4501483242",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "If you’re looking for an immersive internship experience and believe in our vision of a more knowledgeable world, you’ve come to the right place! Step into the world of e-libraries, evidence-based research, professional training, and academic publishing by joining the Knowledge Seekers Internship Programme.\n  \n  \nWe are now accepting applications for summer internships, which run from mid-May to mid-August. This internship is open to all university students, ideally located in the vicinity of Dubai, as it is based at our headquarters in Dubai, following a hybrid work model that combines in-office collaboration with flexible remote workdays.\n  \n  \nThe programme is designed to offer a high level of responsibility, a chance to develop a broad range of new skills, and a truly hands-on learning environment supported by expert and supportive mentorship. It’s an excellent opportunity to build your CV and prepare for success in any future career path.\n  \n  \nOur Internship Programme Offers You a Unique Opportunity To Gain Broad Experience From Working With Multiple Departments During The Internship Period. You Will Have The Chance To Work With Different Teams, Including Training And Digital Learning, Consulting, Publishing, Sales And Client Excellence, Marketing And Operations, And HR. Within Those Departments, Your Tasks Might Involve\n  \n  \n\n* Contributing to the full academic publishing cycle\n* Managing social media accounts\n* Creating blogs and other digital content\n* Supporting digital event management\n* Supporting training and digital learning content creation\n* In-depth market research and consultancy projects\n* Facilitating not-for-profit project development\n* Contributing to lead generation and pipeline tracking\n* Conducting market and competitor research\n* Contributing to internal communication and well-being activities\n* Researching best practices in talent management and development\n* Learn about the AI-driven research and digital library platform, its features, and target audience\n* Support marketing campaigns that promote access to academic research and AI tools\n\n**What You Can Expect**\n\n* Work alongside top-tier industry leaders and experts shaping the future\n* Dive into real-world projects that challenge and inspire, with mentorship designed just for you\n* Your work here won’t just be an experience—it will make a difference\n\nWhile there are no minimum requirements, what we look for in our interns are proficiency in the English language, good time management skills, familiarity with basic IT software, problem-solving skills and critical thinking, and most importantly, a passion for knowledge.\n  \n  \nTo apply, please visit our careers page at knowledge.com/career and apply now with your CV and motivation letter. Available spaces are limited, and the application is open until 31st January 2027.",
+      "region_note": "",
+      "skills": 50,
+      "level": 80,
+      "domain": 60,
+      "fit": 61,
+      "why": "General internship program in Dubai, though less targeted to pure UX than role 0.",
+      "work_mode": "hybrid",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Knowledge Seekers Summer Internship Programme",
+        "academic publishing",
+        "market research",
+        "digital content",
+        "training and digital learning",
+        "consulting",
+        "marketing",
+        "lead generation"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 0,
+      "ats_missing": [
+        "Knowledge Seekers Summer Internship Programme",
+        "academic publishing",
+        "market research",
+        "digital content",
+        "training and digital learning",
+        "consulting",
+        "marketing",
+        "lead generation"
       ]
     },
     {
@@ -2766,6 +2906,78 @@
       "url": "https://www.linkedin.com/jobs/view/4501072509",
       "source": "linkedin",
       "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Full-Stack Engineering Intern",
+      "company": "innopalm",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=e874bcb5d67953e5",
+      "source": "indeed",
+      "reason": "Weak match for this resume (31% fit)"
+    },
+    {
+      "title": "UI UX Intern",
+      "company": "Fireblaze AI School",
+      "location": "Nagpur, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4501822655",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Design Summer Intern 2027",
+      "company": "Gentex Corporation",
+      "location": "Zeeland, MI, USA",
+      "url": "https://www.linkedin.com/jobs/view/4498841301",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UXUI Intern",
+      "company": "NCS Group",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4492687403",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern",
+      "company": "Gravia",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4501467030",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Hiring for UX Research & UX Writer Interns",
+      "company": "Kotak Neo",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4500392623",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Full-Time Interns: Product, Growth, Ops & Design (Jan-June 2027), PPO Track",
+      "company": "Voy",
+      "location": "Delhi, India",
+      "url": "https://www.linkedin.com/jobs/view/4498413724",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Social Media Executive",
+      "company": "superkreatives",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=21ee8fe141db8395",
+      "source": "indeed",
+      "reason": "Weak match for this resume (38% fit)"
+    },
+    {
+      "title": "Sales Executive Intern",
+      "company": "Weskill.org",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=285839e8fdb7652f",
+      "source": "indeed",
+      "reason": "Weak match for this resume (31% fit)"
     }
   ]
 }

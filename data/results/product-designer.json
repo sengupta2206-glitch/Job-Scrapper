@@ -1,7 +1,7 @@
 {
   "profile": "Product Designer",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\"], [\"India\"], null, \"product-designer/Anindya_Sengupta_Resume_Telecom.pdf\"]",
-  "generated_at": "2026-12-15T09:00:49.723451+00:00",
+  "generated_at": "2026-12-16T00:12:36.584881+00:00",
   "query": {
     "keywords": "Product Designer, UX Research, UX Design, UX/UI, UX-UI",
     "home_country": "United Arab Emirates",
@@ -25,16 +25,60 @@
     "eligible": 49,
     "unclear": 1,
     "pending": 0,
-    "filtered_out": 257,
+    "filtered_out": 304,
     "sources": {
+      "indeed": 14,
       "linkedin": 28,
-      "indeed": 13,
       "weworkremotely": 3,
-      "bayt": 3,
+      "bayt": 2,
       "jobicy": 3
     }
   },
   "jobs_newest_first": [
+    {
+      "title": "UX/UI Design Lead - Wealth Management (Banking & Fintech)- 3 Months (Extendable)",
+      "company": "Robusta",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "temporary",
+      "date_posted": "2026-12-15",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=a1f3e9801ec5c430",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "We are looking for an experienced UX/UI Design Lead to lead the design of digital products and customer experiences within the banking and financial services sector, with a particular focus on Wealth Management.\n\nThe ideal candidate will combine strong UX/UI design expertise, strategic thinking, and team leadership capabilities, with a solid understanding of banking, fintech, and wealth management products.\n\n**Key Responsibilities**\n\n* Lead and manage a team of UX/UI designers, ensuring high-quality design deliverables.\n* Define and drive the UX/UI design strategy across digital products and platforms.\n* Oversee the end-to-end design process, from user research and wireframing to prototyping and final UI delivery.\n* Ensure intuitive, user-centric experiences across web and mobile applications.\n* Collaborate with Product Managers, Business Analysts, Developers, and other stakeholders.\n* Conduct user research, usability testing, and customer journey mapping.\n* Establish and maintain design systems and UX/UI standards.\n* Translate business requirements into effective design solutions.\n* Ensure designs align with business objectives and customer expectations, particularly within Wealth Management services.\n\n  \n**Requirements**  \n\n* 7+ years of experience in UX/UI or Product Design, with previous experience in a Lead or managerial role.\n* Strong experience in Banking, Financial Services, or Fintech.\n* Previous experience working on Wealth Management or Private Banking products and platforms is highly preferred.\n* Proven experience managing and mentoring a team of designers.\n* Strong portfolio demonstrating end-to-end UX/UI design projects.\n* Proficiency in Figma and other relevant design tools.\n* Strong understanding of UX research, wireframing, prototyping, design systems, and usability principles.\n* Excellent communication and stakeholder management skills.\n* Ability to translate complex business requirements into user-friendly digital experiences.",
+      "region_note": "",
+      "skills": 95,
+      "level": 100,
+      "domain": 95,
+      "fit": 96,
+      "why": "Perfect match for senior design leadership, fintech/banking domain, and local presence; candidate has extensive Principal-level UX/UI experience.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UX/UI Design Lead",
+        "Wealth Management",
+        "Banking",
+        "Financial Services",
+        "fintech",
+        "user research",
+        "wireframing",
+        "prototyping",
+        "design systems",
+        "Figma",
+        "customer journey mapping",
+        "leadership"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 92,
+      "ats_missing": [
+        "Wealth Management"
+      ]
+    },
     {
       "title": "Head of Product Design & Experience",
       "company": "ManpowerGroup",
@@ -414,6 +458,93 @@
       ]
     },
     {
+      "title": "Product Designer (Banking & Fintech)- 6 Months - RTG",
+      "company": "Robusta",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "temporary",
+      "date_posted": "2026-12-15",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=fe667ae63aee7baa",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "We are looking for an experienced Product Designer to create user-centered digital products by combining UX and UI design principles with business objectives. The ideal candidate should be capable of managing the end-to-end design process, from understanding user problems and defining solutions to delivering high-quality interfaces and collaborating with development teams.\n\n**Key Responsibilities**\n\n* Own the end-to-end design process, from discovery and research to final implementation.\n* Translate business requirements and user needs into functional and visually appealing digital solutions.\n* Create user journeys, wireframes, prototypes, and high-fidelity UI designs.\n* Collaborate closely with Product Managers, UX Researchers, and Developers.\n* Conduct usability testing and gather feedback to improve product experiences.\n* Maintain and contribute to design systems and UI consistency.\n* Balance user needs, technical feasibility, and business objectives.\n* Monitor product performance and continuously identify opportunities for improvement.\n\n **Requirements**\n\n* 4+ years of experience in Product Design or a similar role.\n* Strong experience in both UX and UI design.\n* Proficiency in Figma and prototyping tools.\n* Experience designing and launching digital products across web and mobile platforms.\n* Strong understanding of user-centered design, interaction design, and design systems.\n* Ability to work closely with cross-functional teams.\n* Banking, fintech, or financial services experience is highly preferred.",
+      "region_note": "",
+      "skills": 90,
+      "level": 95,
+      "domain": 90,
+      "fit": 92,
+      "why": "Strong match in product design, fintech/banking experience, and location; minor gap is exact fintech title preference.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Product Designer",
+        "UX and UI design",
+        "end-to-end design process",
+        "user journeys",
+        "wireframes",
+        "prototypes",
+        "high-fidelity UI designs",
+        "usability testing",
+        "design systems",
+        "Figma",
+        "Banking",
+        "fintech"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 83,
+      "ats_missing": [
+        "end-to-end design process",
+        "high-fidelity UI designs"
+      ]
+    },
+    {
+      "title": "UX Designer - Wealth Management (Banking & Fintech)- 3 Months (Extendable) - RTG",
+      "company": "Robusta",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "temporary",
+      "date_posted": "2026-12-15",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=dcaad9a5a5bc495d",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "We are looking for a skilled UX Designer to create intuitive, user-friendly, and engaging digital experiences. The ideal candidate will have experience in user research, interaction design, and usability testing, with the ability to translate business requirements and user needs into effective design solutions.\n\n**Key Responsibilities**\n\n* Conduct user research, interviews, and usability testing to understand user needs and behaviors.\n* Create user flows, wireframes, prototypes, and information architecture.\n* Design intuitive and user-friendly interfaces across web and mobile platforms.\n* Collaborate with Product Managers, UI Designers, and Developers to deliver seamless user experiences.\n* Identify usability issues and continuously improve existing digital products.\n* Ensure consistency across user journeys and alignment with UX best practices.\n* Translate complex business requirements into simple and effective user experiences.\n\n **Requirements**\n\n* 4+ years of experience in UX Design or a similar role.\n* Strong experience in user research, wireframing, prototyping, and usability testing.\n* Proficiency in Figma and other relevant design tools.\n* Understanding of user-centered design principles and interaction design.\n* Experience designing web and mobile applications.\n* Strong collaboration and communication skills.\n* Banking, fintech, or financial services experience is highly preferred.",
+      "region_note": "",
+      "skills": 90,
+      "level": 95,
+      "domain": 90,
+      "fit": 92,
+      "why": "Excellent match in UX design, wealth management/banking domains, and Dubai location; resume covers all required research and prototyping skills.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "UX Designer",
+        "user research",
+        "interaction design",
+        "usability testing",
+        "user flows",
+        "wireframes",
+        "prototypes",
+        "information architecture",
+        "Figma",
+        "Banking",
+        "fintech",
+        "financial services"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 100,
+      "ats_missing": []
+    },
+    {
       "title": "Design System Specialist – UI Focus",
       "company": "Salt Search Ltd",
       "location": "Dubai, United Arab Emirates",
@@ -785,6 +916,51 @@
       "note": "",
       "ats": null,
       "ats_missing": []
+    },
+    {
+      "title": "UX Lead (Dubai only, contract)",
+      "company": "Selecto",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-15",
+      "is_remote": true,
+      "url": "https://ae.indeed.com/viewjob?jk=dc0dbbe16d6ffe1d",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "If this position interests you, please apply exclusively through our website. **Applications submitted via other channels (e.g., phone calls or emails) will not be considered**. If your profile matches our requirements, our Recruitment Team will contact you as soon as possible with the next steps.\n\n**This position is only for a particular project, not a full time position.**\n\n**In this case, the social package** (sick leaves, days off, vacation, necessary equipment provision, etc) **is not covered by Selecto.**\n\n**PROJECTS**\n\nDescription: The UX Lead plays a key role in strengthening the client’s UX practice across digital products, platforms, campaigns and service-led experiences. Reporting into the Experience Director, this role supports the translation of business goals, user needs and strategic direction into clear, practical UX outputs.\n\nThe role spans user flows, information architecture, wireframes, prototypes, usability reviews, research synthesis, journey mapping, design documentation and UX quality control.\n\nThe role requires a strong, dependable practitioner who can lead UX workstreams day to day, support project teams with clarity and structure, and help embed more consistent UX standards across the department.\n\n**Domains**: Government, Charity, Retailers, Tourism.\n\n**Teams**: UI Designers, UX Designers, Content and Development teams, Product Managers, Design Directors.\n\n**Timeline**: **full time OR part time** (to be additionally discussed), 3-6 months with the possibility of prolongation\n\n**Location: Dubai, UAE only. There is a possibility of working from the client’s office once a week.**\n\n**Languages**: Fluent English.\n\nThis is a senior hands-on role. It requires someone who can operate independently, collaborate confidently across disciplines, guide junior talent where needed, and help ensure UX is considered earlier and more consistently across the client’s work.\n\nThe role is not limited to research or wireframe production. It exists to connect insight, behaviour, content, interaction design, accessibility, product logic and client objectives into digital experiences that are useful, usable and commercially effective.\n\n**KEY RESPONSIBILITIES**\n\n**UX Strategy & Experience Definition**\n\n* Translate briefs, business goals and user needs into clear UX direction, flows and recommendations, supporting the Experience Director in turning strategy into practical outputs.\n* Define user journeys, task flows, information architecture and interaction models.\n* Identify usability risks, journey gaps and friction points, and contribute to UX points of view, experience audits and opportunity maps.\n\n**UX Design Delivery**\n\n* Lead day-to-day UX design across assigned projects and accounts.\n* Create user flows, wireframes, low- to mid-fidelity prototypes, journey maps, sitemaps and UX specifications.\n* Partner with UI designers so visual design is built on strong UX foundations, and iterate on feedback from users, clients and stakeholders.\n\n**Rese",
+      "region_note": "",
+      "skills": 90,
+      "level": 95,
+      "domain": 85,
+      "fit": 90,
+      "why": "Strong match for senior UX leadership, governance/digital product experience, and local Dubai base; minor gap is strict contract framework alignment.",
+      "work_mode": "hybrid",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "Dubai, UAE only",
+      "ats_keywords": [
+        "UX Lead",
+        "user flows",
+        "information architecture",
+        "wireframes",
+        "prototypes",
+        "usability reviews",
+        "research synthesis",
+        "journey mapping",
+        "design documentation",
+        "UX quality control",
+        "UI Designers",
+        "Product Managers"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 83,
+      "ats_missing": [
+        "UX quality control",
+        "Product Managers"
+      ]
     },
     {
       "title": "Senior UX Designer – Digital Services",
@@ -1872,174 +2048,6 @@
         "Google Ads",
         "Meta Ads",
         "Google Analytics"
-      ]
-    },
-    {
-      "title": "Senior Product Owner - Digital Product",
-      "company": "Tentwenty",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-11-26",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=bdca40de6d3aa9f2",
-      "email": null,
-      "source": "indeed",
-      "salary": null,
-      "description": "We are looking for a Senior Product Owner to lead the digital product portfolio for one of our flagship government clients. You will own the vision, roadmap, and day-to-day delivery of several public-facing web products and a mobile application, all developed and maintained from the agency side. This is a high-visibility role where you'll act as the connective tissue between the client, end users, designers, engineers, and QA, ensuring that what we build is logical, on time, and meaningfully solves real-world problems for a wide range of citizens, residents, and government stakeholders.\n\nThis is not a coding role, it is a thinking, communicating, and orchestrating role. You'll need to deeply understand how digital products work under the hood without writing them yourself, and translate complexity into clarity for everyone involved.\n\n### **Key Responsibilities**\n\n* Own the end-to-end product lifecycle for multiple government web products and a mobile app, from discovery and definition through release and iteration.\n* Translate client objectives, regulatory requirements, and user needs into clear, prioritized backlogs, epics, user stories, and acceptance criteria.\n* Maintain a strict, realistic, and transparent product plan; manage timelines, dependencies, and risks proactively rather than reactively.\n* Build and continuously refine a roadmap that balances client priorities, user value, technical feasibility, and delivery capacity.\n* Develop a deep understanding of the diverse personas the products serve and ensure every decision is grounded in their context.\n* Lead refinement sessions, sprint planning, reviews, and retrospectives in close collaboration with engineering, design, and QA leads.\n* Act as the single point of accountability for product decisions, making clear calls, documenting trade-offs, and communicating them upward and outward.\n* Manage the client relationship at a working level: lead status updates, manage expectations, escalate appropriately, and tu",
-      "region_note": "",
-      "skills": 70,
-      "level": 85,
-      "domain": 80,
-      "fit": 76,
-      "why": "Location matches UAE, strong product lifecycle and government domain match, though candidate is a Product Designer rather than Product Owner.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats_keywords": [
-        "Senior Product Owner - Digital Product",
-        "product lifecycle",
-        "user stories",
-        "acceptance criteria",
-        "backlogs",
-        "epics",
-        "sprint planning",
-        "roadmap",
-        "wireframes"
-      ],
-      "ats": 22,
-      "ats_missing": [
-        "Senior Product Owner - Digital Product",
-        "product lifecycle",
-        "user stories",
-        "acceptance criteria",
-        "backlogs",
-        "epics",
-        "roadmap"
-      ]
-    },
-    {
-      "title": "Senior UI Designer",
-      "company": "Salt Search Ltd",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-12",
-      "is_remote": false,
-      "url": "https://www.bayt.com/en/uae/jobs/senior-ui-designer-75642825/",
-      "email": null,
-      "source": "bayt",
-      "salary": null,
-      "description": "",
-      "region_note": "",
-      "skills": 70,
-      "level": 85,
-      "domain": 80,
-      "fit": 76,
-      "why": "Senior UI role in UAE matches candidate's seniority and product design domain, though detailed job requirements are missing.",
-      "work_mode": "unknown",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats": null,
-      "ats_missing": []
-    },
-    {
-      "title": "Senior Product Designer – Motion (M/F)",
-      "company": "NEXTON",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-03",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=7eaf0195598709a1",
-      "email": null,
-      "source": "indeed",
-      "salary": null,
-      "description": "**Company Description**\n\nJoining NEXTON means becoming part of a company where the mindset of a consulting firm, the creativity of a digital factory, and the momentum of a tech consultancy come together! Thanks to our expertise, we support major enterprise clients and pure players such as SNCF, Orange, and BNP Paribas in their digital evolution and innovation strategies.\n\nFounded in 2011, NEXTON now brings together a team of over 450 experts specializing in digital, design, agility, product, and software engineering. Together, they foster an ecosystem rich in diverse knowledge and skills.\n\n **Job Description**\n\n**NEXTON** is hiring a **Senior Product Designer – Motion (M/F)**, on a **permanent contract (CDI)**, in **Dubai**!\n\n**Your future work environment:**\n\nWe are recruiting for one of our major banking clients, within an Experience & Product Design department of nearly 90 people organized into agile tribes and squads of 8 to 12 members. Following the recent redesign of the bank's flagship mobile application, your role will be to bring a strategic motion design dimension to elevate the perceived quality, craft, and fluidity of existing user journeys.\n\n**Your missions:**\n\n* Refine and elevate the user experience of the existing mobile application without creating new user journeys or new features.\n* Design and integrate relevant micro-interactions and animations into core product flows.\n* Structure and roll out a systemic approach by actively contributing to the definition and governance of the motion system.\n* Deliver production-ready screens, animated prototypes, and components in close alignment with the multi-platform design system (iOS, Android, web).\n* Present, articulate, and justify your pattern and animation choices to design, product, business, and engineering teams.\n* Collaborate closely with developers to ensure faithful, smooth, and high-performing implementation of animations in production.\n\n **Qualifications**\n\n* Extensive experience as a Senior Pro",
-      "skills": 60,
-      "level": 85,
-      "domain": 90,
-      "fit": 74,
-      "why": "Senior product design role in Dubai for a banking client, though specialized heavily in motion design.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats_keywords": [
-        "Senior Product Designer – Motion",
-        "motion design",
-        "micro-interactions",
-        "animations",
-        "motion system",
-        "animated prototypes",
-        "design system",
-        "iOS",
-        "Android",
-        "web"
-      ],
-      "ats": 30,
-      "ats_missing": [
-        "Senior Product Designer – Motion",
-        "motion design",
-        "animations",
-        "motion system",
-        "animated prototypes",
-        "iOS",
-        "Android"
-      ]
-    },
-    {
-      "title": "Product Designer Senior – Motion H/F",
-      "company": "NEXTON",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-03",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=34b1e9abe72d6954",
-      "email": null,
-      "source": "indeed",
-      "salary": null,
-      "description": "**Description de l'entreprise**\n\n**Qui sommes-nous ?**\n\nRejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une agence et la dynamique d'une ESN ! Grâce à notre expertise, nous accompagnons des clients grands comptes et des pure players tels que SNCF, Orange, et BNP Paribas dans leurs stratégies d'évolution et d'innovation digitale.\n\nFondée en 2011, NEXTON réunit aujourd'hui une équipe de plus de 450 experts spécialisés dans le digital, le design, l'agilité, le produit et le développement. Ensemble, ils créent un écosystème riche en connaissances et en compétences diversifiées.\n\n **Description du poste**\n\n**NEXTON** recrute un **Product Designer Senior – Motion H/F**, en **CDI**, à **Dubaï** !\n\n**Ton futur environnement de travail :**\n\nNous recrutons pour l'un de nos grands comptes clients du secteur bancaire, au sein d'une direction Experience & Product Design regroupant près de 90 collaborateurs organisés en tribes et squads agiles de 8 à 12 personnes. Suite à la refonte récente de l'application mobile phare de la banque, ton rôle consistera à apporter une dimension motion design stratégique afin d'élever la qualité perçue et la fluidité des parcours existants.\n\n**Tes missions :**\n\n* Affiner et sublimer l'expérience utilisateur de l'application mobile existante sans créer de nouveaux parcours ni de nouvelles fonctionnalités.\n* Concevoir et intégrer des micro-interactions et des animations pertinentes au cœur des parcours produit classiques.\n* Structurer et déployer une approche systémique en contribuant activement à la définition du motion system.\n* Livrer des écrans, prototypes animés et composants prêts pour la production en étroite cohérence avec le design system multi-plateformes (iOS, Android, web).\n* Présenter, argumenter et justifier tes choix de patterns et d'animations auprès des équipes design, produit, métier et engineering.\n* Collaborer étroitement avec les développeurs pour garantir une intég",
-      "skills": 60,
-      "level": 85,
-      "domain": 90,
-      "fit": 74,
-      "why": "Senior product design role in Dubai for a banking client, though specialized heavily in motion design.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats_keywords": [
-        "Product Designer Senior – Motion",
-        "motion design",
-        "micro-interactions",
-        "animations",
-        "motion system",
-        "prototypes",
-        "design system",
-        "iOS",
-        "Android",
-        "web"
-      ],
-      "ats": 40,
-      "ats_missing": [
-        "Product Designer Senior – Motion",
-        "motion design",
-        "animations",
-        "motion system",
-        "iOS",
-        "Android"
       ]
     }
   ],
@@ -4099,6 +4107,382 @@
       "url": "https://www.linkedin.com/jobs/view/4501982912",
       "source": "linkedin",
       "reason": "Weak match for this resume (42% fit)"
+    },
+    {
+      "title": "Senior Analyst - UX Designer",
+      "company": "eClerx",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4478520210",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "3D Designer - Events",
+      "company": "Websters It Solution",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=257a51e849378228",
+      "source": "indeed",
+      "reason": "Weak match for this resume (11% fit)"
+    },
+    {
+      "title": "Partner Solutions Architect, UAE",
+      "company": "Cohere",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=05edb696eb403d14",
+      "source": "indeed",
+      "reason": "Weak match for this resume (38% fit)"
+    },
+    {
+      "title": "Interior Designer",
+      "company": "J Walt Technical Services LLC",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=ad4aa838f367fa11",
+      "source": "indeed",
+      "reason": "Weak match for this resume (14% fit)"
+    },
+    {
+      "title": "Spa Attendant",
+      "company": "Marriott International",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=b8d1a693dc3b745f",
+      "source": "indeed",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Product Designer - Smart Home App (Mobile & Web UX)",
+      "company": "The Greater Change",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4502675624",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Manager Service Design and Process Engineering",
+      "company": "Network International",
+      "location": "United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4502656291",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (49% fit)"
+    },
+    {
+      "title": "Assistant Product Manager",
+      "company": "Wynn Al Marjan Island",
+      "location": "Ras al-Khaimah, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4502732262",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (39% fit)"
+    },
+    {
+      "title": "Product Manager – AI, Software Engineering & Cloud Infrastructure",
+      "company": "UltaHost",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501473836",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (45% fit)"
+    },
+    {
+      "title": "Namaa Development Program Representative",
+      "company": "MillerKnoll",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4501814053",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (21% fit)"
+    },
+    {
+      "title": "UI/UX Design Intern",
+      "company": "innopalm",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=191d602d22f9ffd3",
+      "source": "indeed",
+      "reason": "Weak match for this resume (31% fit)"
+    },
+    {
+      "title": "Senior Design Researcher (Indefinite US Work Authorization Required)",
+      "company": "Crown Equipment Corporation",
+      "location": "New Bremen, OH, USA",
+      "url": "https://www.linkedin.com/jobs/view/4503004228",
+      "source": "linkedin",
+      "reason": "Restricted to nationals/citizens (\"Indefinite US Work Authorization Required\")"
+    },
+    {
+      "title": "Staff UX Researcher, Search Ads",
+      "company": "Google",
+      "location": "New York, USA",
+      "url": "https://www.linkedin.com/jobs/view/4494026177",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Researcher",
+      "company": "VeSync",
+      "location": "Tustin, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4422996815",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior CX/UX Researcher",
+      "company": "Wolters Kluwer",
+      "location": "Alphen aan den Rijn, South Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4486039222",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Researcher",
+      "company": "adidas",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4500747488",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Researcher",
+      "company": "SOVRA",
+      "location": "USA",
+      "url": "https://www.linkedin.com/jobs/view/4502721371",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "User Researcher",
+      "company": "Tide",
+      "location": "England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4501493714",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Designer",
+      "company": "Enlivio Health",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4500733315",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Researcher",
+      "company": "Selby Jennings",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502696161",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Researcher - Remote - Latin America",
+      "company": "FullStack",
+      "location": "Goiânia, Goiás, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4493943428",
+      "source": "linkedin",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Latin America\")"
+    },
+    {
+      "title": "Senior User Researcher [AQ-31106]",
+      "company": "Aquent",
+      "location": "Hoboken, NJ, USA",
+      "url": "https://www.linkedin.com/jobs/view/4500727090",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Human Factors Specialist",
+      "company": "Sonova Group",
+      "location": "Kitchener, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4493946389",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Principal UX Researcher, Research Programs & Experience Insights",
+      "company": "Familiar Machines & Magic",
+      "location": "Woburn, MA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502695910",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UAT Tester (Arabic Speaker)",
+      "company": "DICETEK LLC",
+      "location": "Abu Dhabi, AZ, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=465aca58dbd9a0a6",
+      "source": "indeed",
+      "reason": "Weak match for this resume (36% fit)"
+    },
+    {
+      "title": "User Experience Designer",
+      "company": "Solar Turbines",
+      "location": "San Diego, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502788124",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "SCB Tribe - UX Designer",
+      "company": "SCB – Siam Commercial Bank",
+      "location": "Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4476283325",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Designer Ux Ui",
+      "company": "Jobbol",
+      "location": "Manaus, Amazonas, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4502783097",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Experience Designer",
+      "company": "Sage",
+      "location": "Newcastle Upon Tyne, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4502685949",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer",
+      "company": "Schneider Electric",
+      "location": "Barcelona, Catalonia, Spain",
+      "url": "https://www.linkedin.com/jobs/view/4501484117",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer",
+      "company": "Evlo AI",
+      "location": "Chicago, IL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501815555",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer",
+      "company": "Rakuten Viki",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4486496952",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Experience Designer",
+      "company": "Sidley Austin LLP",
+      "location": "Chicago, IL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4459778575",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer",
+      "company": "Travel Counsellors",
+      "location": "Manchester, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4494014372",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer - Search & Recommendations",
+      "company": "Target",
+      "location": "Minneapolis, MN, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502709677",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX / UI Designer (all genders)",
+      "company": "Titanom Solutions",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4502717936",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead UX Designer, Emerging Experiences(Remote Or Hybrid)",
+      "company": "Target",
+      "location": "Minneapolis, MN, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502718499",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "EF World Journeys",
+      "location": "Boston, MA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4494059952",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Designer, Tech Adoption Squad (MSE)",
+      "company": "GovTech Singapore",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4477290151",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer, Health Promotion Board",
+      "company": "GovTech Singapore",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4477290775",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer (UX/UI)",
+      "company": "Jobgether",
+      "location": "Switzerland",
+      "url": "https://www.linkedin.com/jobs/view/4501485102",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead UI/UX Designer",
+      "company": "EQUA Simulation AB",
+      "location": "Solna, Stockholm County, Sweden",
+      "url": "https://www.linkedin.com/jobs/view/4500737380",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead UI & UX Designer",
+      "company": "UKG",
+      "location": "Alpharetta, GA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501838726",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "リードプロダクトデザイナー（UI/UX）　　リモートワークあり！クラウドサービスの開発企業でプロダクトデザインのお仕事 [AQ-31073]",
+      "company": "Aquent",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4500727095",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "Principal Product Designer",
+      "company": "Octave",
+      "location": "Madison, WI, USA",
+      "url": "https://www.linkedin.com/jobs/view/4501810790",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer (UX/UI)",
+      "company": "AIMMS",
+      "location": "Haarlem, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4502657729",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer - UX/UI Designer | Norfolk | Prize Draw & E-Commerce",
+      "company": "Trust In SODA",
+      "location": "Norwich, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4501817145",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
     }
   ]
 }
