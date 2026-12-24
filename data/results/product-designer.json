@@ -1,7 +1,7 @@
 {
   "profile": "Product Designer",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\"], [\"India\"], null, \"product-designer/Anindya_Sengupta_Resume_Telecom.pdf\"]",
-  "generated_at": "2026-12-23T11:25:16.847271+00:00",
+  "generated_at": "2026-12-24T11:23:40.685692+00:00",
   "query": {
     "keywords": "Product Designer, UX Research, UX Design, UX/UI, UX-UI",
     "home_country": "United Arab Emirates",
@@ -24,7 +24,7 @@
   "stats": {
     "eligible": 50,
     "unclear": 0,
-    "pending": 25,
+    "pending": 15,
     "filtered_out": 500,
     "sources": {
       "indeed": 14,
@@ -1313,6 +1313,55 @@
       ]
     },
     {
+      "title": "Principal Product Designer",
+      "company": "CPX",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-24",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4506145673",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "**Who is CPX?**\n\nCPX was founded in the UAE to help protect governments, businesses and critical infrastructure. We combine practitioner expertise with technology to secure both digital and physical operations. Our goal is more autonomous protection that keeps customers in control.\n\nYou’ll join CPX’s Research & Development (R&D) organization to build an AI-native security platform. Everyone is a hands-on builder. You’ll use coding agents yourself to implement and test software, review their output, and help ship, scale and maintain what the team builds.\n\n**Why this role:-**\n\nYou’ll turn difficult security work into software practitioners can use with confidence. Your responsibility is the experience people actually use, not the mockup handed to a developer. You’ll help build it, observe where people struggle and stay to fix it.\n\n**What you will do:-**\n\n* Use Working Backwards: watch a practitioner complete a difficult task. Agree on what would count as an improvement, prototype an alternative and compare it with the current workflow.\n* Start from first principles: what must the person know, decide or be able to undo? Use a coding agent yourself to implement an interactive prototype. Test error and recovery states with practitioners, then pair with engineering to ship the patterns that work.\n* Pair with engineers to ship accessible components. Watch people use the implemented workflow, fix confusing behavior and maintain the shared patterns as more products adopt them.\n\n**What you need to bring:-**\n\n* 8+ years designing and shipping enterprise software, including 3+ years leading interaction design across a product or design system. Cybersecurity, fintech, big data or another field built around large-scale data and analytics is preferred, not required.\n* You’ve implemented accessible interfaces in React, TypeScript, HTML and CSS against an authenticated API or a realistic test service. You’ve tested keyboard and screen-reader access and used browser tools to diagnose failed requests.\n* You’ve designed and tested enterprise workflows where a slow cloud service, lost connection or denied permission can interrupt work. Your interfaces help users understand what happened, preserve their work and recover.\n\nYou’ve used coding agents to implement interactive prototypes and personally contributed reviewed interface code that reached users. You’ve observed practitioners using the software, changed the implementation where they struggled and checked whether the change helped",
+      "region_note": "",
+      "skills": 90,
+      "level": 95,
+      "domain": 85,
+      "fit": 90,
+      "why": "Exceptional match for senior/principal product design with AI-native workflows and enterprise software experience based in UAE. Slight gap in pure cybersecurity domain, heavily offset by matching design leadership and AI prototyping.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Principal Product Designer",
+        "AI-native security platform",
+        "interaction design",
+        "product design",
+        "design system",
+        "cybersecurity",
+        "fintech",
+        "interactive prototype",
+        "coding agents",
+        "Working Backwards",
+        "enterprise software",
+        "accessible components"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 50,
+      "ats_missing": [
+        "cybersecurity",
+        "interactive prototype",
+        "coding agents",
+        "Working Backwards",
+        "enterprise software",
+        "accessible components"
+      ]
+    },
+    {
       "title": "Senior UX Designer – Digital Services",
       "company": "Stylo",
       "location": "Dubai, DU, United Arab Emirates",
@@ -1447,6 +1496,49 @@
         "WCAG accessibility",
         "Arabic/English",
         "conversational search"
+      ]
+    },
+    {
+      "title": "Senior Product Designer | Onsite | Dubai | AED Salary",
+      "company": "HR Ways",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-23",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=9d9223a0ff5045ef",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "Job Description:\n\n**About the company we're hiring for currently:**\n\nUAE-based pioneer delivering customer-centric experiences and unparalleled opportunities through cutting-edge technology, with six innovative tech ventures across the globe.\n\n**Job Description:**\n\nWe are looking for a **Senior Product Designer** to drive the design and user experience of **Idealz Holding's digital products**. This is a hands-on role focused on creating intuitive, visually compelling, and seamless user experiences across web and mobile platforms.\n\nThe ideal candidate will bring strong product design expertise, combining creative thinking with a deep understanding of user behaviour, interaction design, and business objectives. You will work closely with Product Management, Engineering, and Marketing teams to translate product requirements into high-quality design solutions, taking ownership of projects from concept to execution.\n\nWe are looking for someone with a strong design sensibility, exceptional attention to detail, and the ability to independently manage design projects while contributing to the overall product experience.\n\n**Key Responsibilities**\n\n* Own and execute end-to-end product design projects, from conceptualisation and wireframing to prototyping and final UI delivery.\n* Design intuitive, engaging, and visually polished user experiences across web, mobile, and app-based platforms.\n* Collaborate closely with Product Management, Engineering, and Marketing teams to understand requirements and translate them into effective design solutions.\n* Create and maintain consistent design systems, UI components, and design guidelines across products.\n* Apply user-centric design principles to improve usability, navigation, and overall product experience.\n* Conduct design research, analyse user behaviour, and incorporate insights into design decisions.\n* Develop interactive prototypes, user flows, wireframes, and high-fidelity mockups to communicate design concepts.\n* Participate in design reviews and critiques, incorporating feedback while maintaining strong design standards.\n* Continuously improve the visual quality, functionality, and interaction experience of existing digital products.\n* Stay updated with emerging design trends, tools, and best practices to bring fresh perspectives to product design.\n* Work independently while coordinating with relevant stakeholders to ensure timely and high-quality design delivery.\n\n**Requirements**\n\n* **8–10 years of experience in Product Design, UX/UI Design**, or related fields.\n* Proven experience designing and delivering digital products across web, mobile, and app-based platforms.\n* A strong portfolio showcasing end-to-end product design projects, including UX processes, UI execution, and final product outcomes.\n* Strong understanding of user research, user journeys, wireframing, prototyping, interaction design, and design systems.\n* Proficiency in industry-standard design tools such as Figma and other relevant prototy",
+      "region_note": "",
+      "skills": 90,
+      "level": 90,
+      "domain": 85,
+      "fit": 89,
+      "why": "Strong match: senior product design role in Dubai matching enterprise UX and mobile app background. Single biggest gap: Requires hands-on work with Idealz Holding specifically.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Senior Product Designer",
+        "user experience",
+        "web and mobile platforms",
+        "wireframing",
+        "prototyping",
+        "UI delivery",
+        "design systems",
+        "UI components",
+        "user-centric design",
+        "design research"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 80,
+      "ats_missing": [
+        "Senior Product Designer",
+        "user-centric design"
       ]
     },
     {
@@ -1938,6 +2030,51 @@
       ]
     },
     {
+      "title": "Digital Banking : Product Head /Product Lead/ Product Owner for our banking client in Dubai",
+      "company": "Optimum Solutions Pte Ltd",
+      "location": "Dubai, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-24",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4504967411",
+      "email": null,
+      "source": "linkedin",
+      "salary": null,
+      "description": "Head - Product Owner\n\n* 15+ years of experience in Banking or Financial Services, with significant leadership experience in Digital Product Management.\n* Strong domain expertise across Retail, Business, SME, and Corporate Banking.\n* Proven track record of leading large-scale digital banking transformation initiatives, including Customer Onboarding, Internet Banking, Mobile Banking, and Enterprise Banking Platforms.\n* Ability to define and execute long-term product strategies, vision, and multi-year roadmaps aligned with business objectives.\n* Experience managing multiple products, product portfolios, delivery squads, and cross-functional teams simultaneously.\n* Strong understanding of end-to-end banking customer journeys, including acquisition, onboarding, servicing, payments, and transaction banking.\n* Experience in defining banking user roles, organizational hierarchies, access management, and entitlement frameworks.\n* Ability to work closely with C-level executives and senior stakeholders across Business, Technology, Risk, and Compliance.\n* Strong commercial acumen with a customer-centric and data-driven approach to product development.\n* Proven experience mentoring Product Owners and building high-performing product management teams. Bachelor's degree required; postgraduate qualifications and relevant Product Management / Agile certifications preferred.\n\nLead Product Owner\n\n* 10+ years of experience in Banking or Financial Services, with strong exposure to Digital Product Management.\n* Good understanding of Retail, Business, SME, or Corporate Banking, with the ability to manage digital journeys across multiple customer segments.\n* Proven experience owning and delivering complex digital banking products, platforms, and customer journeys end to end.\n* Strong expertise in at least one area: Digital Customer Onboarding, Internet Banking, Mobile Banking, or Enterprise Digital Banking Platforms.\n* Ability to define product vision, develop roadmaps, and manage complex product backlogs.\n* Strong understanding of digital banking operations, customer servicing, transaction banking, user roles, and access entitlements.\n* Experience working with Agile methodologies, cross-functional delivery teams, and technology stakeholders.\n* Ability to analyse customer behaviour, operational metrics, and product performance to drive prioritisation and business outcomes.\n* Experience managing senior stakeholders and coordinating with Business, Technology, Operations, and Compliance teams.\n* Proven ability to mentor Product Owners, Business Analysts, and delivery teams. Bachelor's degree in a relevant discipline is required.\n\nProduct Owner\n\n* 7+ years of relevant experience, preferably in Banking or Financial Services.\n* Strong understanding of Retail, Business, SME, or Corporate Banking products and processes.\n* Hands-on experience in Digital Customer Onboarding, Account Opening, Internet Banking, Mobile Banking, or Digital Banking Platforms.\n* Previous experience as ",
+      "region_note": "",
+      "skills": 85,
+      "level": 90,
+      "domain": 95,
+      "fit": 88,
+      "why": "Outstanding domain match in digital banking and financial services product leadership in Dubai, backed by 15+ years experience. Slight gap as the title is product head/owner rather than pure hands-on designer, but leadership background at Deloitte/Wipro bridges this.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Digital Banking",
+        "Product Head",
+        "Product Lead",
+        "Product Owner",
+        "Banking",
+        "Financial Services",
+        "Digital Product Management",
+        "Retail Banking",
+        "Customer Onboarding",
+        "Mobile Banking",
+        "product roadmaps",
+        "Agile certifications"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 83,
+      "ats_missing": [
+        "Product Owner",
+        "product roadmaps"
+      ]
+    },
+    {
       "title": "Product Designer",
       "company": "Delivery Hero",
       "location": "Dubai, DU, United Arab Emirates",
@@ -2004,287 +2141,6 @@
       "note": "",
       "ats": null,
       "ats_missing": []
-    },
-    {
-      "title": "Lead UX Designer",
-      "company": "ISA",
-      "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
-      "job_type": null,
-      "date_posted": "2026-12-08",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4500024433",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "",
-      "skills": 85,
-      "level": 90,
-      "domain": 85,
-      "fit": 86,
-      "why": "Matching location and senior UX profile; description is not available.",
-      "work_mode": "unknown",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats": null,
-      "ats_missing": []
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "CENORION",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-01",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4496762036",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "**Senior Product Designer**\n\nCenorion · Dubai, DIFC · Enterprise platform and Android · First design hire\n\nA billion people are creditworthy and invisible to the system. We are building the infrastructure that sees them.\n\nCenorion is an early-stage company building a device-financing and device-management platform for emerging markets. Financial partners, operators, distributors and retailers use it to finance, deploy and manage devices at portfolio scale. For many of the people at the end of that chain, a financed handset is how they get online and how they reach financial services for the first time.\n\nBehind it sits a complex operational machine: device state across several services, enforcement, fulfilment, repayments and collections. Making that feel simple is the design problem, and it is the whole role. We are hiring our first in-house product designer.\n\n**What you will do**\n\n* Design the platform itself: operator dashboards, dense data tables, configuration and workflow builders, reporting views and operational tooling used by teams managing very large device portfolios.\n* Design the services end to end, across the chain from distributor to consumer, with blueprints and journeys that expose the handoffs.\n* Design the Android products, including a component and pattern system for a server-driven holder application composed at runtime.\n* Stand up the design system in Figma, covering web and Android.\n* Establish research, validation and design review, none of which exist yet.\n* Take ownership of the design work already in flight and say what to keep, fix or rebuild.\n\n**What we are looking for**\n\n* Six or more years in product design, with substantial time on complex business-to-business or enterprise software.\n* Data-dense, rules-heavy interface work you can talk about in terms of how it held up in use, not only how it looked.\n* Real service design capability: journey mapping and service blueprinting.\n* Figma at design system level: components, variables, librar",
-      "skills": 85,
-      "level": 90,
-      "domain": 80,
-      "fit": 86,
-      "why": "Matches senior design profile and fintech/device finance domain; located in Dubai, UAE.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats_keywords": [
-        "Senior Product Designer",
-        "operator dashboards",
-        "dense data tables",
-        "workflow builders",
-        "operational tooling",
-        "Android products",
-        "component and pattern system",
-        "Figma",
-        "research",
-        "validation",
-        "enterprise software"
-      ],
-      "ats": 27,
-      "ats_missing": [
-        "Senior Product Designer",
-        "operator dashboards",
-        "dense data tables",
-        "workflow builders",
-        "operational tooling",
-        "Android products",
-        "component and pattern system",
-        "enterprise software"
-      ]
-    },
-    {
-      "title": "Sr. Product Designer",
-      "company": "HR Ways",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-11-23",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=5271f5089f3e5cef",
-      "email": null,
-      "source": "indeed",
-      "salary": null,
-      "description": "Job Description:\n\n**About the company we're hiring for currently:**\n\nUAE-based pioneer delivering customer-centric experiences and unparalleled opportunities through cutting-edge technology, with six innovative tech ventures across the globe.\n\n**Job Description:**\n\nWe are looking for a **Senior Product Designer** to drive the design and user experience of **Idealz Holding's digital products**. This is a hands-on role focused on creating intuitive, visually compelling, and seamless user experiences across web and mobile platforms.\n\nThe ideal candidate will bring strong product design expertise, combining creative thinking with a deep understanding of user behaviour, interaction design, and business objectives. You will work closely with Product Management, Engineering, and Marketing teams to translate product requirements into high-quality design solutions, taking ownership of projects from concept to execution.\n\nWe are looking for someone with a strong design sensibility, exceptional attention to detail, and the ability to independently manage design projects while contributing to the overall product experience.\n\n**Key Responsibilities**\n\n* Own and execute end-to-end product design projects, from conceptualisation and wireframing to prototyping and final UI delivery.\n* Design intuitive, engaging, and visually polished user experiences across web, mobile, and app-based platforms.\n* Collaborate closely with Product Management, Engineering, and Marketing teams to understand requirements and translate them into effective design solutions.\n* Create and maintain consistent design systems, UI components, and design guidelines across products.\n* Apply user-centric design principles to improve usability, navigation, and overall product experience.\n* Conduct design research, analyse user behaviour, and incorporate insights into design decisions.\n* Develop interactive prototypes, user flows, wireframes, and high-fidelity mockups to communicate design concepts.\n* Participate in",
-      "region_note": "",
-      "skills": 85,
-      "level": 90,
-      "domain": 85,
-      "fit": 86,
-      "why": "Strong UAE location match and senior product design profile alignment, though exact company domain differs.",
-      "work_mode": "onsite",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "status": "ok",
-      "note": "",
-      "ats_keywords": [
-        "Sr. Product Designer",
-        "product design",
-        "user experience",
-        "wireframing",
-        "prototyping",
-        "UI delivery",
-        "design systems",
-        "UI components",
-        "design guidelines",
-        "user-centric design principles",
-        "design research"
-      ],
-      "ats": 73,
-      "ats_missing": [
-        "Sr. Product Designer",
-        "design guidelines",
-        "user-centric design principles"
-      ]
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Metroscope",
-      "location": "Paris, Île-de-France, France",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4504085208",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "**METROSCOPE**\n\nMetroscope est une start-up à la croisée de l'énergie, de la data et de l'intelligence artificielle.\n\nNotre mission :\n**assurer la performance et la disponibilité des centrales électriques grâce à l'IA**\n.\n\nConcrètement, nous aidons les exploitants de centrales\n**nucléaires et thermiques**\nà détecter, diagnostiquer et anticiper les défaillances qui impactent la production.\n\nGrâce à une flotte de modèles physiques et statistiques, nous contribuons chaque jour à\n**optimiser les performances, réduire les temps d'arrêt**\net\n**renforcer la fiabilité du parc énergétique mondial**\n.\n\n👉 Nous venons de commencer à monitorer notre 100ème\n**unité**\ndans le monde, représentant\n**90+ GWe**\nde puissance installée.\n\nNous croyons en une industrie efficace et responsable, et sommes guidés par nos valeurs fondamentales :\n**simplicité, unité**\net\n**expertise**\n.\n\nMetroscope est une filiale du groupe EDF.\n\n**Le Produit et l’équipe**\n\nNotre plateforme SaaS, \n**cloud-native et sécurisée**\n, regroupe \n**quatre modules intégrés**\n:\n\n* **Diagnostics**\n   : identification des causes de pertes de performance via un modèle physique enrichi d’une bibliothèque de défaillances.\n* **Production Forecast**\n   : prévision fine de la production à court terme, prenant en compte météo et conditions en temps réel.\n* **Anomaly Detection**\n   : détection précoce de dérives ou anomalies pour éviter les arrêts non planifiés.\n* **Transient Monitoring**\n   : suivi des phases critiques (démarrages, arrêts).\n\nPour développer ces modules, notre équipe est organisée en deux feature teams :\n**Performance**\npour Diagnostics et Production Forecast,\n**Reliability**\npour Anomaly Detection et Transient Monitoring. Chaque feature team réunit\n**4 profils tech et 1 PM**\n.\n\nNous recherchons un·e\n**Senior Product Designer**\navec une casquette\n**cross-équipes**\n, qui jouera un rôle stratégique dans la qualité UX de notre produit. Tu reporteras à\n**Sylvain Bories**\n**, CPO**\n, et travailleras en étroite collaboration avec les PMs et les feature teams applicatives, dans un modèle où les équipes contribuent au design de détail des fonctionnalités plus simples.\n\n**Tes missions**\n\nEn tant que Senior Product Designer cross-équipes, tes responsabilités s'articulent autour de trois axes principaux :\n\n* **Vision produit & discovery**\n  : tu t'immergeras dans l'écosystème Metroscope — shadowing des équipes Sales et Ops, CS reviews, échanges directs avec les utilisateurs — pour développer une compréhension fine du métier et des usages. Cette connaissance terrain te permettra d'alimenter la vision produit, d'identifier des opportunités UX en amont et de proposer des améliorations au-delà des chantiers planifiés.\n* **Design des chantiers structurants**\n  : tu prendras en charge les grands sujets UX transverses — expérience plateforme, navigation commune, parcours cross-modules — dans le cadre de l'unification de nos modules en un One-Stop-Shop. Tu interviendras également sur les EPICs complexes de chaqu",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Senior Product Designer - After Sales",
-      "company": "Back Market",
-      "location": "Barcelona, Catalonia, Spain",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4504830852",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "Hi, we’re Back Market.\n  \n  \nWe’re here to help\n**make tech reliable, affordable, and better than new**\n. We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new.\n  \n  \nYep, you read that right. Turns out refurbished tech is way better for the planet than new. In fact, With every device purchased on Back Market, our positive impact on the planet grows. From our Customer Care representatives to our software engineer, every individual at Back Market cuts the planet — and consumers — a break.\n**Our mission is simple: to do more with what we already have.**\nAre you ready to join us?\n  \n  \n**About The Role**\nWe're looking for a Product Designer& a Senior Product Designer to join us in making Back Market the most successful destination for buying refurbished. You'll manage multiple complex projects simultaneously and influence product outcomes beyond your immediate scope. You'll connect with other disciplines (Product, Engineering, Operations, etc.) to help communicate complex topics with clarity and align the needs of users and the business.\n  \n  \nAs a Senior Product Designer, you'll shape the design vision for key areas of our after-sales journeys (covering up to 3 teams or 1 journey), ranging from simple linear flows to more complex conversational and personalized AI interfaces. You'll be part of a thriving design community, using your expertise to mentor design peers through structured syncs and critiques.\n  \n  \nWhat you’ll do\n  \n  \n\n* Being an equal partner with product managers and engineers to build, maintain, and evolve Back Market, with a focus on the Customer and Agent experiences through the after-sales journey\n* Managing workload effectively across multiple projects of increasing complexity and driving cross-functional discussion on prioritization\n* Facilitating research initiatives end-to-end: from planning and defining methodology to analyzing results, sharing insights, and bringing clarity to complex problems\n* Communicating complex topics clearly using relatable examples, leading recommendations with data and clear conclusions in small and large group settings\n* Mentoring design peers through structured feedback and critiques, while helping establish artifacts and tools for knowledge sharing and feedback collection\n\nYour skills set\n  \n  \n\n* You are perfectly fluent in English as we are an international team.\n* You have proven experience operating at a Senior Designer level, managing multiple complex projects and cross-team dependencies.\n* You lead interaction design for multiple platforms and create polished prototypes for complex flows.\n* You help evolve design systems by contributing scalable components and advocating for accessibility.\n* You proactively share knowledge, create reusable resources/templates, and elevate design critiques with actionable feedback.\n* You're beginning to help other design peers ad",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Senior Product Designer - Fan Supply",
-      "company": "StubHub",
-      "location": "New York, NY, USA",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4504898310",
-      "email": null,
-      "source": "linkedin",
-      "salary": "USD 180000.0-210000.0",
-      "description": "StubHub is on a mission to redefine the live event experience on a global scale. Whether someone is looking to attend their first event or their hundredth, we’re here to delight them all the way from the moment they start looking for a ticket until they step through the gate. The same goes for our sellers. From fans selling a single ticket to the promoters of a worldwide stadium tour, we want StubHub to be the safest, most convenient way to offer a ticket to the millions of fans who browse our platform around the world.\n  \n  \nStubHub is seeking a Senior Product Designer to join the Fan Supply team. The Fan Supply team makes it simple and trustworthy for everyday fans to sell tickets. We design the end-to-end seller journey, from deciding to sell and creating a listing through pricing, managing their listing, delivering their tickets, and getting paid.\n  \n  \nAs a Senior Product Designer, you will lead design for a focused area of Fan Supply with minimal guidance. You’ll partner closely with product, engineering, and data to shape what the team builds and why, turn complex workflows into intuitive experiences, and deliver high-quality solutions across web and mobile. You’ll help shape a compelling long-term vision while continuously iterating, using customer insights and experimentation to improve the experience for sellers and strengthen the health of the marketplace.\n  \n  \nIf you’re passionate about creating world-class experiences and want to be part of a team that is reimagining every aspect of live events, we would love to hear from you.\n  \n  \n*Location: Hybrid (3 days in office/2 days remote) – New York, NY*\n**What You'll Do**\n\n* Lead the design of end-to-end user experiences, from framing the problem to delivering solutions that set the standard for quality and impact\n* Partner with product, engineering, and data to identify opportunities, shape strategy, and align on roadmap priorities.\n* Create and communicate a compelling vision for the fan seller journey while delivering near-term improvements that move the product and marketplace forward.\n* Turn complex ticketing rules, marketplace dynamics, and operational constraints into simple, trustworthy, and accessible experiences across web and mobile.\n* Form strong hypotheses and use qualitative research, quantitative data, and experiments to sharpen decisions and measure success.\n* Explore multiple design directions and use AI-enabled design, prototyping, and coding tools to build realistic concepts, test complex interactions, and accelerate feedback.\n* Deliver scalable, highly crafted solutions with thoughtful coverage of content, states, errors, edge cases, and handoffs.\n* Uphold and advocate for design excellence, ensuring that usability, accessibility, responsible AI practices, and brand expression remain non-negotiable.\n* Contribute to the evolution of Broadway, StubHub’s design system, by applying established patterns and contributing reusable components and guidance.\n* Communicate desig",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Senior Design Researcher - User Science",
-      "company": "Canonical",
-      "location": "EMEA",
-      "job_type": null,
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4359946757",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Mid UX Researcher",
-      "company": "Coforge",
-      "location": "Lima, Peru",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4504891305",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "**Habilidades clave:**\nUX Research, User Research, Qualitative Research, Mixed Methods, Data Analysis, Usability Testing, Figma, Behavioral Design.\n  \n  \n**Experiencia:**\n+2 años de experiencia liderando investigaciones de usuarios de manera autónoma, con conocimientos en investigación cualitativa, métodos mixtos y análisis de datos.\n  \n  \n**Ubicación:**\nPerú.\n  \n  \n**Modalidad:**\nHíbrida en La Victoria.\n  \n  \nEn\n**Coforge**\nestamos buscando\n**Mid UX Researcher (#20789-1-15)**\ncon el siguiente perfil.\n  \n  \nResponsabilidades principales\n  \n  \n\n* Planificar y ejecutar investigaciones exploratorias y evaluativas, desde la definición del problema hasta la presentación de recomendaciones.\n* Identificar necesidades de usuarios y objetivos de negocio para definir estrategias de investigación.\n* Diseñar materiales de investigación, guías de entrevistas, encuestas y protocolos de pruebas de usabilidad.\n* Coordinar el reclutamiento de participantes para estudios de investigación.\n* Moderar entrevistas, pruebas de usabilidad y talleres con usuarios y stakeholders.\n* Analizar información cualitativa y cuantitativa para identificar patrones, necesidades y oportunidades de mejora.\n* Triangular resultados de entrevistas y encuestas con métricas de uso, conversión y abandono.\n* Transformar hallazgos de investigación en insights y recomendaciones estratégicas para el negocio.\n* Elaborar reportes ejecutivos y presentar resultados a equipos multidisciplinarios.\n* Colaborar con equipos de Diseño, Customer Experience (CX), Growth y Producto.\n* Gestionar investigaciones simultáneas, identificando riesgos y asegurando el cumplimiento de plazos.\n* Contribuir a la mejora continua de metodologías y procesos de investigación.\n\nRequisitos indispensables\n  \n  \n\n* +2 años de experiencia liderando investigaciones de usuarios de manera autónoma.\n* Experiencia planificando y ejecutando investigaciones exploratorias y evaluativas.\n* Dominio de metodologías de investigación cualitativa.\n* Experiencia aplicando métodos mixtos de investigación.\n* Experiencia realizando:\n\n+ Entrevistas con usuarios.\n+ Encuestas.\n+ Pruebas de usabilidad.\n+ Talleres de investigación.\n\n* Experiencia analizando y sintetizando información cualitativa y cuantitativa.\n* Capacidad para identificar patrones, motivaciones y oportunidades de mejora.\n* Experiencia interpretando métricas de producto:\n\n+ Uso.\n+ Conversión.\n+ Abandono.\n\n* Conocimientos estadísticos aplicados a investigación:\n\n+ Muestreo.\n+ Sesgos.\n+ Representatividad.\n+ Margen de error.\n+ Significancia estadística.\n\n* Capacidad para traducir hallazgos en recomendaciones accionables para el negocio.\n* Experiencia elaborando reportes y presentaciones ejecutivas.\n* Manejo de Excel a nivel intermedio.\n* Capacidad para gestionar múltiples investigaciones de manera autónoma.\n\nRequisitos deseables\n  \n  \n\n* Experiencia en investigación de productos digitales.\n* Experiencia en banca, fintech o servicios financieros.\n* Conocimiento de herramientas de invest",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Senior User Researcher SEO",
-      "company": "HM Land Registry",
-      "location": "London, England, UK",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4504034869",
-      "email": "amedhurst@inspirepeople.net, hrresourcingteam2@landregistry.gov.uk",
-      "source": "linkedin",
-      "salary": null,
-      "description": "Birkenhead, North West England, CH41 6DU : Croydon, London (region), CR0 2AQ : Coventry, West Midlands (England), CV1 2WT : Durham, North East England, DH1 5TR : Weymouth, South West England, DT4 9TT : Gloucester, South West England, GL1 1DQ : Kingston upon Hull, Yorkshire and the Humber, HU2 8JN : Leicester, East Midlands (England), LE3 5DR : Nottingham, East Midlands (England), NG2 1AW : Peterborough, East of England, PE2 8YY : Plymouth, South West England, PL6 5WS : Warton, North West England, PR4 1TE : Swansea, Wales, SA7 9FQ : Telford, West Midlands (England), TF3 4LR\n  \n  \n**Job Summary**\nAre you passionate about understanding people and shaping services that truly meet their needs? At HM Land Registry (HMLR), we’re on a mission to transform how millions interact with land and property information.\n  \n  \nAs a Senior User Researcher at HM Land Registry, you will play a key role in shaping user-centred digital services as part of our ambitious transformation programme. You will plan and lead research across complex services, working collaboratively with multidisciplinary teams to ensure user needs inform policy, strategy and service design.\n  \n  \nYou will champion inclusive research practices, influence strategic decisions and help embed user-centred approaches across teams, supporting our ambition to become a leading digital, data-driven organisation.\n  \n  \n**Meet The Hiring Manager Q&A Session**\nWould you like to find out more about the role, the team and what it’s like to work at HM Land Registry as a Lead User Researcher? If so, we are organising an open session where you can virtually 'meet the team' on Friday 15th January 2027 at 12:15pm.\n  \n  \n**Sign Up Here**\nhttps://www.eventbrite.co.uk/e/lead-and-senior-user-researchers-at-hmlr-meet-the-hiring-manager-and-qa-tickets-2007564413202?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=es1-listing-c\n  \n  \n**Job Description**\nAbout the Team\n  \n  \nYou’ll join our Digital, Data and Technology Directorate, which is driving HMLR’s transformation into a modern, data-driven organisation. Our teams are passionate about user-centred design and committed to continuous improvement. We value diversity and inclusion, and we welcome different perspectives to help us create services that work for everyone.\n  \n  \nYou will lead the planning and delivery of user research and usability testing, translating findings into actionable insights that shape accessible, user-centred services. Working collaboratively with multidisciplinary teams and senior stakeholders, you will influence strategic decisions, champion inclusive research and ensure activities align with organisational priorities. You will also line manage, mentor and develop user researchers, promoting best practice and high-quality research. As an active member of HMLR's user research community, you will share knowledge, encourage collaboration across government and effectively manage research risks.\n  \n  \n",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "【UXリサーチャー/UXデザイナー】世界中で製品が使用されているインターホンやナースコールの電気機器メーカー [AQ-31894]",
-      "company": "Aquent",
-      "location": "Nagoya, Aichi, Japan",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4502887469",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "**世界中で製品が使用されているインターホンやナースコールの電気機器メーカー（アイホン株式会社）で、UXリサーチとUX改善**\n**を担当いただきます。**\n\n* 業務内容\n\n技術本部 新製品開発部 デザイン課に所属し、新規開発に向けて、現行製品のUXリサーチとUX改善をお任せします。インターホンは集合住宅・戸建住宅・病院・介護施設など、さまざまな現場で毎日使われています。実際に使われている場所に足を運んでユーザーの行動や困りごとを観察し、次の製品づくりにつなげるのが役割です。\n  \n  \n＜具体的には＞\n  \n  \n\n* ユーザーリサーチの企画・実施（社内外）\n\n・ユーザーインタビュー（居住者、管理会社、施設スタッフ、施工店など）\n  \n  \n・ユーザビリティテストの設計・実施・分析\n  \n  \n・設置現場での行動観察（フィールドワーク）\n  \n  \n\n* 調査結果の分析と課題の明確化（ペルソナ、カスタマージャーニーマップなど）\n* 改善策の立案・プロトタイプでの検証\n* 調査結果をもとにした、企画・技術部門への提言とUIデザインへの反映\n\n商品企画部門、開発部門などと連携しながら進めます。担当案件数は2〜4件を想定しています。\n  \n  \n【使用ツール例】Figma、Adobeツール全般、Miroなど\n  \n  \n\n* 必須スキル・経験\n\n・ユーザーリサーチの実務経験（ユーザーインタビュー、ユーザビリティテスト、行動観察のいずれか）\n  \n  \n※ 調査の設計から実施、分析、改善提案まで一通り経験している方を歓迎します\n  \n  \n・調査で得た事実やインサイトを、関係者が納得できる形でまとめて伝える力\n  \n  \n・社内外の関係者と調整しながらプロジェクトを進めるコミュニケーション力\n  \n  \n\n* 歓迎スキル・経験\n\n・事業会社（メーカー等）またはデザイン会社・リサーチ会社でのUXリサーチ／UXデザイン経験\n  \n  \n・ハードウェア製品、IoT、医療・介護、住宅設備分野でのリサーチ経験\n  \n  \n・調査結果をもとにしたUIデザイン・プロトタイピング経験（Figma等）\n  \n  \n・アンケートなどの定量調査や、ログデータ分析の経験\n  \n  \n・英語での調査・コミュニケーション経験（海外市場向け製品の調査あり）\n  \n  \n・HCD-Net認定 人間中心設計専門家・スペシャリスト\n  \n  \n\n* 求める人物像\n\n・業務範囲を限定せず、幅広い領域に関わりたい方\n  \n  \n・要件が固まっていない場合でも臨機応変に対応できる方\n  \n  \n・様々な世代の方とのコミュニケーションが好きで楽しめる方\n  \n  \n\n* 応募に必要な書類\n\n・履歴書、職務経歴書、ポートフォリオ\n  \n  \n\n* 給料\n\n1）年収500万円〜650万円\n  \n  \n2）月給日給制 月額（基本給）：250,000円〜500,000円 / 月20日間勤務想定\n  \n  \n昇給：年1回\n  \n  \n賞与：年2回 ※2024年度実績6.5ヶ月\n  \n  \n\n* 就業時間\n\nフレックスタイム制（休憩時間50分）\n  \n  \nコアタイム：10:00-15:00、フレキシブルタイム：7:00-10:00、15:00-21:00\n  \n  \n標準的な勤務時間帯：8:45-17:30（実働7時間55分）（休憩時間50分）\n  \n  \n\n* 勤務形態\n\nオフィス出社\n  \n  \n\n* 休日休暇\n\n完全週休2日制（土日祝日）、誕生日休暇、夏季休暇、年末年始休暇、有給休暇、リフレッシュ休暇、その他\n  \n  \n※年間休日125日\n  \n  \n\n* 福利厚生\n\n健康保険、厚生年金保険、雇用保険、労災保険\n  \n  \n通勤手当、家族手当、住宅手当、寮社宅、退職金制度、食事手当（6,000円）、従業員持株制度、\n  \n  \n退職共済年金制度、確定給付年金制度、確定拠出年金制度、永年勤続表彰制度、発明考案表彰制度、\n  \n  \n救済制度、早帰りデー（部署毎に設定）、リゾートクラブ法人会員、自転車通勤可\n  \n  \n\n* 勤務先の雰囲気\n\n新製品開発部（115名）デザイン課（5名）には、課長1名（40代男性）、UIデザイナー2名（30代男性女性）、プロダクトデザイナー2名（40代男性、30代女性）が在籍。全員中途入社のメンバーです。\n  \n  \n\n* エージェントからの一言\n\n・ユーザーの声を集めて製品を変えていく、UX改善の中心メンバーとして活躍いただけるポジションです。\n  \n  \n・AIによって分析や作図の効率化が進む中で、現場に出向いて人の話を聞き、行動を観察し、言葉にならない課題を見つけ出す力はますます重要になっており、その力を製品開発の起点として生かしていただきます。\n  \n  \n・居住者、施設スタッフ、管理会社など多様なユーザーと直接向き合い、企画・営業・技術部門と一体になって、社会のインフラである製品を自分の手でよりよくしていける面白さがあります。\n  \n  \n\n* その他\n\nデザイナー向けのポートフォリオ作成のご相談や、キャリアカウンセリングも実施中！専門性を持ったエージェントが、ご自身では当たり前と感じているようなあなたの強みと魅力を引き出し、就職の可能性を広げるお手伝いをいたします。ぜひご活用ください。\n  \n  \nエイクエントLINEからのエントリーも可能です。求人ID：\n**214774**\nと必要事項をチャットでお知らせください。",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Staff Quantitative User Researcher",
-      "company": "Jobgether",
-      "location": "Canada",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4504047311",
-      "email": null,
-      "source": "linkedin",
-      "salary": null,
-      "description": "**This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Staff Quantitative User Researcher based in Canada.**\nAs a senior member of the User Research team, you will lead quantitative and mixed-method research that helps shape product strategy and improve user experiences at scale. You will investigate user needs, motivations, and behaviors, turning complex research findings into clear recommendations that influence product and business decisions. Working closely with Product, Design, Engineering, Data Science, and Marketing, you will identify high-impact research opportunities and help establish a strategic research roadmap. You will also elevate research practices through methodological innovation, mentoring, and the thoughtful use of AI. This is an opportunity to influence decisions across a widely used consumer technology ecosystem while championing human-centered product development in a fast-moving, collaborative environment.\n  \n  \n**Accountabilities**\n\n* Lead strategic, end-to-end quantitative research initiatives, from defining business questions and designing surveys to analyzing findings and presenting actionable recommendations.\n* Develop and maintain a research roadmap in partnership with Product, Design, Engineering, Data Science, and Marketing, identifying high-impact opportunities aligned with product and business priorities.\n* Embed user-centered research into product strategy and development, advocating for user needs and influencing decisions across teams and senior stakeholders.\n* Design and execute survey-based studies using rigorous empirical methods, including sampling, weighting, statistical analysis, and measurement across the product lifecycle.\n* Combine survey findings with behavioral data, market intelligence, and other research sources to build comprehensive, evidence-based perspectives on user experiences and audience needs.\n* Balance foundational, large-scale studies with faster tactical research to deliver insights at the right depth and pace.\n* Translate complex quantitative findings into compelling narratives, visualizations, and clear recommendations that support product prioritization and strategic decisions.\n* Strengthen the quantitative research practice by mentoring colleagues, refining methods and tools, and scaling approaches that increase the visibility and impact of research.\n* Integrate AI into research workflows, experiment with new AI-enabled approaches, evaluate outputs, and identify opportunities to improve research efficiency while maintaining quality and sound judgment.\n* Apply mixed-method research approaches where appropriate to provide a more complete understanding of user needs and behaviors.\n\n**Requirements**\n\n* 7+ years of UX research experience in the consumer technology industry, with a strong focus on survey-based quantitative research.\n* Extensive experience leading survey research throughout the product developmen",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "UX Researcher, Quantitative",
-      "company": "Meta",
-      "location": "New York, NY, USA",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4451221992",
-      "email": "accommodations-ext@meta.com",
-      "source": "linkedin",
-      "salary": "USD 164000.0-227000.0",
-      "description": "Our UX Research team is designing for the broad spectrum of human needs, which requires us to deeply understand the behaviors of the people behind them. Our researchers tackle some of the most complex challenges to gain deeper insights into how people interact with each other and the world around them, and work collaboratively to contribute new ideas to products that impact the experiences of billions of people on a global scale. This job description represents different full-time roles across Meta.We use a variety of qualitative and quantitative methods to accomplish our goals, including surveys, focus groups, field studies, usability tests, and 1:1 interviews. Our team brings varied expertise and professional experiences.We’re looking for effective communicators who can present research findings to technical and non-technical stakeholders who are knowledgeable about research devoted to understanding people, and curious about the relationship between technology and society.\n  \n  \nUX Researcher, Quantitative Responsibilities:\n  \n  \n\n* Work closely with product and business teams to identify research topics\n* Act as a thought leader in the domain of research, while advocating for the people who could use our products\n* Design and execute end-to-end custom primary research using a wide variety of methods\n* Design studies that address both user behavior and attitudes\n* Work independently and autonomously\n* Effectively manage and prioritize research plans through ambiguous and fast-changing environments, align and efficiently execute critical insights and work with a large group of stakeholders\n* Communicate results and recommendations through clear presentations, reports, and data visualizations tailored to diverse stakeholder audiences\n* Work cross-functionally with design, product management, content strategy, engineering and marketing\n* Generate insights that both fuel ideation and evaluate designs\n\nMinimum Qualifications:\n  \n  \n\n* Bachelor’s degree with 13+ years of relevant experience in user experience, applied research and/or product research and development or a Master’s degree and 11+ years of relevant experience, or PhD and 8+ years relevant experience\n* Experience coding with R or Python\n* Experience with survey design and response effects\n* Experience applying statistical analysis methods such as Regressions, ANOVA, and T-Tests\n* Interest in and experience executing hands-on, primary research\n* Experience translating research findings into strategic narratives\n\nPreferred Qualifications:\n  \n  \n\n* Degrees in a human behavior related field, such as Human-Computer Interaction, Psychology, Sociology, Communication, Information Science, Media Studies, Computer Science, or Economics\n* Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)\n* Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
-    },
-    {
-      "title": "Senior User Researcher [AQ-31883]",
-      "company": "Aquent",
-      "location": "Bentonville, AR, USA",
-      "job_type": "fulltime",
-      "date_posted": "2026-12-21",
-      "is_remote": false,
-      "url": "https://www.linkedin.com/jobs/view/4502881634",
-      "email": null,
-      "source": "linkedin",
-      "salary": "USD 90000.0-180000.0",
-      "description": "Imagine shaping the digital future for millions of users daily by transforming complex data into seamless, intuitive experiences for a global retail and eCommerce pioneer. In this dynamic role, you will do far more than analyze behavior—you will actively steer the product roadmap, mentor emerging talent, and collaborate with cross-functional teams to design inclusive, world-class digital products that simplify lives on a massive scale.\n  \n  \n**About Our Partner**\nOur partner is a globally recognized retail and eCommerce powerhouse dedicated to delivering exceptional value and innovative digital experiences. In collaboration with Aquent, they foster a culture of excellence, continuous learning, and belonging, where diverse perspectives are celebrated and every team member is empowered to bring their best self to work. Committed to integrity and servant leadership, they strive to make a positive, regenerative impact on both their associates and the global communities they serve.\n  \n  \n**The Opportunity and Your Impact**\nAs a strategic consultant and subject matter expert on multi-channel customer behavior, you will lead proactive, broad-based research programs that translate complex data into actionable recommendations. By driving customer-centric strategies and pre-empting gaps in the product experience, you will build consensus among product managers, designers, and leadership, directly influencing key revenue-driving digital platforms and elevating the overall user journey. This is a transformative opportunity to leverage your expertise to champion the user’s voice and mentor the next generation of research talent.\n  \n  \n**Key Responsibilities**\n\n* Design, execute, and oversee comprehensive primary research programs (qualitative and quantitative) including field studies, focus groups, surveys, and usability testing.\n* Analyze complex data sets, draw insightful conclusions, and deliver compelling, actionable recommendations to Product Management and User Experience teams.\n* Manage end-to-end research relationships with external vendors and contractors, from creating RFPs to evaluating deliverables and performance.\n* Act as a key user experience consultant, collaborating cross-functionally to inform product development roadmaps and corporate initiatives.\n* Leverage deep understanding of user consumption trends to improve interaction design and user experience strategies.\n* Identify major user acceptance testing activities, compile test guidelines, and guide usability testing scenarios and documentation.\n* Mentor and guide associate researchers in day-to-day methodologies, contributing to the internal user experience practice curriculum.\n* Foster productive, collaborative relationships with stakeholders, simplifying processes to reduce turnaround times and drive customer delight.\n\n**What You Bring**\n\n* Bachelor’s degree in a relevant field and a minimum of 5+ years of experience in UX design research, market research, or business analysis.\n* Proven",
-      "region_note": "",
-      "fit": null,
-      "why": "Not scored yet - will be scored on the next run"
     },
     {
       "title": "Lead, User Intelligence Research",
@@ -2528,646 +2384,6 @@
     }
   ],
   "rejected": [
-    {
-      "title": "Principal Product Designer",
-      "company": "Octave",
-      "location": "Madison, WI, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501432586",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "UI/UX Designer - Product",
-      "company": "Shopee",
-      "location": "Jakarta, Indonesia",
-      "url": "https://www.linkedin.com/jobs/view/4479962465",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Experience Designer III",
-      "company": "eBay",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4500339883",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UI/UX Designer",
-      "company": "Manulife",
-      "location": "Jakarta, Jakarta, Indonesia",
-      "url": "https://www.linkedin.com/jobs/view/4500994040",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "UX Designer II",
-      "company": "Elsevier",
-      "location": "London, England, UK",
-      "url": "https://www.linkedin.com/jobs/view/4501243490",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Lead UX Designer",
-      "company": "Office Depot",
-      "location": "Boca Raton, FL, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501254704",
-      "source": "linkedin",
-      "reason": "Hybrid role outside United Arab Emirates"
-    },
-    {
-      "title": "UX/Product Designer - (Barcelona hybrid)",
-      "company": "Wizeline",
-      "location": "Barcelona, Catalonia, Spain",
-      "url": "https://www.linkedin.com/jobs/view/4472822175",
-      "source": "linkedin",
-      "reason": "Hybrid role outside United Arab Emirates"
-    },
-    {
-      "title": "UX Designer Kruidvat",
-      "company": "AS Watson Benelux",
-      "location": "Renswoude, Utrecht, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4466850752",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX Designer til et sterkt fagmiljø",
-      "company": "Gjensidige",
-      "location": "Oslo, Oslo, Norway",
-      "url": "https://www.linkedin.com/jobs/view/4500310992",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Lead UX Designer",
-      "company": "athenahealth",
-      "location": "Boston, MA, USA",
-      "url": "https://www.linkedin.com/jobs/view/4502257247",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "プロダクトデザイナー　　リモートワークあり！クラウドサービスの開発企業でプロダクトデザインのお仕事 [AQ-30952]",
-      "company": "Aquent",
-      "location": "Tokyo, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4499979365",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "UI/UX Designer",
-      "company": "ELEVI Associates",
-      "location": "Washington, DC, USA",
-      "url": "https://www.linkedin.com/jobs/view/4502251660",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "UI/UX Designer",
-      "company": "PSC Biotech® Corporation",
-      "location": "Makati, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4501239171",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Wayflyer",
-      "location": "Europe",
-      "url": "https://jobicy.com/jobs/162196-senior-product-designer-21",
-      "source": "jobicy",
-      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Europe\")"
-    },
-    {
-      "title": "Senior Product Designer, AI",
-      "company": "MaintainX",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/155335-senior-product-designer-ai",
-      "source": "jobicy",
-      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Canada\")"
-    },
-    {
-      "title": "Staff Product Designer (Contract)",
-      "company": "Flex",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/155321-staff-product-designer-contract",
-      "source": "jobicy",
-      "reason": "Remote, but not open to candidates in United Arab Emirates (\"USA\")"
-    },
-    {
-      "title": "Product Designer UX/UI (m/w/d), Teil- oder Vollzeit, Remote",
-      "company": "AZAV Pilot",
-      "location": "Germany",
-      "url": "https://himalayas.app/companies/azav-pilot/jobs/product-designer-ux-ui-m-w-d-teil-oder-vollzeit-remote?utm_source=api",
-      "source": "himalayas",
-      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Germany\")"
-    },
-    {
-      "title": "Mechanical CAD Designer – 3D Printing & Prototyping",
-      "company": "HSA International General Trading",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=2e13204a9778dc8b",
-      "source": "indeed",
-      "reason": "Weak match for this resume (26% fit)"
-    },
-    {
-      "title": "Front End Engineer – React Native & React.js",
-      "company": "DICETEK LLC",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=b57f1d0ce9bffa03",
-      "source": "indeed",
-      "reason": "Weak match for this resume (44% fit)"
-    },
-    {
-      "title": "Designer (AI and Video)",
-      "company": "VentureOne",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4501995283",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Vice President – Product Management",
-      "company": "ALDAR",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4501262254",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "AI Developer & Cybersecurity Engineer",
-      "company": "SIDCO FOODS MEAT TRADING L.L.C",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=e2ba1462ab76dd16",
-      "source": "indeed",
-      "reason": "Weak match for this resume (36% fit)"
-    },
-    {
-      "title": "Website Designer - Wordpress",
-      "company": "Alex Renner Motors Garage L.L.C.",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=fbb57bd9809a2948",
-      "source": "indeed",
-      "reason": "Weak match for this resume (42% fit)"
-    },
-    {
-      "title": "Principal Interaction Designer",
-      "company": "Stryker",
-      "location": "Portage, MI, USA",
-      "url": "https://www.linkedin.com/jobs/view/4496666907",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Lead User Experience Designer",
-      "company": "Eaton",
-      "location": "Moon, PA, USA",
-      "url": "https://www.linkedin.com/jobs/view/4483935572",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Lloyds Banking Group",
-      "location": "London, England, UK",
-      "url": "https://www.linkedin.com/jobs/view/4501972289",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UI/UX Designer (Product Design)",
-      "company": "VividFront",
-      "location": "Cleveland, OH, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501999246",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer, AI",
-      "company": "MaintainX",
-      "location": "Raleigh, NC, USA",
-      "url": "https://www.linkedin.com/jobs/view/4468021585",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Chicago Public Media",
-      "location": "Chicago, IL, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501281871",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Interaction Designer",
-      "company": "Sonova Group",
-      "location": "Stäfa, Zurich, Switzerland",
-      "url": "https://www.linkedin.com/jobs/view/4501963298",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Software Engineer- Graduate Trainee ( UAE Nationals)",
-      "company": "Emirates NBD",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4484181260",
-      "source": "linkedin",
-      "reason": "Restricted to nationals/citizens (\"UAE Nationals\")"
-    },
-    {
-      "title": "Senior Architect",
-      "company": "OMA",
-      "location": "Abu Dhabi, AZ, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=636550816d9ca7f1",
-      "source": "indeed",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Product Designer",
-      "company": "Traveloka",
-      "location": "Shanghai, Shanghai, China",
-      "url": "https://www.linkedin.com/jobs/view/4502614013",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Product Designer (foco em IA e Inovação)",
-      "company": "Jobgether",
-      "location": "Brazil",
-      "url": "https://www.linkedin.com/jobs/view/4501408746",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Product Designer",
-      "company": "respond.io",
-      "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-      "url": "https://www.linkedin.com/jobs/view/4492590451",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Staff Product Designer",
-      "company": "Blinq",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4500624807",
-      "source": "linkedin",
-      "reason": "Hybrid role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Esko",
-      "location": "Ghent, Flemish Region, Belgium",
-      "url": "https://www.linkedin.com/jobs/view/4501998929",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Staff Product Designer",
-      "company": "Wise",
-      "location": "London Area, UK",
-      "url": "https://www.linkedin.com/jobs/view/4423935837",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer, AI",
-      "company": "MaintainX",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4468027519",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Associate Product Designer",
-      "company": "CCC Intelligent Solutions",
-      "location": "Chicago, IL, USA",
-      "url": "https://www.linkedin.com/jobs/view/4502233482",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Muck Rack",
-      "location": "Ireland",
-      "url": "https://www.linkedin.com/jobs/view/4501402085",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "UXリサーチャー　複数の事業を展開する大手フリマアプリ開発企業でFintechや新規事業領域のUXリサーチ業務 [AQ-30646]",
-      "company": "Aquent",
-      "location": "Tokyo, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4499564254",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Design Researcher",
-      "company": "PERSOL APAC",
-      "location": "Paya Lebar, East Region, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4501411663",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "UX Researcher",
-      "company": "Optimum Solutions Pte Ltd",
-      "location": "Singapore, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4501414335",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "UX Researcher",
-      "company": "Multiplica",
-      "location": "Lima, Peru",
-      "url": "https://www.linkedin.com/jobs/view/4501414239",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX Researcher/ Designer",
-      "company": "Genio",
-      "location": "Leeds, England, UK",
-      "url": "https://www.linkedin.com/jobs/view/4502616938",
-      "source": "linkedin",
-      "reason": "Unknown role outside United Arab Emirates"
-    },
-    {
-      "title": "Staff Experience Researcher - Venmo Experience Measurement",
-      "company": "Venmo",
-      "location": "New York, NY, USA",
-      "url": "https://www.linkedin.com/jobs/view/4502270305",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX Researcher, YouTube Shorts Ads",
-      "company": "Google",
-      "location": "New York, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501242021",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX Researcher - Customer Care (f/m/d)",
-      "company": "Decathlon Digital",
-      "location": "Lille, Hauts-de-France, France",
-      "url": "https://www.linkedin.com/jobs/view/4501239775",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior User Research Consultant",
-      "company": "CIBC",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502206532",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Principal User Researcher, Member Trust",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://www.linkedin.com/jobs/view/4500356078",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "User Researcher",
-      "company": "Atos",
-      "location": "London, England, UK",
-      "url": "https://www.linkedin.com/jobs/view/4499998885",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior User Researcher",
-      "company": "Novartis",
-      "location": "Barcelona, Catalonia, Spain",
-      "url": "https://www.linkedin.com/jobs/view/4483978133",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX & Research Designer",
-      "company": "Tata Consultancy Services",
-      "location": "London Area, UK",
-      "url": "https://www.linkedin.com/jobs/view/4501213658",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "UX Researcher Sr",
-      "company": "Resolve Tech Solutions",
-      "location": "Irving, TX, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501257896",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Lead User Researcher",
-      "company": "Softwire",
-      "location": "London Area, UK",
-      "url": "https://www.linkedin.com/jobs/view/4482056528",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "User Experience Researcher",
-      "company": "Resolve Tech Solutions",
-      "location": "Irving, TX, USA",
-      "url": "https://www.linkedin.com/jobs/view/4501267100",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Staff Experience Researcher",
-      "company": "PayPal",
-      "location": "Chicago, IL, USA",
-      "url": "https://www.linkedin.com/jobs/view/4502269059",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Front End Lead",
-      "company": "Ampstek",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4501449745",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Frontend Developer/angular and TypeScript",
-      "company": "Dicetek LLC",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4502286400",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Front End Developer",
-      "company": "Ampstek",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4500961818",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Brand and Campaigns Director",
-      "company": "VentureOne",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4501982912",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (42% fit)"
-    },
-    {
-      "title": "Senior Analyst - UX Designer",
-      "company": "eClerx",
-      "location": "Mumbai, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4478520210",
-      "source": "linkedin",
-      "reason": "Listed in India (excluded for this profile)"
-    },
-    {
-      "title": "3D Designer - Events",
-      "company": "Websters It Solution",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=257a51e849378228",
-      "source": "indeed",
-      "reason": "Weak match for this resume (11% fit)"
-    },
-    {
-      "title": "Partner Solutions Architect, UAE",
-      "company": "Cohere",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=05edb696eb403d14",
-      "source": "indeed",
-      "reason": "Weak match for this resume (38% fit)"
-    },
-    {
-      "title": "Interior Designer",
-      "company": "J Walt Technical Services LLC",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=ad4aa838f367fa11",
-      "source": "indeed",
-      "reason": "Weak match for this resume (14% fit)"
-    },
-    {
-      "title": "Spa Attendant",
-      "company": "Marriott International",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=b8d1a693dc3b745f",
-      "source": "indeed",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Product Designer - Smart Home App (Mobile & Web UX)",
-      "company": "The Greater Change",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4502675624",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (0% fit)"
-    },
-    {
-      "title": "Manager Service Design and Process Engineering",
-      "company": "Network International",
-      "location": "United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4502656291",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (49% fit)"
-    },
-    {
-      "title": "Assistant Product Manager",
-      "company": "Wynn Al Marjan Island",
-      "location": "Ras al-Khaimah, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4502732262",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (39% fit)"
-    },
-    {
-      "title": "Product Manager – AI, Software Engineering & Cloud Infrastructure",
-      "company": "UltaHost",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4501473836",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (45% fit)"
-    },
-    {
-      "title": "Namaa Development Program Representative",
-      "company": "MillerKnoll",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4501814053",
-      "source": "linkedin",
-      "reason": "Weak match for this resume (21% fit)"
-    },
-    {
-      "title": "UI/UX Design Intern",
-      "company": "innopalm",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=191d602d22f9ffd3",
-      "source": "indeed",
-      "reason": "Weak match for this resume (31% fit)"
-    },
-    {
-      "title": "Senior Design Researcher (Indefinite US Work Authorization Required)",
-      "company": "Crown Equipment Corporation",
-      "location": "New Bremen, OH, USA",
-      "url": "https://www.linkedin.com/jobs/view/4503004228",
-      "source": "linkedin",
-      "reason": "Restricted to nationals/citizens (\"Indefinite US Work Authorization Required\")"
-    },
-    {
-      "title": "Staff UX Researcher, Search Ads",
-      "company": "Google",
-      "location": "New York, USA",
-      "url": "https://www.linkedin.com/jobs/view/4494026177",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX Researcher",
-      "company": "VeSync",
-      "location": "Tustin, CA, USA",
-      "url": "https://www.linkedin.com/jobs/view/4422996815",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior CX/UX Researcher",
-      "company": "Wolters Kluwer",
-      "location": "Alphen aan den Rijn, South Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4486039222",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "UX Researcher",
-      "company": "adidas",
-      "location": "Amsterdam, North Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4500747488",
-      "source": "linkedin",
-      "reason": "Hybrid role outside United Arab Emirates"
-    },
-    {
-      "title": "Senior UX Researcher",
-      "company": "SOVRA",
-      "location": "USA",
-      "url": "https://www.linkedin.com/jobs/view/4502721371",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
-    {
-      "title": "User Researcher",
-      "company": "Tide",
-      "location": "England, UK",
-      "url": "https://www.linkedin.com/jobs/view/4501493714",
-      "source": "linkedin",
-      "reason": "Onsite role outside United Arab Emirates"
-    },
     {
       "title": "Senior UX Designer",
       "company": "Enlivio Health",
@@ -6527,6 +5743,646 @@
       "url": "https://jobicy.com/jobs/170771-lead-product-designer-family-experience",
       "source": "jobicy",
       "reason": "Remote, but not open to candidates in United Arab Emirates (\"USA\")"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4471285756",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "TalentXO",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4506147278",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Senior User Research Analyst",
+      "company": "Vantor",
+      "location": "McLean, VA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4489115628",
+      "source": "linkedin",
+      "reason": "Restricted to nationals/citizens (\"security clearance\")"
+    },
+    {
+      "title": "Senior Analyst",
+      "company": "eClerx",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4472728352",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Junior Product Designer",
+      "company": "Saleem | سليم",
+      "location": "Muharraq Governorate, Bahrain",
+      "url": "https://www.linkedin.com/jobs/view/4503825292",
+      "source": "linkedin",
+      "reason": "Restricted to nationals/citizens (\"Bahraini national\")"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "AbhiBus",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.linkedin.com/jobs/view/4506152776",
+      "source": "linkedin",
+      "reason": "Listed in India (excluded for this profile)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Metroscope",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4504085208",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer - After Sales",
+      "company": "Back Market",
+      "location": "Barcelona, Catalonia, Spain",
+      "url": "https://www.linkedin.com/jobs/view/4504830852",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer - Fan Supply",
+      "company": "StubHub",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4504898310",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Design Researcher - User Science",
+      "company": "Canonical",
+      "location": "EMEA",
+      "url": "https://www.linkedin.com/jobs/view/4359946757",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Mid UX Researcher",
+      "company": "Coforge",
+      "location": "Lima, Peru",
+      "url": "https://www.linkedin.com/jobs/view/4504891305",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Researcher SEO",
+      "company": "HM Land Registry",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4504034869",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "【UXリサーチャー/UXデザイナー】世界中で製品が使用されているインターホンやナースコールの電気機器メーカー [AQ-31894]",
+      "company": "Aquent",
+      "location": "Nagoya, Aichi, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4502887469",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Staff Quantitative User Researcher",
+      "company": "Jobgether",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4504047311",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Researcher, Quantitative",
+      "company": "Meta",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4451221992",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Researcher [AQ-31883]",
+      "company": "Aquent",
+      "location": "Bentonville, AR, USA",
+      "url": "https://www.linkedin.com/jobs/view/4502881634",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Sales Executive (Outdoor)",
+      "company": "Prime Tech Trading LLC",
+      "location": "Sharjah, SH, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=201e6c2031d5a241",
+      "source": "indeed",
+      "reason": "Weak match for this resume (6% fit)"
+    },
+    {
+      "title": "Ai Video Editor",
+      "company": "BrondinDubai",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=782f0266a2cb4ff0",
+      "source": "indeed",
+      "reason": "Weak match for this resume (28% fit)"
+    },
+    {
+      "title": "Material Procurement Officer",
+      "company": "Spencer Interiors & Contracting LLC",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=161ca8b6eafb5eb2",
+      "source": "indeed",
+      "reason": "Weak match for this resume (18% fit)"
+    },
+    {
+      "title": "Digital Marketing Executive",
+      "company": "Lunad Digital Portal",
+      "location": "Sharjah, SH, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=dbc3dc0f6c642eb1",
+      "source": "indeed",
+      "reason": "Weak match for this resume (35% fit)"
+    },
+    {
+      "title": "Senior Interior Designer",
+      "company": "Navodesk",
+      "location": "Remote, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=250cf2aeab44076e",
+      "source": "indeed",
+      "reason": "Weak match for this resume (32% fit)"
+    },
+    {
+      "title": "Showroom Manager – Furniture & Interior Projects",
+      "company": "Jilphar Funiture",
+      "location": "Dubai International City, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=c922d4695f588d58",
+      "source": "indeed",
+      "reason": "Weak match for this resume (16% fit)"
+    },
+    {
+      "title": "Business Development Manager",
+      "company": "Tekmark Global Solutions",
+      "location": "Ajman, AJ, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=93d665deeddf534b",
+      "source": "indeed",
+      "reason": "Weak match for this resume (16% fit)"
+    },
+    {
+      "title": "Specification Specialist",
+      "company": "Jotun Group",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=d074db69f816f5a3",
+      "source": "indeed",
+      "reason": "Weak match for this resume (24% fit)"
+    },
+    {
+      "title": "Senior Design Manager (Infrastructure)",
+      "company": "Canonical",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4489635386",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Expert Opportunity - Product Researcher ($70/hr, up to $1,400/week)",
+      "company": "Begun",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4455148503",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Staff Full Stack Software Engineer",
+      "company": "Bain & Company",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4505992041",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (27% fit)"
+    },
+    {
+      "title": "Creative Products & Operations - Project Intern (Global Monetization Product and Technology) - 2027 Start",
+      "company": "TikTok",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4504697827",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (41% fit)"
+    },
+    {
+      "title": "Expert Opportunity - Product Owner ($80/hr, up to $1,600/week)",
+      "company": "Begun",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4455138468",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (0% fit)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "UST",
+      "location": "Kyiv, Kyiv City, Ukraine",
+      "url": "https://www.linkedin.com/jobs/view/4495401836",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer - UX & UI - Remote - Latam",
+      "company": "FullStack",
+      "location": "Curitiba, Paraná, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4504940565",
+      "source": "linkedin",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"Latam\")"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Nexthink",
+      "location": "Madrid, Community of Madrid, Spain",
+      "url": "https://www.linkedin.com/jobs/view/4489436712",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer (068AEAC)",
+      "company": "Referment",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4506104839",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "9fin",
+      "location": "London Area, UK",
+      "url": "https://www.linkedin.com/jobs/view/4488698352",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer - Dashboard",
+      "company": "Stripe",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4505988793",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Open Government Products",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4462107227",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer, Fiat/Earn",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4480724478",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer, T&E",
+      "company": "Brex",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4489164339",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Staples Canada",
+      "location": "Richmond Hill, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4503843874",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4051825692",
+      "source": "linkedin",
+      "reason": "Restricted to nationals/citizens (\"OKX will be prioritising applicants who have a current right to work in Singapore, and do not require OKX's sponsorship of a visa.\")"
+    },
+    {
+      "title": "Senior Product Designer (gn)",
+      "company": "Boerse Stuttgart Digital",
+      "location": "Stuttgart, Baden-Württemberg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4505945823",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Staff Product Designer",
+      "company": "RentSpree",
+      "location": "Seattle, WA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4503838922",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Too Good To Go",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4504918317",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer (Accounting)",
+      "company": "EliseAI",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4491794458",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "LemFi",
+      "location": "London Area, UK",
+      "url": "https://www.linkedin.com/jobs/view/4497021215",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "用户体验 (MJ002267)",
+      "company": "深圳市晨北科技有限公司",
+      "location": "Shenzhen, Guangdong, China",
+      "url": "https://www.linkedin.com/jobs/view/4503878201",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Researcher",
+      "company": "HM Land Registry",
+      "location": "Croydon, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4503895686",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "体验管理",
+      "company": "TCL.Online Services Incorporated",
+      "location": "Shenzhen, Guangdong, China",
+      "url": "https://www.linkedin.com/jobs/view/4506164254",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Researcher, Accounts and Ecosystem",
+      "company": "Google",
+      "location": "New York, USA",
+      "url": "https://www.linkedin.com/jobs/view/4496291720",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Experience Researcher, AI Capabilities",
+      "company": "Google",
+      "location": "New York, USA",
+      "url": "https://www.linkedin.com/jobs/view/4496616355",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Researcher",
+      "company": "Ascensus",
+      "location": "Pennsylvania, USA",
+      "url": "https://www.linkedin.com/jobs/view/4496794877",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "User Experience Researcher",
+      "company": "Jobgether",
+      "location": "Ohio, USA",
+      "url": "https://www.linkedin.com/jobs/view/4504678693",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Researcher",
+      "company": "LeoVegas Group",
+      "location": "Málaga, Andalusia, Spain",
+      "url": "https://www.linkedin.com/jobs/view/4480280057",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Staff Experience Researcher",
+      "company": "Venmo",
+      "location": "Chicago, IL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4504946158",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "User Researcher",
+      "company": "London Borough of Sutton",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4505986651",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Experience Researcher",
+      "company": "SAP",
+      "location": "Prague, Prague, Czech Republic",
+      "url": "https://www.linkedin.com/jobs/view/4487806538",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Semi Senior UX Research Designer",
+      "company": "Coforge",
+      "location": "Lima, Peru",
+      "url": "https://www.linkedin.com/jobs/view/4505983128",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "User Researcher - B2B",
+      "company": "Plaud",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4444033598",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Customer Experience Measurement & Insights, Senior Analyst",
+      "company": "Baylor Scott & White Health",
+      "location": "Dallas, TX, USA",
+      "url": "https://www.linkedin.com/jobs/view/4489444848",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "HiredBuddy",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4504985098",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (34% fit)"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "20Five",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4506159437",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (21% fit)"
+    },
+    {
+      "title": "Senior Software Engineer - Digital Workplace",
+      "company": "Canonical",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4489642434",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (30% fit)"
+    },
+    {
+      "title": "Web Developer",
+      "company": "Aarika Real Estate",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4503837147",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (31% fit)"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "LeanData",
+      "location": "Santa Clara, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4490096359",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Lead User Experience Designer",
+      "company": "athenahealth",
+      "location": "Boston, MA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4489902362",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior User Experience Designer-Nashville",
+      "company": "Oracle",
+      "location": "Tennessee, USA",
+      "url": "https://www.linkedin.com/jobs/view/4503874919",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Designer",
+      "company": "Global Payments Inc.",
+      "location": "Charlotte, NC, USA",
+      "url": "https://www.linkedin.com/jobs/view/4499428920",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "User Interface/User Experience Designer",
+      "company": "NTT DATA, Inc.",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4495180951",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer, Design AI",
+      "company": "Stripe",
+      "location": "New York, NY, USA",
+      "url": "https://www.linkedin.com/jobs/view/4506108138",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior UX Designer",
+      "company": "Tanium",
+      "location": "Walnut Creek, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4497273689",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
+      "company": "Goldman Sachs",
+      "location": "London, England, UK",
+      "url": "https://www.linkedin.com/jobs/view/4487948382",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "Thales",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4481562399",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Designer, Human Interface",
+      "company": "Meta",
+      "location": "Burlingame, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4424865281",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Teal Health",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4503841853",
+      "source": "linkedin",
+      "reason": "Hybrid role outside United Arab Emirates"
+    },
+    {
+      "title": "UX Designer Asc - E1",
+      "company": "Lockheed Martin",
+      "location": "Cape Canaveral, FL, USA",
+      "url": "https://www.linkedin.com/jobs/view/4503812907",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Principal Software Engineer (Full Stack)",
+      "company": "CPX",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4506142695",
+      "source": "linkedin",
+      "reason": "Weak match for this resume (32% fit)"
+    },
+    {
+      "title": "UX Designer",
+      "company": "Etraveli Group",
+      "location": "Stockholm, Stockholm County, Sweden",
+      "url": "https://www.linkedin.com/jobs/view/4505953835",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UX/UI Product Designer",
+      "company": "ARQUIMEA",
+      "location": "Madrid, Community of Madrid, Spain",
+      "url": "https://www.linkedin.com/jobs/view/4504926704",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Principal Product Designer (AI Experience)",
+      "company": "StackAdapt",
+      "location": "Canada, USA",
+      "url": "https://jobicy.com/jobs/170810-principal-product-designer-ai-experience",
+      "source": "jobicy",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"open to candidates located anywhere in Canada or US\")"
+    },
+    {
+      "title": "Principal Product Designer",
+      "company": "StackAdapt",
+      "location": "Canada, USA",
+      "url": "https://jobicy.com/jobs/170806-principal-product-designer-3",
+      "source": "jobicy",
+      "reason": "Remote, but not open to candidates in United Arab Emirates (\"open to candidates located in Canada or US\")"
     }
   ]
 }
