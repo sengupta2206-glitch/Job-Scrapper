@@ -1,7 +1,7 @@
 {
   "profile": "Design Intern",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\", \"India\"], [], \"internship\", \"design-intern/Sananda_Sengupta_Resume_ATS.pdf\"]",
-  "generated_at": "2026-12-25T11:27:09.155404+00:00",
+  "generated_at": "2026-12-26T10:54:26.142445+00:00",
   "query": {
     "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
     "home_country": "United Arab Emirates",
@@ -29,10 +29,10 @@
     "eligible": 48,
     "unclear": 2,
     "pending": 0,
-    "filtered_out": 235,
+    "filtered_out": 242,
     "sources": {
-      "indeed": 32,
-      "linkedin": 18
+      "indeed": 31,
+      "linkedin": 19
     }
   },
   "jobs_newest_first": [
@@ -847,6 +847,56 @@
         "interactive mockups",
         "Adobe XD",
         "Sketch"
+      ]
+    },
+    {
+      "title": "Internships: Multiple Departments",
+      "company": "Morgan's International Realty",
+      "location": "Dubai, United Arab Emirates",
+      "job_type": "fulltime",
+      "date_posted": "2026-12-26",
+      "is_remote": false,
+      "url": "https://www.linkedin.com/jobs/view/4504294593",
+      "email": "hr@morgansrealty.com",
+      "source": "linkedin",
+      "salary": null,
+      "description": "**We're hiring interns at Morgan's International Realty | Dubai**\n\nStart your career with hands-on, supervised experience in Dubai real estate. We have nine internships open across research, content, design, operations and people.\n\n**Open roles**\n\n* Research & Intelligence: research developments and market activity, maintain databases, and support market reports.\n* Editorial & Content: research, write and edit articles, project profiles and newsletters.\n* Marketing & Content: support campaigns, social content, property shoots and short-form video.\n* Graphic & Presentation Design: design presentations, brochures, reports and marketing assets.\n* Property Management & Landlord Relations: support owner communication, onboarding, proposals and reporting.\n* Property Operations: coordinate maintenance requests, inspections, handovers and property records.\n* CRM & Revenue Operations: keep CRM data accurate and prepare pipeline and activity reports.\n* Talent Acquisition & People: support job posts, applications, interviews and onboarding.\n* Branded Residences Coordinator: keep project information, partner communications and deadlines on track.\n\n**What we're looking for**\n\n* Clear written English\n* Strong organization and attention to detail\n* Curiosity, initiative and reliable follow-through\n* Confidence with spreadsheets for the research, property management, CRM and coordinator roles\n* A portfolio for the design and editorial roles\n\n**What you'll gain**\n\nPractical experience on real commercial work, with guidance from the team you join.\n\n**How to apply**\n\nSend your CV to hr@morgansrealty.com with the role title in the subject line. Include a short note covering your interest in the role, your availability and what you hope to learn. Add a writing, research or design sample where relevant. University, personal and independent projects are welcome.",
+      "region_note": "",
+      "skills": 85,
+      "level": 95,
+      "domain": 80,
+      "fit": 87,
+      "why": "Strong match for design internship in Dubai; gap is lacking background in some auxiliary real estate tasks.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "Graphic & Presentation Design",
+        "design presentations",
+        "brochures",
+        "reports",
+        "marketing assets",
+        "Figma",
+        "research",
+        "Internships",
+        "content",
+        "design",
+        "portfolio"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 27,
+      "ats_missing": [
+        "Graphic & Presentation Design",
+        "design presentations",
+        "brochures",
+        "reports",
+        "marketing assets",
+        "Internships",
+        "content",
+        "portfolio"
       ]
     },
     {
@@ -2280,49 +2330,6 @@
         "competitor analysis",
         "marketing campaigns",
         "brand initiatives"
-      ]
-    },
-    {
-      "title": "Social Media Intern",
-      "company": "Santoba Tailors",
-      "location": "Dubai, DU, United Arab Emirates",
-      "job_type": "fulltime",
-      "date_posted": "2026-11-17",
-      "is_remote": false,
-      "url": "https://ae.indeed.com/viewjob?jk=894565ff8e88497c",
-      "email": null,
-      "source": "indeed",
-      "salary": "AED 3000.0-3000.0",
-      "description": "**Social Media & Content Intern**\n\n**House of Santoba | Santoba Bazaar**\n\n**Location:** Dubai, UAE  \n**Role Type:** Internship  \n**Work Arrangement:** On-site with 1 work-from-home day per week  \n**Department:** Marketing & Creative\n\n**About Us**\n\nHouse of Santoba and Santoba Bazaar are part of a family-owned fashion and tailoring business in Dubai, bringing together a passion for ethnic wear, textiles, craftsmanship, and contemporary fashion.\n\n**House of Santoba** specialises in ethnic and occasion wear for men and women, from ready-to-wear collections and bridal ensembles to custom tailoring and bespoke creations.\n\n**Santoba Bazaar** is our dedicated fabric and textile destination, offering an extensive selection of fabrics, intricate embroideries, and materials, alongside the expertise to turn creative ideas into beautifully crafted outfits.\n\nTogether, our brands celebrate traditional Ethnic craftsmanship with a modern approach to fashion, styling, and storytelling.\n\nWe're looking for a creative, enthusiastic, and social media-savvy intern to help bring our brands to life digitally.\n\n**About the Role**\n\nAs our **Social Media & Content Intern**, you'll play an active role in managing the social media presence of House of Santoba and Santoba Bazaar.\n\nYou'll work closely with our Marketing Manager, content creators, designers, tailors, and in-store teams to develop engaging content, execute campaigns, and build a stronger online community.\n\nWe're looking for someone who understands social media culture, loves fashion, feels comfortable in front of the camera, and can bring fresh, original ideas to the table.\n\nThis is a hands-on role that combines social media management, content planning, creative direction, and community engagement.\n\n**Key Responsibilities**\n\n**1. Social Media Management & Content Planning**\n\n* Build and manage content calendars, ensuring consistent daily posting across platforms.\n* Manage content across Instagram, TikTok, Facebook, Pinterest, and ",
-      "region_note": "",
-      "skills": 40,
-      "level": 90,
-      "domain": 50,
-      "fit": 57,
-      "why": "Meets location and internship level, but role is focused on social media management rather than interaction design.",
-      "work_mode": "hybrid",
-      "country": "United Arab Emirates",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "Social Media & Content Intern",
-        "Marketing & Creative",
-        "social media presence",
-        "content creation",
-        "campaigns",
-        "community engagement",
-        "creative direction"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 29,
-      "ats_missing": [
-        "Social Media & Content Intern",
-        "Marketing & Creative",
-        "social media presence",
-        "content creation",
-        "creative direction"
       ]
     }
   ],
@@ -4206,6 +4213,62 @@
       "url": "https://www.linkedin.com/jobs/view/4504902926",
       "source": "linkedin",
       "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Business Intern – Marketing & Finance (UAE Nationals Only)",
+      "company": "Kavak",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=9ad27aac19ff1827",
+      "source": "indeed",
+      "reason": "Restricted to nationals/citizens (\"UAE Nationals\")"
+    },
+    {
+      "title": "Intern: Content Creator and Creative Editor",
+      "company": "Biotane Naturals",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=cd165b8b05cf1c89",
+      "source": "indeed",
+      "reason": "Weak match for this resume (47% fit)"
+    },
+    {
+      "title": "Backend Developer Intern .Net core 8 / 10",
+      "company": "BONC",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=cc808ca198a81bab",
+      "source": "indeed",
+      "reason": "Weak match for this resume (14% fit)"
+    },
+    {
+      "title": "Multidisciplinary Designer Internship in Delhi",
+      "company": "Growify Digital",
+      "location": "Delhi, India",
+      "url": "https://www.linkedin.com/jobs/view/4495740849",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Internship/Training Program In Dehradun (Unpaid)",
+      "company": "Proponent Technologies",
+      "location": "Dehradun, Uttarakhand, India",
+      "url": "https://www.linkedin.com/jobs/view/4498140776",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "UI/UX DESIGNER",
+      "company": "VRcafe - Let’s Play!",
+      "location": "Ekangarsarai, Bihar, India",
+      "url": "https://www.linkedin.com/jobs/view/4497823585",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "React / React Native Developer Intern",
+      "company": "Domain Expansion",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=5665fe35e7949f7b",
+      "source": "indeed",
+      "reason": "Weak match for this resume (30% fit)"
     }
   ]
 }
