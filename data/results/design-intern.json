@@ -1,7 +1,7 @@
 {
   "profile": "Design Intern",
   "signature": "[\"United Arab Emirates\", [\"United Arab Emirates\", \"India\"], [], \"internship\", \"design-intern/Sananda_Sengupta_Resume_ATS.pdf\"]",
-  "generated_at": "2026-12-31T12:06:41.345471+00:00",
+  "generated_at": "2027-01-01T12:25:23.613275+00:00",
   "query": {
     "keywords": "product design intern, UX design intern, interaction design intern, UI/UX intern",
     "home_country": "United Arab Emirates",
@@ -29,7 +29,7 @@
     "eligible": 48,
     "unclear": 2,
     "pending": 0,
-    "filtered_out": 270,
+    "filtered_out": 278,
     "sources": {
       "indeed": 29,
       "linkedin": 21
@@ -443,56 +443,6 @@
         "UI/UX design",
         "User interfaces",
         "Mockups"
-      ]
-    },
-    {
-      "title": "UI/UX Designer Intern (Immediate Joiner)",
-      "company": "Osiris James Group LLC",
-      "location": "Remote, India",
-      "job_type": "parttime, contract",
-      "date_posted": "2026-11-16",
-      "is_remote": true,
-      "url": "https://in.indeed.com/viewjob?jk=0f57af7b53c9ac52",
-      "email": null,
-      "source": "indeed",
-      "salary": "INR 1.0-1.0",
-      "description": "We are looking for a creative and enthusiastic **UI/UX Design Intern** to join our team. This is an excellent opportunity for aspiring designers who want to gain hands-on experience working on real-world web and mobile application projects.\n\nCandidates who demonstrate exceptional performance, creativity, and reliability during the internship may be offered a **full-time position** based on successful performance evaluation.\n\nResponsibilities\n\n* Design intuitive and visually appealing web and mobile application interfaces.\n* Create wireframes, user flows, mockups, and interactive prototypes.\n* Collaborate with developers and team members to understand project requirements.\n* Ensure designs are user-friendly, responsive, and aligned with brand guidelines.\n* Improve designs based on feedback and usability considerations.\n* Assist in maintaining design systems and reusable UI components.\n* Research modern UI/UX trends and design best practices.\n\nRequirements\n\n* Basic understanding of UI/UX design principles.\n* Familiarity with **Figma**.\n* Basic knowledge of Adobe XD, Photoshop, or Illustrator is a plus.\n* Understanding of wireframing and prototyping.\n* Knowledge of responsive and mobile-first design.\n* Creative thinking and attention to detail.\n* Good communication and problem-solving skills.\n* Ability to learn quickly, work collaboratively, and meet deadlines.\n* A portfolio or academic/personal design projects showcasing your skills is preferred.\n\nWhat We Offer\n\n* Hands-on experience with real-world web and mobile projects.\n* Opportunity to work closely with developers and experienced team members.\n* Practical exposure to product design and design systems.\n* Guidance and mentorship to improve your design skills.\n* Internship certificate upon successful completion.\n* Opportunity for a full-time position based on performance.\n\n**Who Can Apply?**\n\nStudents, fresh graduates, and aspiring UI/UX designers who are passionate about designing user-friendly digital experiences and eager to learn.\n\nPay: ₹1.00 per hour\n\nWork Location: Remote",
-      "region_note": "",
-      "skills": 85,
-      "level": 100,
-      "domain": 85,
-      "fit": 90,
-      "why": "Great match for UI/UX internship skills and remote location matching candidate's eligible country (India).",
-      "work_mode": "remote",
-      "country": "India",
-      "nationals_only": false,
-      "elig": "yes",
-      "restriction": "",
-      "ats_keywords": [
-        "UI/UX Design Intern",
-        "web and mobile application",
-        "wireframes",
-        "user flows",
-        "mockups",
-        "interactive prototypes",
-        "Figma",
-        "Adobe XD",
-        "Photoshop",
-        "Illustrator",
-        "responsive",
-        "mobile-first design"
-      ],
-      "status": "ok",
-      "note": "",
-      "ats": 42,
-      "ats_missing": [
-        "UI/UX Design Intern",
-        "web and mobile application",
-        "mockups",
-        "interactive prototypes",
-        "Adobe XD",
-        "Photoshop",
-        "mobile-first design"
       ]
     },
     {
@@ -2304,6 +2254,55 @@
         "consulting",
         "marketing",
         "lead generation"
+      ]
+    },
+    {
+      "title": "AI Evaluation Engineer Intern (Corporate Service System - Evaluation & Analysis) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "Dubai, DU, United Arab Emirates",
+      "job_type": "internship",
+      "date_posted": "2026-12-31",
+      "is_remote": false,
+      "url": "https://ae.indeed.com/viewjob?jk=3fe553fa832dd731",
+      "email": null,
+      "source": "indeed",
+      "salary": null,
+      "description": "**Location :**  \nDubai\n  \n  \n**Team :**  \nTechnology\n  \n  \n**Employment Type :**  \nIntern\n  \n  \n**Job Code :**  \nA163304A\n  \n  \nResponsibilities\n  \n  \nTeam Introduction We are the CSS Evaluation and Analysis Team, covering enterprise scenarios such as procurement, business travel, and workplace service, and are responsible for Agent/Skill and end-to-end business evaluation. Centered on \"human evaluation experts + evaluation Agent/digital employees\", we build an intelligent evaluation system covering data, environment, deterministic judgment, Judge calibration, evidence-based exit criteria, and online data backflow, making version changes quantifiable, execution processes reproducible, release risks controllable, and release decisions auditable.Here, you can conduct real-world research on topics such as evaluator reliability, trajectory attribution, evaluation stability, and high-risk write operation gating, directly impacting the production quality of enterprise-level AI Agents. As an intern, your job is not just to execute evaluation test cases, but to select an evaluation domain problem with the support of your mentor, go through the complete closed loop of \"proposing hypotheses — designing experiments — analyzing data — implementing conclusions\", and participate in the construction of evaluation datasets, scorers, and the release exit criteria process. You will translate research conclusions into reusable evaluation methods, scoring rules, or release criteria. We are looking for talented individuals to join us for an internship. PhD internships at Our Company provide students with the opportunity to actively contribute to our products and research, as well as to the organization's future plans and emerging technologies. Our dynamic internship experience blends hands-on learning, enriching community-building and professional development events, and collaboration with industry experts. Applications will be reviewed on a rolling basis, so we encourage you to apply early. Please clearly state your availability in your resume (Start date, End date). Responsibilities - Complete an evaluation research project. Within the first few weeks after joining the company, work with your mentor to narrow down the research problem, propose verifiable hypotheses, and clarify the metrics, baselines, datasets, and experimental plan. - Design and conduct experiments. Carry out controlled experiments, ablation experiments, or manual labeling studies, and record the sample size, operating conditions, confidence intervals, and the applicable boundaries of the conclusions to ensure the results are reproducible. - Build a business evaluation dataset. Convert business rules and user requirements for procurement, business travel, WorkPlace Service, etc. into reproducible tasks, expected results, prohibited operations, and judgment criteria, and continuously maintain a layered evaluation dataset. - Implement and calibrate the scoring method. Implement the logic for rule va",
+      "region_note": "",
+      "skills": 30,
+      "level": 90,
+      "domain": 40,
+      "fit": 50,
+      "why": "Strong match for student status and Dubai location, but the role focuses on AI evaluation and engineering rather than interaction design.",
+      "work_mode": "onsite",
+      "country": "United Arab Emirates",
+      "nationals_only": false,
+      "elig": "yes",
+      "restriction": "",
+      "ats_keywords": [
+        "AI Evaluation Engineer Intern",
+        "Intern",
+        "evaluation domain problem",
+        "evaluation datasets",
+        "scorers",
+        "release exit criteria",
+        "proposing hypotheses",
+        "designing experiments",
+        "analyzing data"
+      ],
+      "status": "ok",
+      "note": "",
+      "ats": 0,
+      "ats_missing": [
+        "AI Evaluation Engineer Intern",
+        "Intern",
+        "evaluation domain problem",
+        "evaluation datasets",
+        "scorers",
+        "release exit criteria",
+        "proposing hypotheses",
+        "designing experiments",
+        "analyzing data"
       ]
     }
   ],
@@ -4467,6 +4466,70 @@
       "url": "https://www.linkedin.com/jobs/view/4505717936",
       "source": "linkedin",
       "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Business Development Internship",
+      "company": "NITRONI",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=ac92395bf000a237",
+      "source": "indeed",
+      "reason": "Weak match for this resume (43% fit)"
+    },
+    {
+      "title": "产品设计实习生",
+      "company": "大信",
+      "location": "Hangzhou, Zhejiang, China",
+      "url": "https://www.linkedin.com/jobs/view/4507576638",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Product Design Intern (2027)",
+      "company": "Figma",
+      "location": "San Francisco, CA, USA",
+      "url": "https://www.linkedin.com/jobs/view/4466122134",
+      "source": "linkedin",
+      "reason": "Onsite role outside United Arab Emirates"
+    },
+    {
+      "title": "Web Developer Intern",
+      "company": "TheCophil",
+      "location": "MH, India",
+      "url": "https://in.indeed.com/viewjob?jk=84e67ca7cb1fbc98",
+      "source": "indeed",
+      "reason": "Restricted to nationals/citizens (\"candidates from Nagpur and nearby areas only\")"
+    },
+    {
+      "title": "Digital Marketing Intern",
+      "company": "Archimidx IT Solutions Pvt Ltd.",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=008ac9f72e89797e",
+      "source": "indeed",
+      "reason": "Weak match for this resume (34% fit)"
+    },
+    {
+      "title": "Business Development Executive (BDE)",
+      "company": "Fixentrix Private Limited",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=afc3bbdd2abd60f5",
+      "source": "indeed",
+      "reason": "Weak match for this resume (38% fit)"
+    },
+    {
+      "title": "Product Design Intern",
+      "company": "Blossom Social",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4506245154",
+      "source": "linkedin",
+      "reason": "Unknown role outside United Arab Emirates"
+    },
+    {
+      "title": "Business Development Intern",
+      "company": "S M Service Consultancy",
+      "location": "Remote, India",
+      "url": "https://in.indeed.com/viewjob?jk=48bbe9ded1a2fbc9",
+      "source": "indeed",
+      "reason": "Weak match for this resume (43% fit)"
     }
   ]
 }
